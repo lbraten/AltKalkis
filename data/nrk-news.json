@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-11-29T01:54:11.886Z",
+  "updatedAt": "2026-11-29T09:57:16.911Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Person alvorlig skadet etter kollisjon i Stavanger",
-      "link": "https://www.nrk.no/nyheter/person-alvorlig-skadet-etter-kollisjon-i-stavanger-1.18090349",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 29 Nov 2026 01:51:18 GMT"
+      "title": "Fem gripne etter at kvinne blei funnen død på hotell i Stockholm",
+      "link": "https://www.nrk.no/nyheter/fem-gripne-etter-at-kvinne-blei-funnen-dod-pa-hotell-i-stockholm-1.18090403",
+      "category": "Sverige",
+      "pubDate": "Sun, 29 Nov 2026 09:55:41 GMT"
     },
     {
-      "title": "Zelenskyj vil begrense medienes dekning av russiske angrep",
-      "link": "https://www.nrk.no/nyheter/zelenskyj-vil-begrense-medienes-dekning-av-russiske-angrep-1.18090347",
+      "title": "Valglokalene har åpnet i Spania",
+      "link": "https://www.nrk.no/nyheter/valglokalene-har-apnet-i-spania-1.18090383",
+      "category": "Spania",
+      "pubDate": "Sun, 29 Nov 2026 09:06:34 GMT"
+    },
+    {
+      "title": "Netanyahu og Eisenkot i regjeringssamtaler",
+      "link": "https://www.nrk.no/nyheter/netanyahu-og-eisenkot-i-regjeringssamtaler-1.18090375",
+      "category": "Israel",
+      "pubDate": "Sun, 29 Nov 2026 08:47:40 GMT"
+    },
+    {
+      "title": "Russland: Flere enn tusen ukrainske droner skutt ned",
+      "link": "https://www.nrk.no/nyheter/russland_-flere-enn-tusen-ukrainske-droner-skutt-ned-1.18090367",
       "category": "Krigen i Ukraina",
-      "pubDate": "Sun, 29 Nov 2026 00:57:35 GMT"
+      "pubDate": "Sun, 29 Nov 2026 08:01:09 GMT"
     },
     {
-      "title": "Bondi Beach-helt får Australias høyeste tapperhetsutmerkelse",
-      "link": "https://www.nrk.no/nyheter/bondi-beach-helt-far-australias-hoyeste-tapperhetsutmerkelse-1.18090343",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 29 Nov 2026 00:37:57 GMT"
+      "title": "Romeriksporten åpen igjen",
+      "link": "https://www.nrk.no/nyheter/romeriksporten-apen-igjen-1.18090360",
+      "category": "Trafikk i Stor-Oslo",
+      "pubDate": "Sun, 29 Nov 2026 06:53:06 GMT"
     },
     {
-      "title": "Bil kjørte inn i bygning i Porsgrunn",
-      "link": "https://www.nrk.no/nyheter/bil-kjorte-inn-i-bygning-i-porsgrunn-1.18090342",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 28 Nov 2026 22:11:04 GMT"
-    },
-    {
-      "title": "Jordskjelv i Los Angeles",
-      "link": "https://www.nrk.no/nyheter/jordskjelv-i-los-angeles-1.18090319",
-      "category": "USA",
-      "pubDate": "Sat, 28 Nov 2026 21:20:29 GMT"
-    },
-    {
-      "title": "Titusener deltar i demonstrasjon for EU i Georgia",
-      "link": "https://www.nrk.no/nyheter/titusener-deltar-i-demonstrasjon-for-eu-i-georgia-1.18090304",
-      "category": "Georgia",
-      "pubDate": "Sat, 28 Nov 2026 20:40:03 GMT"
+      "title": "Bil krasjet inn i kiosk i Eigersund",
+      "link": "https://www.nrk.no/nyheter/bil-krasjet-inn-i-kiosk-i-eigersund-1.18090358",
+      "category": "Nyheter fra Rogaland",
+      "pubDate": "Sun, 29 Nov 2026 06:42:00 GMT"
     }
   ]
 }
