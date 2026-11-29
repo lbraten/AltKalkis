@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-11-28T20:46:45.373Z",
+  "updatedAt": "2026-11-29T01:54:11.886Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Person alvorlig skadet etter kollisjon i Stavanger",
+      "link": "https://www.nrk.no/nyheter/person-alvorlig-skadet-etter-kollisjon-i-stavanger-1.18090349",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 29 Nov 2026 01:51:18 GMT"
+    },
+    {
+      "title": "Zelenskyj vil begrense medienes dekning av russiske angrep",
+      "link": "https://www.nrk.no/nyheter/zelenskyj-vil-begrense-medienes-dekning-av-russiske-angrep-1.18090347",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Sun, 29 Nov 2026 00:57:35 GMT"
+    },
+    {
+      "title": "Bondi Beach-helt får Australias høyeste tapperhetsutmerkelse",
+      "link": "https://www.nrk.no/nyheter/bondi-beach-helt-far-australias-hoyeste-tapperhetsutmerkelse-1.18090343",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 29 Nov 2026 00:37:57 GMT"
+    },
+    {
+      "title": "Bil kjørte inn i bygning i Porsgrunn",
+      "link": "https://www.nrk.no/nyheter/bil-kjorte-inn-i-bygning-i-porsgrunn-1.18090342",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 28 Nov 2026 22:11:04 GMT"
+    },
+    {
+      "title": "Jordskjelv i Los Angeles",
+      "link": "https://www.nrk.no/nyheter/jordskjelv-i-los-angeles-1.18090319",
+      "category": "USA",
+      "pubDate": "Sat, 28 Nov 2026 21:20:29 GMT"
+    },
     {
       "title": "Titusener deltar i demonstrasjon for EU i Georgia",
       "link": "https://www.nrk.no/nyheter/titusener-deltar-i-demonstrasjon-for-eu-i-georgia-1.18090304",
       "category": "Georgia",
       "pubDate": "Sat, 28 Nov 2026 20:40:03 GMT"
-    },
-    {
-      "title": "Åtte utenriksministre oppfordrer palestinerne til å holde valg",
-      "link": "https://www.nrk.no/nyheter/atte-utenriksministre-oppfordrer-palestinerne-til-a-holde-valg-1.18090294",
-      "category": "Palestina",
-      "pubDate": "Sat, 28 Nov 2026 19:01:46 GMT"
-    },
-    {
-      "title": "Gårdsbrann i Holmestrand – flere hundre griser evakueres",
-      "link": "https://www.nrk.no/nyheter/gardsbrann-i-holmestrand-_-flere-hundre-griser-evakueres-1.18090266",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 28 Nov 2026 18:27:24 GMT"
-    },
-    {
-      "title": "Balkong løsnet og falt i uvær på Melkøya-anlegget",
-      "link": "https://www.nrk.no/nyheter/balkong-losnet-og-falt-i-uvaer-pa-melkoya-anlegget-1.18090250",
-      "category": "Melkøya",
-      "pubDate": "Sat, 28 Nov 2026 17:24:07 GMT"
-    },
-    {
-      "title": "Netanyahu: Villig til å la Eisenskot være statsminister",
-      "link": "https://www.nrk.no/nyheter/netanyahu_-villig-til-a-la-eisenskot-vaere-statsminister-1.18090244",
-      "category": "Israel",
-      "pubDate": "Sat, 28 Nov 2026 16:31:16 GMT"
-    },
-    {
-      "title": "Ukrainske angrep mot russiske oljeanlegg",
-      "link": "https://www.nrk.no/nyheter/ukrainske-angrep-mot-russiske-oljeanlegg-1.18090221",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Sat, 28 Nov 2026 16:05:32 GMT"
     }
   ]
 }
