@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-11-30T10:21:05.969Z",
+  "updatedAt": "2026-11-30T23:34:03.262Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Duterte nekter straffskyld",
-      "link": "https://www.nrk.no/nyheter/duterte-nekter-straffskyld-1.18090690",
-      "category": "Filippinene",
-      "pubDate": "Mon, 30 Nov 2026 09:24:09 GMT"
-    },
-    {
-      "title": "Alvorlig arbeidsulykke i Oslo",
-      "link": "https://www.nrk.no/nyheter/alvorlig-arbeidsulykke-i-oslo-1.18090664",
-      "category": "NRK Nyheter",
-      "pubDate": "Mon, 30 Nov 2026 08:49:57 GMT"
-    },
-    {
-      "title": "Sveits lemper på reglene for våpeneksport",
-      "link": "https://www.nrk.no/nyheter/sveits-lemper-pa-reglene-for-vapeneksport-1.18090625",
-      "category": "Sveits",
-      "pubDate": "Mon, 30 Nov 2026 03:56:15 GMT"
-    },
-    {
-      "title": "Kim Jong-un skal på statsbesøk til Kina",
-      "link": "https://www.nrk.no/nyheter/kim-jong-un-skal-pa-statsbesok-til-kina-1.18090618",
+      "title": "Kim Jong-un på vei til Kina, ifølge KCNA",
+      "link": "https://www.nrk.no/nyheter/kim-jong-un-pa-vei-til-kina_-ifolge-kcna-1.18091158",
       "category": "Nord-Korea",
-      "pubDate": "Mon, 30 Nov 2026 03:43:04 GMT"
+      "pubDate": "Mon, 30 Nov 2026 21:26:24 GMT"
     },
     {
-      "title": "Tsunamivarsel avblåst etter kraftig jordskjelv ved Alaska",
-      "link": "https://www.nrk.no/nyheter/tsunamivarsel-avblast-etter-kraftig-jordskjelv-ved-alaska-1.18090623",
-      "category": "Jordskjelv i Stillehavet",
-      "pubDate": "Mon, 30 Nov 2026 03:21:59 GMT"
+      "title": "Seks savnet og 15 såret etter båteksplosjon i Colombia",
+      "link": "https://www.nrk.no/nyheter/seks-savnet-og-15-saret-etter-bateksplosjon-i-colombia-1.18091156",
+      "category": "Colombia",
+      "pubDate": "Mon, 30 Nov 2026 20:46:42 GMT"
     },
     {
-      "title": "Jordskjelv i India på 5,1",
-      "link": "https://www.nrk.no/nyheter/jordskjelv-i-india-pa-5_1-1.18090622",
-      "category": "India",
-      "pubDate": "Mon, 30 Nov 2026 03:18:46 GMT"
+      "title": "Tre drept i russisk angrep på bil i Kramatorsk",
+      "link": "https://www.nrk.no/nyheter/tre-drept-i-russisk-angrep-pa-bil-i-kramatorsk-1.18091150",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Mon, 30 Nov 2026 20:14:39 GMT"
+    },
+    {
+      "title": "Tate-brødrene ber om løslatelse",
+      "link": "https://www.nrk.no/nyheter/tate-brodrene-ber-om-loslatelse-1.18091147",
+      "category": "Andrew Tate",
+      "pubDate": "Mon, 30 Nov 2026 19:29:29 GMT"
+    },
+    {
+      "title": "To ran i Østfold",
+      "link": "https://www.nrk.no/nyheter/to-ran-i-ostfold-1.18091145",
+      "category": "Nyhetssenter Østfold",
+      "pubDate": "Mon, 30 Nov 2026 19:17:33 GMT"
+    },
+    {
+      "title": "Norse begjærer seg konkurs",
+      "link": "https://www.nrk.no/nyheter/norse-begjaerer-seg-konkurs-1.18091112",
+      "category": "Flybransjen",
+      "pubDate": "Mon, 30 Nov 2026 19:02:37 GMT"
     }
   ]
 }
