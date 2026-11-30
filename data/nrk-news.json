@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-11-29T18:37:59.686Z",
+  "updatedAt": "2026-11-30T01:09:37.113Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Tallet på ebola-dødsfall i Kongo har passert 6000",
+      "link": "https://www.nrk.no/nyheter/tallet-pa-ebola-dodsfall-i-kongo-har-passert-6000-1.18090610",
+      "category": "Ebola",
+      "pubDate": "Sun, 29 Nov 2026 22:39:58 GMT"
+    },
+    {
+      "title": "Israel slipper internasjonal styrke inn i Gaza",
+      "link": "https://www.nrk.no/nyheter/israel-slipper-internasjonal-styrke-inn-i-gaza-1.18090465",
+      "category": "Krigen i Gaza",
+      "pubDate": "Sun, 29 Nov 2026 20:11:34 GMT"
+    },
     {
       "title": "Valgdeltakelsen i Spania er den høyeste på 40 år",
       "link": "https://www.nrk.no/nyheter/valgdeltakelsen-i-spania-er-den-hoyeste-pa-40-ar-1.18090527",
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/fortsatt-_betydelige-uenigheter_-om-samlingsregjering-i-israel-1.18090451",
       "category": "Israel",
       "pubDate": "Sun, 29 Nov 2026 12:50:30 GMT"
-    },
-    {
-      "title": "Steenstrup og Zuccarellostiftelsen får ærespris",
-      "link": "https://www.nrk.no/nyheter/steenstrup-og-zuccarellostiftelsen-far-aerespris-1.18090437",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 29 Nov 2026 12:41:39 GMT"
-    },
-    {
-      "title": "Mann funnet død i vannet i Stavanger sentrum",
-      "link": "https://www.nrk.no/nyheter/mann-funnet-dod-i-vannet-i-stavanger-sentrum-1.18090430",
-      "category": "Nyheter fra Rogaland",
-      "pubDate": "Sun, 29 Nov 2026 12:05:26 GMT"
     }
   ]
 }
