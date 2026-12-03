@@ -8,6 +8,8 @@
   const statusEl = $("hexStatus");
   const infoEl = $("hexInfo");
   const paletteEl = $("palette");
+  const rgbResultEl = $("hexRgbResult");
+  const rgbCopyBtn = $("hexRgbCopyBtn");
 
   function setStatus(msg) {
     statusEl.textContent = msg;
@@ -24,6 +26,24 @@
 
     if (!/^[0-9a-fA-F]{6}$/.test(h)) return null;
     return h.toUpperCase();
+  }
+
+  function updateRgbResult(rawHex) {
+    const hex6 = normalizeHex(rawHex);
+    if (!hex6) {
+      rgbResultEl.textContent = "Ugyldig HEX";
+      rgbResultEl.dataset.rgb = "";
+      rgbCopyBtn.disabled = true;
+      return;
+    }
+
+    const red = parseInt(hex6.slice(0, 2), 16);
+    const green = parseInt(hex6.slice(2, 4), 16);
+    const blue = parseInt(hex6.slice(4, 6), 16);
+    const rgb = `rgb(${red}, ${green}, ${blue})`;
+    rgbResultEl.textContent = rgb;
+    rgbResultEl.dataset.rgb = rgb;
+    rgbCopyBtn.disabled = false;
   }
 
   async function fetchColorInfo(hex6) {
@@ -114,6 +134,7 @@
     const hexWithHash = `#${hex6}`;
     colorPicker.value = hexWithHash;
     hexInput.value = hexWithHash;
+    updateRgbResult(hexWithHash);
 
     try {
       const [info, scheme] = await Promise.all([
@@ -133,8 +154,28 @@
   function wireUp() {
     //default
     if (!hexInput.value) hexInput.value = "#BA91FF";
+    updateRgbResult(hexInput.value);
+
+    hexInput.addEventListener("input", () => updateRgbResult(hexInput.value));
 
     fetchBtn.addEventListener("click", () => loadFromHex(hexInput.value));
+
+    rgbCopyBtn.addEventListener("click", async () => {
+      const rgb = rgbResultEl.dataset.rgb;
+      if (!rgb) return;
+
+      try {
+        await navigator.clipboard.writeText(rgb);
+      } catch {
+        const tmp = document.createElement("textarea");
+        tmp.value = rgb;
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        tmp.remove();
+      }
+      setStatus(`Kopierte ${rgb}`);
+    });
 
     //enter i input
     hexInput.addEventListener("keydown", (e) => {
