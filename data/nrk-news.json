@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-04T08:53:20.205Z",
+  "updatedAt": "2026-12-04T17:46:08.667Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Verdens økonomiske forum (WEF) utnevner Christine Lagarde til styreleder",
+      "link": "https://www.nrk.no/nyheter/verdens-okonomiske-forum-_wef_-utnevner-christine-lagarde-til-styreleder-1.18093327",
+      "category": "NRK Nyheter",
+      "pubDate": "Fri, 04 Dec 2026 17:30:35 GMT"
+    },
+    {
+      "title": "Over 100 overgrepsmistenkte skoleansatte suspendert i Paris i år",
+      "link": "https://www.nrk.no/nyheter/over-100-overgrepsmistenkte-skoleansatte-suspendert-i-paris-i-ar-1.18093275",
+      "category": "Frankrike",
+      "pubDate": "Fri, 04 Dec 2026 15:23:17 GMT"
+    },
+    {
+      "title": "Trump tror ikke Putin deltar på G20-møte",
+      "link": "https://www.nrk.no/nyheter/trump-tror-ikke-putin-deltar-pa-g20-mote-1.18093269",
+      "category": "Donald Trump",
+      "pubDate": "Fri, 04 Dec 2026 13:52:34 GMT"
+    },
+    {
+      "title": "Posten og Helthjem skal levere aviser i distriktet",
+      "link": "https://www.nrk.no/nyheter/posten-og-helthjem-skal-levere-aviser-i-distriktet-1.18093260",
+      "category": "Posten",
+      "pubDate": "Fri, 04 Dec 2026 13:49:22 GMT"
+    },
+    {
+      "title": "Operaen opptrer på Tons of Rock",
+      "link": "https://www.nrk.no/kultur/operaen-opptrer-pa-tons-of-rock-1.18093097",
+      "category": "Musikk",
+      "pubDate": "Fri, 04 Dec 2026 09:13:56 GMT"
+    },
     {
       "title": "Minst 62 drept i opptøyer i Indonesia",
       "link": "https://www.nrk.no/nyheter/minst-62-drept-i-opptoyer-i-indonesia-1.18093045",
       "category": "Indonesia",
       "pubDate": "Fri, 04 Dec 2026 06:20:17 GMT"
-    },
-    {
-      "title": "Eksen til partert Hongkong-kjendis kjent skyldig i drap",
-      "link": "https://www.nrk.no/nyheter/eksen-til-partert-hongkong-kjendis-kjent-skyldig-i-drap-1.18093039",
-      "category": "NRK Nyheter",
-      "pubDate": "Fri, 04 Dec 2026 04:54:59 GMT"
-    },
-    {
-      "title": "Hongkong-aktivist Joshua Wong anker dom",
-      "link": "https://www.nrk.no/nyheter/hongkong-aktivist-joshua-wong-anker-dom-1.18093035",
-      "category": "Kina",
-      "pubDate": "Fri, 04 Dec 2026 04:45:08 GMT"
-    },
-    {
-      "title": "USA: Demokratane har sikra 260 seter i representanthuset",
-      "link": "https://www.nrk.no/nyheter/usa_-demokratane-har-sikra-260-seter-i-representanthuset-1.18093030",
-      "category": "USA",
-      "pubDate": "Fri, 04 Dec 2026 04:37:27 GMT"
-    },
-    {
-      "title": "EU gir 175 millioner euro til Syria",
-      "link": "https://www.nrk.no/nyheter/eu-gir-175-millioner-euro-til-syria-1.18093026",
-      "category": "Syria",
-      "pubDate": "Fri, 04 Dec 2026 03:59:46 GMT"
-    },
-    {
-      "title": "Opposisjonsleiar tilbake i Venezuela",
-      "link": "https://www.nrk.no/nyheter/opposisjonsleiar-tilbake-i-venezuela-1.18093027",
-      "category": "Venezuela",
-      "pubDate": "Fri, 04 Dec 2026 02:48:29 GMT"
     }
   ]
 }
