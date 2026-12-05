@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-05T08:50:53.708Z",
+  "updatedAt": "2026-12-05T17:48:41.340Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Åtte gisler drept, ifølge Pakistans regjering",
+      "link": "https://www.nrk.no/nyheter/atte-gisler-drept_-ifolge-pakistans-regjering-1.18093650",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 05 Dec 2026 17:24:25 GMT"
+    },
+    {
+      "title": "Aftenposten: Finsk foreldrepar varetektsfengslet i fire uker",
+      "link": "https://www.nrk.no/nyheter/aftenposten_-finsk-foreldrepar-varetektsfengslet-i-fire-uker-1.18093594",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 05 Dec 2026 15:19:19 GMT"
+    },
+    {
+      "title": "EU advarer om mulige russiske krigsforbrytelser",
+      "link": "https://www.nrk.no/nyheter/eu-advarer-om-mulige-russiske-krigsforbrytelser--1.18093487",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Sat, 05 Dec 2026 11:15:07 GMT"
+    },
     {
       "title": "Motstridende meldinger fra Iran om nedskutt amerikansk jagerfly",
       "link": "https://www.nrk.no/nyheter/motstridende-meldinger-fra-iran-om-nedskutt-amerikansk-jagerfly-1.18093482",
@@ -15,28 +33,10 @@
       "pubDate": "Sat, 05 Dec 2026 04:37:35 GMT"
     },
     {
-      "title": "Fotgjenger til sykehus etter å ha blitt påkjørt i Skien",
-      "link": "https://www.nrk.no/nyheter/fotgjenger-til-sykehus-etter-a-ha-blitt-pakjort-i-skien-1.18093477",
+      "title": "Fotgjenger død etter påkjørsel i Skien",
+      "link": "https://www.nrk.no/nyheter/fotgjenger-dod-etter-pakjorsel-i-skien-1.18093477",
       "category": "high",
       "pubDate": "Sat, 05 Dec 2026 02:13:58 GMT"
-    },
-    {
-      "title": "Flere døde i tunnelbrann i Kina",
-      "link": "https://www.nrk.no/nyheter/flere-dode-i-tunnelbrann-i-kina-1.18093476",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 05 Dec 2026 01:54:34 GMT"
-    },
-    {
-      "title": "Anker ny stans i byggingen av Trumps triumfbue",
-      "link": "https://www.nrk.no/nyheter/anker-ny-stans-i-byggingen-av-trumps-triumfbue-1.18093473",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 05 Dec 2026 01:26:21 GMT"
-    },
-    {
-      "title": "Trump har benådet jazzlegenden Billie Holiday",
-      "link": "https://www.nrk.no/nyheter/trump-har-benadet-jazzlegenden-billie-holiday-1.18093471",
-      "category": "NRK Nyheter",
-      "pubDate": "Fri, 04 Dec 2026 23:29:36 GMT"
     }
   ]
 }
