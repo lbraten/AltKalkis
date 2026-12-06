@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-06T06:21:42.820Z",
+  "updatedAt": "2026-12-06T15:53:39.460Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "823 båtflyktninger ankom Storbritannia lørdag",
+      "link": "https://www.nrk.no/nyheter/823-batflyktninger-ankom-storbritannia-lordag-1.18093908",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 06 Dec 2026 13:55:59 GMT"
+    },
+    {
+      "title": "Senator Chuck Schumer tar ikke gjenvalg",
+      "link": "https://www.nrk.no/nyheter/senator-chuck-schumer-tar-ikke-gjenvalg-1.18093781",
+      "category": "USA",
+      "pubDate": "Sun, 06 Dec 2026 10:15:21 GMT"
+    },
     {
       "title": "To personer beskutt i Oslo",
       "link": "https://www.nrk.no/nyheter/to-personer-beskutt-i-oslo--1.18093778",
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/flere-saret-i-russisk-angrep-pa-zaporizjzja-1.18093774",
       "category": "Krigen i Ukraina",
       "pubDate": "Sun, 06 Dec 2026 02:27:26 GMT"
-    },
-    {
-      "title": "Surfer angrepet av Hai i Australia",
-      "link": "https://www.nrk.no/nyheter/surfer-angrepet-av-hai-i-australia-1.18093773",
-      "category": "Australia",
-      "pubDate": "Sun, 06 Dec 2026 00:43:25 GMT"
-    },
-    {
-      "title": "Pakistan: Flere drept i gisselaksjon",
-      "link": "https://www.nrk.no/nyheter/pakistan_-flere-drept-i-gisselaksjon-1.18093650",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 05 Dec 2026 17:24:25 GMT"
     }
   ]
 }
