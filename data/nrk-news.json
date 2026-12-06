@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-06T15:53:39.460Z",
+  "updatedAt": "2026-12-06T22:40:05.224Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "USA: Jagerfly styrtet etter feil fra annet amerikansk fly",
+      "link": "https://www.nrk.no/nyheter/usa_-jagerfly-styrtet-etter-feil-fra-annet-amerikansk-fly-1.18094036",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 06 Dec 2026 20:51:28 GMT"
+    },
+    {
+      "title": "Israel: Kan bli regjering uten Netanyahu",
+      "link": "https://www.nrk.no/nyheter/israel_-kan-bli-regjering-uten-netanyahu-1.18093995",
+      "category": "Israel",
+      "pubDate": "Sun, 06 Dec 2026 19:19:06 GMT"
+    },
+    {
+      "title": "KrF: Uaktuelt å hjelpe Støre",
+      "link": "https://www.nrk.no/nyheter/krf_-uaktuelt-a-hjelpe-store-1.18093921",
+      "category": "Norsk politikk",
+      "pubDate": "Sun, 06 Dec 2026 16:43:33 GMT"
+    },
     {
       "title": "823 båtflyktninger ankom Storbritannia lørdag",
       "link": "https://www.nrk.no/nyheter/823-batflyktninger-ankom-storbritannia-lordag-1.18093908",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/to-personer-beskutt-i-oslo--1.18093778",
       "category": "high",
       "pubDate": "Sun, 06 Dec 2026 03:52:02 GMT"
-    },
-    {
-      "title": "Taxisjåfør pågrepet etter slagsmål og bruk av skrutrekker",
-      "link": "https://www.nrk.no/nyheter/taxisjafor-pagrepet-etter-slagsmal-og-bruk-av-skrutrekker-1.18093777",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 06 Dec 2026 03:46:42 GMT"
-    },
-    {
-      "title": "To hardt skadd etter utforkjøring i Telemark",
-      "link": "https://www.nrk.no/nyheter/-to-hardt-skadd-etter-utforkjoring-i-telemark-1.18093776",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 06 Dec 2026 03:34:40 GMT"
-    },
-    {
-      "title": "Flere såret i russisk angrep på Zaporizjzja",
-      "link": "https://www.nrk.no/nyheter/flere-saret-i-russisk-angrep-pa-zaporizjzja-1.18093774",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Sun, 06 Dec 2026 02:27:26 GMT"
     }
   ]
 }
