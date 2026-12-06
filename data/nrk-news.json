@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-05T23:53:22.122Z",
+  "updatedAt": "2026-12-06T06:21:42.820Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "To personer beskutt i Oslo",
+      "link": "https://www.nrk.no/nyheter/to-personer-beskutt-i-oslo--1.18093778",
+      "category": "high",
+      "pubDate": "Sun, 06 Dec 2026 03:52:02 GMT"
+    },
+    {
+      "title": "Taxisjåfør pågrepet etter slagsmål og bruk av skrutrekker",
+      "link": "https://www.nrk.no/nyheter/taxisjafor-pagrepet-etter-slagsmal-og-bruk-av-skrutrekker-1.18093777",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 06 Dec 2026 03:46:42 GMT"
+    },
+    {
+      "title": "To hardt skadd etter utforkjøring i Telemark",
+      "link": "https://www.nrk.no/nyheter/-to-hardt-skadd-etter-utforkjoring-i-telemark-1.18093776",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 06 Dec 2026 03:34:40 GMT"
+    },
+    {
+      "title": "Flere såret i russisk angrep på Zaporizjzja",
+      "link": "https://www.nrk.no/nyheter/flere-saret-i-russisk-angrep-pa-zaporizjzja-1.18093774",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Sun, 06 Dec 2026 02:27:26 GMT"
+    },
+    {
+      "title": "Surfer angrepet av Hai i Australia",
+      "link": "https://www.nrk.no/nyheter/surfer-angrepet-av-hai-i-australia-1.18093773",
+      "category": "Australia",
+      "pubDate": "Sun, 06 Dec 2026 00:43:25 GMT"
+    },
     {
       "title": "Pakistan: Flere drept i gisselaksjon",
       "link": "https://www.nrk.no/nyheter/pakistan_-flere-drept-i-gisselaksjon-1.18093650",
       "category": "NRK Nyheter",
       "pubDate": "Sat, 05 Dec 2026 17:24:25 GMT"
-    },
-    {
-      "title": "Aftenposten: Finsk foreldrepar varetektsfengslet i fire uker",
-      "link": "https://www.nrk.no/nyheter/aftenposten_-finsk-foreldrepar-varetektsfengslet-i-fire-uker-1.18093594",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 05 Dec 2026 15:19:19 GMT"
-    },
-    {
-      "title": "EU advarer om mulige russiske krigsforbrytelser",
-      "link": "https://www.nrk.no/nyheter/eu-advarer-om-mulige-russiske-krigsforbrytelser--1.18093487",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Sat, 05 Dec 2026 11:15:07 GMT"
-    },
-    {
-      "title": "Motstridende meldinger fra Iran om nedskutt amerikansk jagerfly",
-      "link": "https://www.nrk.no/nyheter/motstridende-meldinger-fra-iran-om-nedskutt-amerikansk-jagerfly-1.18093482",
-      "category": "Krigen i Midtøsten",
-      "pubDate": "Sat, 05 Dec 2026 07:20:21 GMT"
-    },
-    {
-      "title": "Mike Waltz blir ny pressesekretær i Det kvite hus",
-      "link": "https://www.nrk.no/nyheter/mike-waltz-blir-ny-pressesekretaer-i-det-kvite-hus-1.18093480",
-      "category": "USA",
-      "pubDate": "Sat, 05 Dec 2026 04:37:35 GMT"
-    },
-    {
-      "title": "Fotgjenger død etter påkjørsel i Skien",
-      "link": "https://www.nrk.no/nyheter/fotgjenger-dod-etter-pakjorsel-i-skien-1.18093477",
-      "category": "high",
-      "pubDate": "Sat, 05 Dec 2026 02:13:58 GMT"
     }
   ]
 }
