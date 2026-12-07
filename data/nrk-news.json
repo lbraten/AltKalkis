@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-07T04:03:28.066Z",
+  "updatedAt": "2026-12-07T15:59:26.653Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Over 20 sivile drept i droneangrep i Sudan",
-      "link": "https://www.nrk.no/nyheter/over-20-sivile-drept-i-droneangrep-i-sudan-1.18094067",
-      "category": "Sudan",
-      "pubDate": "Mon, 07 Dec 2026 00:48:07 GMT"
+      "title": "UD endrer reiseadvarselen for deler av Malaysia",
+      "link": "https://www.nrk.no/nyheter/ud-endrer-reiseadvarselen-for-deler-av-malaysia-1.18094368",
+      "category": "UDs reiseadvarsel",
+      "pubDate": "Mon, 07 Dec 2026 14:08:35 GMT"
     },
     {
-      "title": "Buss overtent i Rana",
-      "link": "https://www.nrk.no/nyheter/buss-overtent-i-rana-1.18094066",
-      "category": "NRK Nyheter",
-      "pubDate": "Mon, 07 Dec 2026 00:35:08 GMT"
+      "title": "Fjerner reiseadvarselen for Cuba",
+      "link": "https://www.nrk.no/nyheter/fjerner-reiseadvarselen-for-cuba-1.18094365",
+      "category": "UDs reiseadvarsel",
+      "pubDate": "Mon, 07 Dec 2026 13:52:07 GMT"
     },
     {
-      "title": "Ebola-mistanke i Australia",
-      "link": "https://www.nrk.no/nyheter/ebola-mistanke-i-australia-1.18094065",
+      "title": "Krym-innbyggere må belage seg på jevnlige strømbrudd i vinter",
+      "link": "https://www.nrk.no/nyheter/krym-innbyggere-ma-belage-seg-pa-jevnlige-strombrudd-i-vinter-1.18094353",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Mon, 07 Dec 2026 13:48:16 GMT"
+    },
+    {
+      "title": "Nigeria erklærer seg ebola-fritt",
+      "link": "https://www.nrk.no/nyheter/nigeria-erklaerer-seg-ebola-fritt-1.18094166",
       "category": "Ebola",
-      "pubDate": "Mon, 07 Dec 2026 00:31:49 GMT"
+      "pubDate": "Mon, 07 Dec 2026 10:28:26 GMT"
     },
     {
-      "title": "Tenåringsgutt skutt og drept sør for Stockholm",
-      "link": "https://www.nrk.no/nyheter/tenaringsgutt-skutt-og-drept-sor-for-stockholm-1.18094063",
-      "category": "Sverige",
-      "pubDate": "Sun, 06 Dec 2026 23:53:00 GMT"
+      "title": "Reuters: NSA vurderer streng regulering av KI-bruk til å bryte kryptering",
+      "link": "https://www.nrk.no/nyheter/reuters_-nsa-vurderer-streng-regulering-av-ki-bruk-til-a-bryte-kryptering-1.18094144",
+      "category": "Kunstig intelligens",
+      "pubDate": "Mon, 07 Dec 2026 09:47:34 GMT"
     },
     {
-      "title": "USA: Jagerfly styrtet etter feil fra annet amerikansk fly",
-      "link": "https://www.nrk.no/nyheter/usa_-jagerfly-styrtet-etter-feil-fra-annet-amerikansk-fly-1.18094036",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 06 Dec 2026 20:51:28 GMT"
-    },
-    {
-      "title": "Israel: Kan bli regjering uten Netanyahu",
-      "link": "https://www.nrk.no/nyheter/israel_-kan-bli-regjering-uten-netanyahu-1.18093995",
-      "category": "Israel",
-      "pubDate": "Sun, 06 Dec 2026 19:19:06 GMT"
+      "title": "Kraftige reaksjoner fra LO på statsbudsjettet",
+      "link": "https://www.nrk.no/nyheter/kraftige-reaksjoner-fra-lo-pa-statsbudsjettet-1.18094143",
+      "category": "Statsbudsjettet 2027",
+      "pubDate": "Mon, 07 Dec 2026 09:18:27 GMT"
     }
   ]
 }
