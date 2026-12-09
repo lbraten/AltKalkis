@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-08T16:25:13.638Z",
+  "updatedAt": "2026-12-09T02:00:56.801Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Saudi-Arabia: 13 såret i Riyadh",
+      "link": "https://www.nrk.no/nyheter/saudi-arabia_-13-saret-i-riyadh-1.18095003",
+      "category": "Saudi-Arabia",
+      "pubDate": "Wed, 09 Dec 2026 01:52:37 GMT"
+    },
+    {
+      "title": "Zelenskyj om krigsvinteren: – Frykter for samholdet",
+      "link": "https://www.nrk.no/nyheter/zelenskyj-om-krigsvinteren_-_-frykter-for-samholdet-1.18095002",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Wed, 09 Dec 2026 00:59:58 GMT"
+    },
+    {
+      "title": "14,5 tonn narkotika tatt i Costa Rica",
+      "link": "https://www.nrk.no/nyheter/14_5-tonn-narkotika-tatt-i-costa-rica-1.18094994",
+      "category": "Narkotikasmugling",
+      "pubDate": "Tue, 08 Dec 2026 23:57:12 GMT"
+    },
+    {
+      "title": "AFP: Skyskraper i Riyadh truffet av prosjektil",
+      "link": "https://www.nrk.no/nyheter/afp_-skyskraper-i-riyadh-truffet-av-prosjektil-1.18094987",
+      "category": "Saudi-Arabia",
+      "pubDate": "Tue, 08 Dec 2026 22:48:35 GMT"
+    },
+    {
+      "title": "Reuters: Skal avholdes møte om sikkerhet etter Ukraina-krigen",
+      "link": "https://www.nrk.no/nyheter/reuters_-skal-avholdes-mote-om-sikkerhet-etter-ukraina-krigen-1.18094902",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Tue, 08 Dec 2026 17:43:59 GMT"
+    },
     {
       "title": "Frankrike skal bygge flere kjernekraftverk",
       "link": "https://www.nrk.no/nyheter/frankrike-skal-bygge-flere-kjernekraftverk-1.18094890",
       "category": "Frankrike",
       "pubDate": "Tue, 08 Dec 2026 15:35:41 GMT"
-    },
-    {
-      "title": "AOC blir ikke presidentkandidat i USA",
-      "link": "https://www.nrk.no/nyheter/aoc-blir-ikke-presidentkandidat-i-usa-1.18094798",
-      "category": "USA",
-      "pubDate": "Tue, 08 Dec 2026 15:10:15 GMT"
-    },
-    {
-      "title": "VG: Dronning Sonja forkjølet – uteblir fra prinsesse Astrids minnemottakelse",
-      "link": "https://www.nrk.no/nyheter/vg_-dronning-sonja-forkjolet-_-uteblir-fra-prinsesse-astrids-minnemottakelse-1.18094610",
-      "category": "Kongefamilien",
-      "pubDate": "Tue, 08 Dec 2026 13:14:45 GMT"
-    },
-    {
-      "title": "Ytre høyre-partiet AfD får regjeringsmakt i Sachsen-Anhalt",
-      "link": "https://www.nrk.no/nyheter/ytre-hoyre-partiet-afd-far-regjeringsmakt-i-sachsen-anhalt-1.18094696",
-      "category": "Tyskland",
-      "pubDate": "Tue, 08 Dec 2026 11:42:13 GMT"
-    },
-    {
-      "title": "Fredsprisvinner Navi Pillay på norsk jord",
-      "link": "https://www.nrk.no/nyheter/fredsprisvinner-navi-pillay-pa-norsk-jord-1.18094650",
-      "category": "Nobels fredspris",
-      "pubDate": "Tue, 08 Dec 2026 10:17:59 GMT"
-    },
-    {
-      "title": "NRK flyttar 100 årsverk frå Oslo",
-      "link": "https://www.nrk.no/nyheter/nrk-flyttar-100-arsverk-fra-oslo-1.18094648",
-      "category": "NRK",
-      "pubDate": "Tue, 08 Dec 2026 10:10:25 GMT"
     }
   ]
 }
