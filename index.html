@@ -110,6 +110,7 @@
 
                         <div class="sidebar__category">Verktøy</div>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="textCleanerCard" checked><span>KI tekst renser</span></label>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="textCounterCard" checked><span>Antall tegn og ord</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="markdownConverterCard" checked><span>Markdown Converter</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="ameToBreCard" checked><span>American → British English</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="colorWidget" checked><span>Hex / fargepalett</span></label>
@@ -330,6 +331,18 @@
                     </div>
                     <p id="textCleanerStatus" class="chart-meta-status" aria-live="polite"></p>
                     <textarea id="textCleanerOutput" class="text-cleaner-output" rows="6" placeholder="Renset tekst vises her" readonly></textarea>
+                </div>
+            </div>
+
+            <div class="bordershadow card--m" id="textCounterCard">
+                <h2>Antall tegn og ord</h2>
+                <div class="text-counter-grid">
+                    <textarea id="textCounterInput" class="text-counter-input" rows="8" placeholder="Skriv eller lim inn tekst her" aria-label="Tekst som skal telles"></textarea>
+                    <p class="text-counter-results" aria-live="polite">
+                        Tegn: <span id="textCounterCharacters">0</span>
+                        <span aria-hidden="true"> · </span>
+                        Ord: <span id="textCounterWords">0</span>
+                    </p>
                 </div>
             </div>
 

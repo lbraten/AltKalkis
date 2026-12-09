@@ -422,6 +422,22 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    //tekstteller
+    const textCounterInput = document.getElementById("textCounterInput");
+    const textCounterCharacters = document.getElementById("textCounterCharacters");
+    const textCounterWords = document.getElementById("textCounterWords");
+    if (textCounterInput && textCounterCharacters && textCounterWords) {
+        const updateTextCounter = () => {
+            const text = textCounterInput.value;
+            const trimmedText = text.trim();
+            textCounterCharacters.textContent = String(Array.from(text).length);
+            textCounterWords.textContent = String(trimmedText ? trimmedText.split(/\s+/u).length : 0);
+        };
+
+        textCounterInput.addEventListener("input", updateTextCounter);
+        updateTextCounter();
+    }
+
     //markdown converter
     const markdownConverterInput = document.getElementById("markdownConverterInput");
     const markdownConverterStatus = document.getElementById("markdownConverterStatus");
@@ -7013,6 +7029,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 description: "Alle verktøy som konverterer innhold, enheter eller formater samlet på ett sted.",
                 cardIds: [
                     "textCleanerCard",
+                    "textCounterCard",
                     "markdownConverterCard",
                     "ameToBreCard",
                     "unitConverterCard",
