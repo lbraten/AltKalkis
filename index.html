@@ -417,9 +417,17 @@
             <!-- Alderskalkulator -->
             <div class="bordershadow card--s" id="ageCard">
                 <h2>Alder</h2>
-                <input id="birthDate" type="date" />
+                <label class="unit-converter-field" for="birthDate">
+                    <span>Fødselsdato (dag/måned/år)</span>
+                    <input id="birthDate" type="text" placeholder="DD.MM.ÅÅÅÅ" maxlength="10" />
+                </label>
+                <label class="unit-converter-field" for="birthTime">
+                    <span>Fødselsklokkeslett (24 timer, standard 00:00)</span>
+                    <input id="birthTime" type="text" value="00:00" placeholder="TT:MM eller TT:MM:SS" maxlength="8" />
+                </label>
                 <div class="percentResult">
                     <p id="ageResult">Omtrent ...</p>
+                    <p id="ageDetails"></p>
                 </div>
                 <div class="age-lookup-grid">
                     <p class="protein-helper">Slå opp fødselsår fra alder og dato.</p>

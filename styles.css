@@ -947,6 +947,11 @@ div.background1 {
     min-height: 1.4em;
 }
 
+#ageDetails {
+    margin: 0;
+    white-space: pre-line;
+}
+
 .date-diff-row {
     display: flex;
     gap: 0.75rem;
@@ -1010,7 +1015,9 @@ button.vanligknapp {
 /* Inputfelter */
 input[type="number"],
 input[type="date"],
-input[type="time"] {
+input[type="time"],
+#birthDate,
+#birthTime {
     box-sizing: border-box;
     max-width: 100%;
     padding: 1rem 1rem;

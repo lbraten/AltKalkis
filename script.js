@@ -1362,7 +1362,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
     //alderskalkulator
     const birthDateInput = document.getElementById("birthDate");
+    const birthTimeInput = document.getElementById("birthTime");
     const ageResultEl = document.getElementById("ageResult");
+    const ageDetailsEl = document.getElementById("ageDetails");
     const ageLookupAgeInput = document.getElementById("ageLookupAge");
     const ageLookupDateInput = document.getElementById("ageLookupDate");
     const ageLookupModeSelect = document.getElementById("ageLookupMode");
@@ -1383,6 +1385,13 @@ document.addEventListener("DOMContentLoaded", () => {
         return date;
     };
 
+    const parseBirthDate = (value) => {
+        const match = /^(\d{1,2})[./](\d{1,2})[./](\d{4})$/.exec(value);
+        if (!match) return null;
+        const [, day, month, year] = match;
+        return parseIsoDate(`${year}-${month.padStart(2, "0")}-${day.padStart(2, "0")}`);
+    };
+
     const formatDateNbNo = (date) => date.toLocaleDateString("nb-NO", {
         day: "2-digit",
         month: "2-digit",
@@ -1390,25 +1399,55 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     const updateAge = () => {
-        if (!birthDateInput || !ageResultEl) return;
+        if (!birthDateInput || !birthTimeInput || !ageResultEl || !ageDetailsEl) return;
         const birthStr = birthDateInput.value;
+        ageDetailsEl.innerText = "";
         if (!birthStr) {
             ageResultEl.innerText = "Omtrent ...";
             return;
         }
-        const birth = parseIsoDate(birthStr);
+        const birth = parseBirthDate(birthStr);
         if (!birth) {
-            ageResultEl.innerText = "Velg en gyldig fødselsdato.";
+            ageResultEl.innerText = "Skriv inn en gyldig fødselsdato (DD.MM.ÅÅÅÅ).";
+            return;
+        }
+        if (!birthTimeInput.value) {
+            ageResultEl.innerText = "Skriv inn et fødselsklokkeslett.";
+            return;
+        }
+        if (!/^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(birthTimeInput.value)) {
+            ageResultEl.innerText = "Bruk 24-timersformatet TT:MM eller TT:MM:SS.";
+            return;
+        }
+        const [hours, minutes, seconds = 0] = birthTimeInput.value.split(":").map(Number);
+        birth.setHours(hours, minutes, seconds, 0);
+        if (birth.getHours() !== hours || birth.getMinutes() !== minutes || birth.getSeconds() !== seconds) {
+            ageResultEl.innerText = "Dette klokkeslettet finnes ikke på fødselsdatoen.";
             return;
         }
         const now = new Date();
         const diffMs = now - birth;
         if (diffMs < 0) {
-            ageResultEl.innerText = "Fødselsdato kan ikke være i fremtiden.";
+            ageResultEl.innerText = "Fødselsdato og klokkeslett kan ikke være i fremtiden.";
             return;
         }
         const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
         const totalWeeks = Math.floor(totalDays / 7);
+        let totalMonths = (now.getFullYear() - birth.getFullYear()) * 12 + now.getMonth() - birth.getMonth();
+        const lastDayOfMonth = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
+        const monthAnniversary = new Date(
+            now.getFullYear(), now.getMonth(), Math.min(birth.getDate(), lastDayOfMonth),
+            hours, minutes, seconds,
+        );
+        if (now < monthAnniversary) totalMonths--;
+        const formatCount = (value) => value.toLocaleString("nb-NO");
+        ageDetailsEl.innerText = [
+            `Hele måneder: ${formatCount(totalMonths)}`,
+            `Hele uker: ${formatCount(totalWeeks)}`,
+            `Timer: ${formatCount(Math.floor(diffMs / (1000 * 60 * 60)))}`,
+            `Minutter: ${formatCount(Math.floor(diffMs / (1000 * 60)))}`,
+            `Sekunder: ${formatCount(Math.floor(diffMs / 1000))}`,
+        ].join("\n");
         const ageInYears = diffMs / (1000 * 60 * 60 * 24 * 365.25);
         const ageRounded = Math.floor(ageInYears * 10) / 10;
         const years = Math.floor(ageInYears);
@@ -1422,7 +1461,13 @@ document.addEventListener("DOMContentLoaded", () => {
         ageResultEl.innerText = `Omtrent ${ageRounded} år (${years} år og ${months} måneder, ca. ${totalWeeks} uker).`;
     };
     if (birthDateInput) birthDateInput.addEventListener("input", updateAge);
+    if (birthTimeInput) birthTimeInput.addEventListener("input", updateAge);
     updateAge();
+    if (birthDateInput && birthTimeInput && ageResultEl && ageDetailsEl) {
+        setInterval(() => {
+            if (birthDateInput.value) updateAge();
+        }, 1000);
+    }
 
     const runAgeLookup = () => {
         if (!ageLookupAgeInput || !ageLookupDateInput || !ageLookupModeSelect || !ageLookupResultEl) return;
