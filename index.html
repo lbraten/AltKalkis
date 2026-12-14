@@ -40,6 +40,10 @@
                     <i data-lucide="palette" aria-hidden="true"></i>
                     <span>Tekst og farge</span>
                 </a>
+                <a class="topbar__route" href="/design" data-route-link="design">
+                    <i data-lucide="paintbrush" aria-hidden="true"></i>
+                    <span>Design</span>
+                </a>
                 <a class="topbar__route" href="/tilfeldigheter" data-route-link="tilfeldigheter">
                     <i data-lucide="dices" aria-hidden="true"></i>
                     <span>Tilfeldigheter</span>
@@ -59,25 +63,29 @@
                 <i data-lucide="layout-dashboard" aria-hidden="true"></i>
                 <span>Oversikt</span>
             </a>
-            <a class="mobile-nav__route" href="/matte-okonomi" data-route-link="matte-okonomi">
+            <a class="mobile-nav__route" href="/matte-okonomi" data-route-link="matte-okonomi" aria-label="Matte og økonomi">
                 <i data-lucide="calculator" aria-hidden="true"></i>
-                <span>Matte og økonomi</span>
+                <span>Matte</span>
             </a>
-            <a class="mobile-nav__route" href="/tid-dato" data-route-link="tid-dato">
+            <a class="mobile-nav__route" href="/tid-dato" data-route-link="tid-dato" aria-label="Tid og dato">
                 <i data-lucide="calendar-clock" aria-hidden="true"></i>
-                <span>Tid og dato</span>
+                <span>Tid</span>
             </a>
-            <a class="mobile-nav__route" href="/tekst-farge" data-route-link="tekst-farge">
+            <a class="mobile-nav__route" href="/tekst-farge" data-route-link="tekst-farge" aria-label="Tekst og farge">
                 <i data-lucide="palette" aria-hidden="true"></i>
-                <span>Tekst og farge</span>
+                <span>Tekst</span>
+            </a>
+            <a class="mobile-nav__route" href="/design" data-route-link="design">
+                <i data-lucide="paintbrush" aria-hidden="true"></i>
+                <span>Design</span>
             </a>
             <a class="mobile-nav__route" href="/tilfeldigheter" data-route-link="tilfeldigheter" aria-label="Tilfeldigheter">
                 <i data-lucide="dices" aria-hidden="true"></i>
                 <span>Tilfeldig</span>
             </a>
-            <a class="mobile-nav__route" href="/vaer-aktuelt" data-route-link="vaer-aktuelt">
+            <a class="mobile-nav__route" href="/vaer-aktuelt" data-route-link="vaer-aktuelt" aria-label="Vær og aktuelt">
                 <i data-lucide="cloud-sun" aria-hidden="true"></i>
-                <span>Vær og aktuelt</span>
+                <span>Vær</span>
             </a>
             <a class="mobile-nav__route" href="/all-tools" data-route-link="all-tools">
                 <i data-lucide="layout-grid" aria-hidden="true"></i>
@@ -109,6 +117,10 @@
                         <a class="sidebar__route" href="/tekst-farge" data-route-link="tekst-farge">
                             <i data-lucide="palette" aria-hidden="true"></i>
                             <span>Tekst og farge</span>
+                        </a>
+                        <a class="sidebar__route" href="/design" data-route-link="design">
+                            <i data-lucide="paintbrush" aria-hidden="true"></i>
+                            <span>Design</span>
                         </a>
                         <a class="sidebar__route" href="/tilfeldigheter" data-route-link="tilfeldigheter">
                             <i data-lucide="dices" aria-hidden="true"></i>
@@ -159,6 +171,12 @@
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="markdownConverterCard" checked><span>Markdown Converter</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="ameToBreCard" checked><span>American → British English</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="colorWidget" checked><span>Hex / fargepalett</span></label>
+
+                        <div class="sidebar__category">Design</div>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="designPaletteCard" checked><span>Palettgenerator</span></label>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="designContrastCard" checked><span>Kontrastsjekk</span></label>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="designGradientCard" checked><span>Gradientbygger</span></label>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="designShadowCard" checked><span>CSS-skygger</span></label>
 
                         <div class="sidebar__category">Vær og aktuelt</div>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="weatherNowCard" checked><span>Vær</span></label>
@@ -948,6 +966,107 @@ Pasta</textarea>
                 Klikk på en farge for å kopiere HEX.
             </p> </div>
 
+            <div class="bordershadow card--wide card--m design-tool" id="designPaletteCard">
+                <h2>Palettgenerator</h2>
+                <p class="design-tool__hint">Lag fargeharmonier og nyanser. Trykk på en farge for å kopiere HEX.</p>
+                <div class="design-tool__controls">
+                    <div class="design-color" data-design-color>
+                        <label for="designPaletteHex">Grunnfarge (HEX)</label>
+                        <div class="design-color__inputs">
+                            <input id="designPaletteHex" data-hex type="text" value="#7C3AED" spellcheck="false" maxlength="7" aria-describedby="designPaletteError">
+                            <input data-picker type="color" value="#7c3aed" aria-label="Velg grunnfarge">
+                        </div>
+                    </div>
+                    <label class="design-field" for="designPaletteMode">Fargeharmoni
+                        <select id="designPaletteMode">
+                            <option value="monochrome">Én farge</option>
+                            <option value="analogous">Analog (3 farger)</option>
+                            <option value="complementary">Komplementær (2 farger)</option>
+                            <option value="triadic">Triade (3 farger)</option>
+                        </select>
+                    </label>
+                </div>
+                <p id="designPaletteError" class="design-tool__error" role="status"></p>
+                <div id="designPaletteSwatches" class="design-palette" aria-label="Generert fargepalett"></div>
+                <label class="design-field" for="designPaletteCss">CSS-variabler</label>
+                <textarea id="designPaletteCss" class="design-tool__code" rows="5" readonly></textarea>
+                <div class="design-tool__actions"><button type="button" data-copy-design="designPaletteCss">Kopier CSS</button><span class="design-tool__status" role="status"></span></div>
+            </div>
+
+            <div class="bordershadow card--m design-tool" id="designContrastCard">
+                <h2>Kontrastsjekk</h2>
+                <p class="design-tool__hint">Sjekk fargekontrast for tekst og brukergrensesnitt mot WCAG.</p>
+                <div class="design-tool__controls">
+                    <div class="design-color" data-design-color>
+                        <label for="designTextHex">Tekst (HEX)</label>
+                        <div class="design-color__inputs">
+                            <input id="designTextHex" data-hex type="text" value="#FFFFFF" spellcheck="false" maxlength="7" aria-describedby="designContrastError">
+                            <input data-picker type="color" value="#ffffff" aria-label="Velg tekstfarge">
+                        </div>
+                    </div>
+                    <div class="design-color" data-design-color>
+                        <label for="designBackgroundHex">Bakgrunn (HEX)</label>
+                        <div class="design-color__inputs">
+                            <input id="designBackgroundHex" data-hex type="text" value="#4C1D95" spellcheck="false" maxlength="7" aria-describedby="designContrastError">
+                            <input data-picker type="color" value="#4c1d95" aria-label="Velg bakgrunnsfarge">
+                        </div>
+                    </div>
+                </div>
+                <p id="designContrastError" class="design-tool__error" role="status"></p>
+                <div id="designContrastResults">
+                    <div id="designContrastPreview" class="design-contrast-preview">Eksempel på tekst <strong>Aa</strong></div>
+                    <p id="designContrastRatio" class="design-contrast-ratio"></p>
+                    <ul id="designContrastChecks" class="design-contrast-checks"></ul>
+                    <p class="design-tool__hint">Stor tekst er minst 24 px, eller 18,67 px i fet skrift. Vurderingen bruker uavrundet kontrast; andre krav kan også gjelde.</p>
+                </div>
+            </div>
+
+            <div class="bordershadow card--m design-tool" id="designGradientCard">
+                <h2>Gradientbygger</h2>
+                <div class="design-tool__controls">
+                    <div class="design-color" data-design-color>
+                        <label for="designGradientStart">Startfarge (HEX)</label>
+                        <div class="design-color__inputs"><input id="designGradientStart" data-hex type="text" value="#7C3AED" spellcheck="false" maxlength="7" aria-describedby="designGradientError"><input data-picker type="color" value="#7c3aed" aria-label="Velg startfarge"></div>
+                    </div>
+                    <div class="design-color" data-design-color>
+                        <label for="designGradientEnd">Sluttfarge (HEX)</label>
+                        <div class="design-color__inputs"><input id="designGradientEnd" data-hex type="text" value="#06B6D4" spellcheck="false" maxlength="7" aria-describedby="designGradientError"><input data-picker type="color" value="#06b6d4" aria-label="Velg sluttfarge"></div>
+                    </div>
+                    <label class="design-field" for="designGradientType">Type
+                        <select id="designGradientType"><option value="linear">Lineær</option><option value="radial">Radial</option></select>
+                    </label>
+                    <label class="design-field" for="designGradientAngle">Vinkel (°)
+                        <input id="designGradientAngle" type="number" min="0" max="360" step="1" value="135">
+                    </label>
+                </div>
+                <p id="designGradientError" class="design-tool__error" role="status"></p>
+                <div id="designGradientPreview" class="design-gradient-preview" aria-label="Forhåndsvisning av gradient"></div>
+                <label class="design-field" for="designGradientCss">CSS</label>
+                <textarea id="designGradientCss" class="design-tool__code" rows="3" readonly></textarea>
+                <div class="design-tool__actions"><button type="button" data-copy-design="designGradientCss">Kopier CSS</button><span class="design-tool__status" role="status"></span></div>
+            </div>
+
+            <div class="bordershadow card--m design-tool" id="designShadowCard">
+                <h2>CSS-skygger</h2>
+                <div class="design-tool__controls">
+                    <div class="design-color" data-design-color>
+                        <label for="designShadowHex">Skyggefarge (HEX)</label>
+                        <div class="design-color__inputs"><input id="designShadowHex" data-hex type="text" value="#000000" spellcheck="false" maxlength="7" aria-describedby="designShadowError"><input data-picker type="color" value="#000000" aria-label="Velg skyggefarge"></div>
+                    </div>
+                    <label class="design-field" for="designShadowX">Vannrett (px)<input id="designShadowX" type="number" min="-200" max="200" value="0"></label>
+                    <label class="design-field" for="designShadowY">Loddrett (px)<input id="designShadowY" type="number" min="-200" max="200" value="12"></label>
+                    <label class="design-field" for="designShadowBlur">Uskarphet (px)<input id="designShadowBlur" type="number" min="0" max="200" value="24"></label>
+                    <label class="design-field" for="designShadowSpread">Spredning (px)<input id="designShadowSpread" type="number" min="-200" max="200" value="0"></label>
+                    <label class="design-field" for="designShadowOpacity">Dekkevne (%)<input id="designShadowOpacity" type="number" min="0" max="100" value="25"></label>
+                    <label class="design-check"><input id="designShadowInset" type="checkbox"> Indre skygge</label>
+                </div>
+                <p id="designShadowError" class="design-tool__error" role="status"></p>
+                <div class="design-shadow-preview"><div id="designShadowSample">Forhåndsvisning</div></div>
+                <label class="design-field" for="designShadowCss">CSS</label>
+                <textarea id="designShadowCss" class="design-tool__code" rows="3" readonly></textarea>
+                <div class="design-tool__actions"><button type="button" data-copy-design="designShadowCss">Kopier CSS</button><span class="design-tool__status" role="status"></span></div>
+            </div>
+
             
             <div class="bordershadow card--m" id="holidayCard">
                 <h2 id="holidayTitle">Helligdager</h2>
@@ -964,6 +1083,7 @@ Pasta</textarea>
     </div>
     <script src="javascript/holidays.js"></script>
     <script src="javascript/color-widget.js"></script>
+    <script src="javascript/design-tools.js"></script>
     <script src="javascript/onthisday.js"></script>
     <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>

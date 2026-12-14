@@ -558,6 +558,8 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     };
 
+    DesignTools.init(copyTextToClipboard);
+
     if (markdownConverterInput && markdownConverterButtons.length) {
         const formatLabels = {
             heading: "Heading",
@@ -7046,7 +7048,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const allCards = Array.from(document.querySelectorAll("main .bordershadow[id]"));
         const allCardIds = allCards.map((card) => card.id).filter(Boolean);
 
-        const routeOrder = ["dashboard", "matte-okonomi", "tid-dato", "tekst-farge", "tilfeldigheter", "vaer-aktuelt", "converters", "calculators", "all-tools"];
+        const routeOrder = ["dashboard", "matte-okonomi", "tid-dato", "tekst-farge", "design", "tilfeldigheter", "vaer-aktuelt", "converters", "calculators", "all-tools"];
         const routeConfig = {
             dashboard: {
                 slug: "dashboard",
@@ -7094,6 +7096,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     "textCleanerCard", "textCounterCard", "markdownConverterCard",
                     "ameToBreCard", "colorWidget",
                 ],
+            },
+            design: {
+                slug: "design",
+                label: "Design",
+                description: "Lag fargepaletter, sjekk kontrast og bygg gradienter og CSS-skygger.",
+                cardIds: ["designPaletteCard", "designContrastCard", "designGradientCard", "designShadowCard", "colorWidget"],
             },
             tilfeldigheter: {
                 slug: "tilfeldigheter",
