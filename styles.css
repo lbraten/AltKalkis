@@ -242,6 +242,7 @@ body::before {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
+    min-width: 0;
     overflow-x: auto;
     scrollbar-width: thin;
     padding: 0.2rem 0;
@@ -3733,7 +3734,7 @@ a:hover {
         bottom: max(0.45rem, env(safe-area-inset-bottom));
         z-index: 24;
         display: grid;
-        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 0.2rem;
         padding: 0.32rem;
         border-radius: 16px;
@@ -3750,7 +3751,8 @@ a:hover {
     }
 
     .mobile-nav__route {
-        min-height: 50px;
+        box-sizing: border-box;
+        min-height: 58px;
         font-size: 0.64rem;
         padding-inline: 0.2rem;
     }
@@ -3758,9 +3760,7 @@ a:hover {
     .mobile-nav__route span {
         display: block;
         max-width: 100%;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
+        text-align: center;
     }
 
     .topbar {
@@ -3791,7 +3791,7 @@ a:hover {
 
     .app-body {
         gap: 0.8rem;
-        padding: 0.6rem 0.55rem calc(5.9rem + env(safe-area-inset-bottom));
+        padding: 0.6rem 0.55rem calc(9rem + env(safe-area-inset-bottom));
     }
 
     .sidebar {

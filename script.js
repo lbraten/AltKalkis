@@ -7046,11 +7046,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const allCards = Array.from(document.querySelectorAll("main .bordershadow[id]"));
         const allCardIds = allCards.map((card) => card.id).filter(Boolean);
 
-        const routeOrder = ["dashboard", "converters", "calculators", "all-tools"];
+        const routeOrder = ["dashboard", "matte-okonomi", "tid-dato", "tekst-farge", "tilfeldigheter", "vaer-aktuelt", "converters", "calculators", "all-tools"];
         const routeConfig = {
             dashboard: {
                 slug: "dashboard",
-                label: "Dashboard",
+                label: "Oversikt",
                 description: "Informasjonsside med vær, klokke, nyheter, historiske hendelser og nyttige widgets.",
                 cardIds: [
                     "datetimeCard",
@@ -7067,6 +7067,45 @@ document.addEventListener("DOMContentLoaded", () => {
                     "stopwatchCard",
                     "alarmCard",
                 ],
+            },
+            "matte-okonomi": {
+                slug: "matte-okonomi",
+                label: "Matte og økonomi",
+                description: "Regn på prosent, lønn og priser, eller finn valuta, enheter og markedsdata.",
+                cardIds: [
+                    "calculatorCard", "percentCard", "proteinCard", "salaryCard",
+                    "currencyCard", "unitConverterCard", "marketCard",
+                ],
+            },
+            "tid-dato": {
+                slug: "tid-dato",
+                label: "Tid og dato",
+                description: "Klokker, tidssoner, datoer, helligdager og tidsberegninger.",
+                cardIds: [
+                    "datetimeCard", "ageCard", "dateDiffCard", "timeDiffCard",
+                    "timezoneCard", "klokke", "stopwatchCard", "alarmCard", "holidayCard",
+                ],
+            },
+            "tekst-farge": {
+                slug: "tekst-farge",
+                label: "Tekst og farge",
+                description: "Bearbeid og tell tekst, konverter formater og utforsk farger.",
+                cardIds: [
+                    "textCleanerCard", "textCounterCard", "markdownConverterCard",
+                    "ameToBreCard", "colorWidget",
+                ],
+            },
+            tilfeldigheter: {
+                slug: "tilfeldigheter",
+                label: "Tilfeldigheter",
+                description: "Trekk tilfeldige tall, kast terninger eller la et snurrehjul velge.",
+                cardIds: ["randomNumberCard", "coinFlipCard", "diceCard", "spinWheelCard"],
+            },
+            "vaer-aktuelt": {
+                slug: "vaer-aktuelt",
+                label: "Vær og aktuelt",
+                description: "Vær, nyheter, kollektivtransport, historiske hendelser og sitater.",
+                cardIds: ["weatherNowCard", "weatherCard", "nrkNewsCard", "enturCard", "historicalCard", "quote"],
             },
             converters: {
                 slug: "converters",
