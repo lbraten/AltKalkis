@@ -56,38 +56,6 @@
     --color-ring: 198, 118, 159;
     --color-ring-muted: 117, 117, 117;
     --masonry-gutter: 16px;
-    --bg-gradient:
-        radial-gradient(ellipse 78% 64% at 8% 0%,
-            rgba(198, 118, 159, 0.10) 0%,
-            rgba(198, 118, 159, 0.025) 46%,
-            rgba(198, 118, 159, 0.00) 78%)
-        ,
-        radial-gradient(ellipse 58% 72% at 100% 24%,
-            rgba(143, 169, 156, 0.055) 0%,
-            rgba(143, 169, 156, 0.018) 48%,
-            rgba(143, 169, 156, 0.00) 78%)
-        ,
-        linear-gradient(135deg,
-            rgba(255, 255, 255, 0.018) 0%,
-            rgba(255, 255, 255, 0.00) 42%,
-            rgba(0, 0, 0, 0.12) 100%)
-        ,
-        rgb(var(--color-page-background));
-    --app-body-gradient:
-        radial-gradient(32% 30% at 12% 10%,
-            rgba(198, 118, 159, 0.14) 0%,
-            rgba(198, 118, 159, 0.04) 52%,
-            rgba(198, 118, 159, 0.00) 82%)
-        ,
-        radial-gradient(36% 30% at 88% 16%,
-            rgba(143, 169, 156, 0.075) 0%,
-            rgba(143, 169, 156, 0.02) 46%,
-            rgba(143, 169, 156, 0.00) 78%)
-        ,
-        linear-gradient(180deg,
-            rgba(255, 255, 255, 0.02) 0%,
-            rgba(255, 255, 255, 0.00) 32%,
-            rgba(0, 0, 0, 0.12) 100%);
     --app-body-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%23f1dde7' stroke-opacity='.075' stroke-width='1'/%3E%3C/svg%3E");
 }
 
@@ -97,63 +65,15 @@ body {
     overflow-x: clip;
 }
 
-@media (max-width: 720px) {
-    :root {
-        --bg-gradient:
-            radial-gradient(ellipse 90% 64% at 4% 0%,
-                rgba(198, 118, 159, 0.08) 0%,
-                rgba(198, 118, 159, 0.02) 55%,
-                rgba(198, 118, 159, 0.00) 78%)
-            ,
-            radial-gradient(ellipse 75% 75% at 100% 82%,
-                rgba(143, 169, 156, 0.04) 0%,
-                rgba(143, 169, 156, 0.01) 55%,
-                rgba(143, 169, 156, 0.00) 78%)
-            ,
-            linear-gradient(135deg,
-                rgba(255, 255, 255, 0.015) 0%,
-                rgba(255, 255, 255, 0.00) 48%,
-                rgba(0, 0, 0, 0.1) 100%)
-            ,
-            rgb(var(--color-page-background));
-    }
-}
-
 body {
     font-family: 'Open Sans', sans-serif;
     background-color: rgb(var(--color-page-background));
-    background-image: var(--bg-gradient);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center top;
     color: rgb(var(--color-text-base));
     margin: 0;
     min-height: 100vh;
     position: relative;
     isolation: isolate;
     overflow-x: hidden;
-}
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: -25vmax;
-    pointer-events: none;
-    z-index: -1;
-    background:
-        radial-gradient(circle at 14% 16%, rgba(var(--color), 0.07) 0%, rgba(var(--color), 0.00) 50%),
-        radial-gradient(circle at 86% 18%, rgba(var(--color-humidity), 0.04) 0%, rgba(var(--color-humidity), 0.00) 52%),
-        radial-gradient(circle at 52% 84%, rgba(var(--color-aqi), 0.025) 0%, rgba(var(--color-aqi), 0.00) 58%);
-    filter: blur(72px) saturate(110%);
-    opacity: 0.45;
-    transform: translateZ(0);
-}
-
-@media (max-width: 720px) {
-    body::before {
-        filter: blur(54px) saturate(105%);
-        opacity: 0.58;
-    }
 }
 
 .app-shell {
@@ -382,19 +302,7 @@ body.is-drawer-open .mobile-nav {
     gap: 1.5rem;
     align-items: start;
     padding: 1.5rem 1.5rem 3rem;
-    background:
-        var(--app-body-gradient),
-        var(--app-body-grid),
-        rgb(var(--color-page-background));
-    background-repeat:
-        no-repeat, no-repeat, no-repeat,
-        repeat, no-repeat;
-    background-position:
-        center, center, center,
-        0 0, center;
-    background-size:
-        cover, cover, cover,
-        55.42562584px 32px, cover;
+    background: rgb(var(--color-page-background)) var(--app-body-grid) repeat 0 0 / 55.42562584px 32px;
 }
 
 .sidebar {
@@ -612,8 +520,6 @@ div.background1 {
     padding: clamp(0.75rem, 2vw, 1.25rem);
     border-radius: 16px;
     background: rgb(31, 32, 35);
-    backdrop-filter: blur(16px) saturate(118%);
-    -webkit-backdrop-filter: blur(16px) saturate(118%);
     box-shadow: none;
     width: min(100%, 1400px);
     margin: 0 auto;
@@ -672,13 +578,6 @@ div.background1 {
     }
 }
 
-@media (max-width: 720px) {
-    body {
-        background-size: 140% 140%;
-        background-position: center 10%;
-    }
-}
-
 .bordercolor {
     border: 1px solid rgba(var(--color-border), 0.35);
 }
@@ -688,8 +587,6 @@ div.background1 {
     padding: 1rem;
     border-radius: 16px;
     border: 1px solid rgba(var(--color-border), 0.42);
-    backdrop-filter: blur(16px) saturate(124%);
-    -webkit-backdrop-filter: blur(16px) saturate(124%);
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
@@ -706,8 +603,6 @@ div.background1 {
     background: rgb(39, 40, 43);
     border: 1px solid rgba(var(--color-border), 0.36);
     box-shadow: none;
-    backdrop-filter: blur(18px) saturate(122%);
-    -webkit-backdrop-filter: blur(18px) saturate(122%);
 }
 
 .card--s {
@@ -2190,7 +2085,7 @@ h6 {
     opacity: 0;
     transform: translateY(8px) scale(0.92);
     transition: opacity 0.45s ease, transform 0.45s ease;
-    animation: weatherSunFloat 6s ease-in-out infinite, weatherSunPulse 3.5s ease-in-out infinite;
+    animation: weatherSunFloat 6s ease-in-out infinite;
 }
 
 .weather-scene__cloud {
@@ -2376,8 +2271,8 @@ h6 {
 .weather-now-controls {
     border: 1px solid rgba(var(--color-border), 0.36);
     background: rgba(var(--color-bg-elevated), 0.34);
-    -webkit-backdrop-filter: blur(90px) saturate(115%);
-    backdrop-filter: blur(90px) saturate(115%);
+    -webkit-backdrop-filter: blur(12px) saturate(115%);
+    backdrop-filter: blur(12px) saturate(115%);
 }
 
 .weather-now-stats {
@@ -2585,13 +2480,19 @@ h6 {
 
 .weather-now-scene[data-mode="snow"] .weather-scene__rain {
     opacity: 0.55;
-    animation-duration: 2.5s;
+}
+
+.weather-now-scene[data-mode="snow"] .weather-scene__rain::before {
+    content: "";
+    position: absolute;
+    inset: -42px 0 0;
     background-image: radial-gradient(circle at 20% 10%, rgba(241, 221, 231, 0.75) 0 2px, transparent 2px),
         radial-gradient(circle at 70% 30%, rgba(143, 169, 156, 0.7) 0 2px, transparent 2px),
         radial-gradient(circle at 40% 55%, rgba(241, 221, 231, 0.72) 0 2px, transparent 2px),
         radial-gradient(circle at 82% 72%, rgba(216, 155, 186, 0.68) 0 2px, transparent 2px);
     background-size: 42px 42px;
-    animation-name: weatherSnowFall;
+    background-position: 0 -30px, 10px -18px, 18px -26px, -6px -12px;
+    animation: weatherSnowFall 1.8s linear infinite;
 }
 
 .weather-now-scene[data-mode="snow"] .weather-drop {
@@ -2615,16 +2516,6 @@ h6 {
     }
     50% {
         transform: translateY(-6px) scale(1.04);
-    }
-}
-
-@keyframes weatherSunPulse {
-    0%,
-    100% {
-        filter: brightness(1) saturate(1);
-    }
-    50% {
-        filter: brightness(1.12) saturate(1.08);
     }
 }
 
@@ -2658,20 +2549,18 @@ h6 {
     0%,
     100% {
         transform: translateY(6px) scaleY(0.88);
-        filter: brightness(0.9);
     }
     50% {
         transform: translateY(0) scaleY(1);
-        filter: brightness(1.08);
     }
 }
 
 @keyframes weatherSnowFall {
     0% {
-        background-position: 0 -30px, 10px -18px, 18px -26px, -6px -12px;
+        transform: translateY(0);
     }
     100% {
-        background-position: 12px 28px, 18px 36px, 30px 30px, 4px 38px;
+        transform: translateY(42px);
     }
 }
 
