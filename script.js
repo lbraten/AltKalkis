@@ -1751,6 +1751,55 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (coinFlipBtn) coinFlipBtn.addEventListener("click", flipCoin);
 
+    const rpsButtons = {
+        rock: document.getElementById("rpsRockBtn"),
+        scissors: document.getElementById("rpsScissorsBtn"),
+        paper: document.getElementById("rpsPaperBtn"),
+    };
+    const rpsPlayerVisualEl = document.getElementById("rpsPlayerVisual");
+    const rpsComputerVisualEl = document.getElementById("rpsComputerVisual");
+    const rpsResultEl = document.getElementById("rpsResult");
+
+    const rpsLabels = {
+        rock: { emoji: "🪨", label: "Stein" },
+        scissors: { emoji: "✂️", label: "Saks" },
+        paper: { emoji: "📄", label: "Papir" },
+    };
+
+    const playRockPaperScissors = (playerChoice) => {
+        if (!rpsPlayerVisualEl || !rpsComputerVisualEl || !rpsResultEl) return;
+
+        const choices = ["rock", "scissors", "paper"];
+        const computerChoice = choices[getRandomIntInclusive(0, choices.length - 1)];
+        const player = rpsLabels[playerChoice];
+        const computer = rpsLabels[computerChoice];
+
+        rpsPlayerVisualEl.innerText = `${player.emoji} ${player.label}`;
+        rpsComputerVisualEl.innerText = `${computer.emoji} ${computer.label}`;
+
+        rpsPlayerVisualEl.classList.remove("is-played");
+        rpsComputerVisualEl.classList.remove("is-played");
+        void rpsPlayerVisualEl.offsetWidth;
+        rpsPlayerVisualEl.classList.add("is-played");
+        rpsComputerVisualEl.classList.add("is-played");
+
+        if (playerChoice === computerChoice) {
+            rpsResultEl.innerText = "Uavgjort!";
+        } else if (
+            (playerChoice === "rock" && computerChoice === "scissors") ||
+            (playerChoice === "scissors" && computerChoice === "paper") ||
+            (playerChoice === "paper" && computerChoice === "rock")
+        ) {
+            rpsResultEl.innerText = "Du vant!";
+        } else {
+            rpsResultEl.innerText = "Du tapte!";
+        }
+    };
+
+    Object.entries(rpsButtons).forEach(([choice, button]) => {
+        if (button) button.addEventListener("click", () => playRockPaperScissors(choice));
+    });
+
     const diceTypeSelect = document.getElementById("diceType");
     const diceCountSelect = document.getElementById("diceCount");
     const diceModifierInput = document.getElementById("diceModifier");
@@ -7115,8 +7164,8 @@ document.addEventListener("DOMContentLoaded", () => {
             tilfeldigheter: {
                 slug: "tilfeldigheter",
                 label: "Tilfeldigheter",
-                description: "Trekk tilfeldige tall, kast terninger eller la et snurrehjul velge.",
-                cardIds: ["randomNumberCard", "coinFlipCard", "diceCard", "spinWheelCard"],
+                description: "Trekk tilfeldige tall, spill mot datamaskinen, kast terninger eller la et snurrehjul velge.",
+                cardIds: ["randomNumberCard", "coinFlipCard", "rpsCard", "diceCard", "spinWheelCard"],
             },
             "vaer-aktuelt": {
                 slug: "vaer-aktuelt",
@@ -7153,6 +7202,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     "timeDiffCard",
                     "randomNumberCard",
                     "coinFlipCard",
+                    "rpsCard",
                     "diceCard",
                     "spinWheelCard",
                 ],

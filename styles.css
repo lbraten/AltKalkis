@@ -1231,6 +1231,74 @@ h6 {
     animation: coinFlipSpin 0.55s ease;
 }
 
+.rps-grid {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.rps-choices {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+}
+
+.rps-choice {
+    min-height: 68px;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 0.15rem;
+    padding: 0.5rem 0.25rem;
+    border: 1px solid rgba(var(--color-border), 0.65);
+    background: rgb(var(--color-bg-input));
+    color: rgb(var(--color-text-base));
+    border-radius: 10px;
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+.rps-choice span {
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.rps-visual {
+    min-height: 54px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem;
+    border: 1px solid rgba(var(--color-border), 0.6);
+    background: rgb(var(--color-bg-input));
+    border-radius: 11px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.rps-visual__divider {
+    color: rgba(var(--color-text-muted), 0.95);
+    font-size: 0.78rem;
+}
+
+.rps-visual span.is-played {
+    animation: rpsPlay 0.45s ease;
+}
+
+@keyframes rpsPlay {
+    0% {
+        transform: scale(0.75) rotate(-4deg);
+        opacity: 0.4;
+    }
+    70% {
+        transform: scale(1.08) rotate(2deg);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
 @keyframes coinFlipSpin {
     0% {
         transform: rotateY(0deg) scale(1);

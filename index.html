@@ -173,6 +173,7 @@
                         <div class="sidebar__category">Tilfeldigheter</div>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="randomNumberCard" checked><span>Tilfeldig tall</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="coinFlipCard" checked><span>Kron eller mynt</span></label>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="rpsCard" checked><span>Stein, saks, papir</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="diceCard" checked><span>RPG terninger</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="spinWheelCard" checked><span>Snurrehjul</span></label>
                         <div class="sidebar__category">Tekst og farge</div>
@@ -591,6 +592,23 @@
                     <button id="coinFlipBtn" class="vanligknapp" type="button">Kast mynt</button>
                     <div id="coinFlipVisual" class="coin-flip-visual" aria-hidden="true">?</div>
                     <p id="coinFlipResult" class="random-number-result" aria-live="polite">Resultat: -</p>
+                </div>
+            </div>
+
+            <div class="bordershadow card--s" id="rpsCard">
+                <h2>Stein, saks, papir</h2>
+                <div class="rps-grid">
+                    <div class="rps-choices" aria-label="Velg stein, saks eller papir">
+                        <button id="rpsRockBtn" class="rps-choice" type="button" aria-label="Velg stein">🪨<span>Stein</span></button>
+                        <button id="rpsScissorsBtn" class="rps-choice" type="button" aria-label="Velg saks">✂️<span>Saks</span></button>
+                        <button id="rpsPaperBtn" class="rps-choice" type="button" aria-label="Velg papir">📄<span>Papir</span></button>
+                    </div>
+                    <div id="rpsVisual" class="rps-visual" aria-hidden="true">
+                        <span id="rpsPlayerVisual">?</span>
+                        <span class="rps-visual__divider">mot</span>
+                        <span id="rpsComputerVisual">?</span>
+                    </div>
+                    <p id="rpsResult" class="random-number-result" aria-live="polite">Velg et alternativ</p>
                 </div>
             </div>
 
