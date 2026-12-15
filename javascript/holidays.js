@@ -69,6 +69,7 @@ console.log("holidays.js lastet");
         const types = Array.isArray(h.types)
           ? h.types.filter((type) => type !== "Public").join(", ")
           : "";
+        const isRedDay = Array.isArray(h.types) && h.types.includes("Public");
         const isNext = index === nextIndex;
 
         return `
@@ -79,12 +80,14 @@ console.log("holidays.js lastet");
               ${isNext ? `<span class="holiday__badge">Neste helligdag</span>` : ""}
               ${english && english !== local ? `<span class="holiday__en">(${english})</span>` : ""}
             </div>
+            <div class="holiday__status">${isRedDay ? "Rød dag" : "Ikke markert som rød dag"}</div>
             ${types ? `<div class="holiday__types">${escapeHtml(types)}</div>` : ""}
           </li>
         `;
       }).join("");
 
       container.innerHTML = `
+        <p class="holiday__disclaimer">Merk: Rød dag betyr ikke automatisk at alle har fri – arbeidsavtale og turnus gjelder.</p>
         <ul class="holidayList">
           ${listItems}
         </ul>

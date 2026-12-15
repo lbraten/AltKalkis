@@ -3545,6 +3545,18 @@ a:hover {
     box-shadow: 0 10px 22px rgba(5, 8, 16, 0.25);
 }
 
+.holiday__disclaimer {
+    margin: 0 0 0.75rem;
+    color: rgba(var(--color-text-muted), 0.95);
+    font-size: 0.9rem;
+}
+
+.holiday__status {
+    margin-top: 0.25rem;
+    color: rgba(var(--color-text-muted), 0.95);
+    font-size: 0.9rem;
+}
+
 .holiday--next {
     border-color: rgba(var(--color-success), 0.8);
     background: linear-gradient(120deg,
