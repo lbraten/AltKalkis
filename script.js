@@ -1735,6 +1735,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const coinFlipBtn = document.getElementById("coinFlipBtn");
     const coinFlipVisualEl = document.getElementById("coinFlipVisual");
     const coinFlipResultEl = document.getElementById("coinFlipResult");
+    let coinFlipTimer = 0;
+    let coinFlipPreviewTimer = 0;
 
     const flipCoin = () => {
         if (!coinFlipResultEl || !coinFlipVisualEl) return;
@@ -1745,8 +1747,26 @@ document.addEventListener("DOMContentLoaded", () => {
         coinFlipVisualEl.classList.remove("is-flipping");
         void coinFlipVisualEl.offsetWidth;
         coinFlipVisualEl.classList.add("is-flipping");
-        coinFlipVisualEl.innerText = value.charAt(0);
-        coinFlipResultEl.innerText = `Resultat: ${value}`;
+        coinFlipVisualEl.innerText = "?";
+        coinFlipResultEl.innerText = "Kaster...";
+        if (coinFlipBtn) coinFlipBtn.disabled = true;
+
+        if (coinFlipTimer) window.clearTimeout(coinFlipTimer);
+        if (coinFlipPreviewTimer) window.clearInterval(coinFlipPreviewTimer);
+
+        coinFlipPreviewTimer = window.setInterval(() => {
+            coinFlipVisualEl.innerText = getRandomIntInclusive(0, 1) === 0 ? "K" : "M";
+        }, 90);
+
+        coinFlipTimer = window.setTimeout(() => {
+            window.clearInterval(coinFlipPreviewTimer);
+            coinFlipPreviewTimer = 0;
+            coinFlipVisualEl.innerText = value.charAt(0);
+            coinFlipVisualEl.classList.remove("is-flipping");
+            coinFlipResultEl.innerText = `Resultat: ${value}`;
+            if (coinFlipBtn) coinFlipBtn.disabled = false;
+            coinFlipTimer = 0;
+        }, 1400);
     };
 
     if (coinFlipBtn) coinFlipBtn.addEventListener("click", flipCoin);
@@ -1761,9 +1781,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const rpsResultEl = document.getElementById("rpsResult");
 
     const rpsLabels = {
-        rock: { emoji: "🪨", label: "Stein" },
-        scissors: { emoji: "✂️", label: "Saks" },
-        paper: { emoji: "📄", label: "Papir" },
+        rock: { icon: "mountain", label: "Stein" },
+        scissors: { icon: "scissors", label: "Saks" },
+        paper: { icon: "file-text", label: "Papir" },
+    };
+
+    const renderRpsChoice = (element, choice) => {
+        if (!element) return;
+        const config = rpsLabels[choice];
+        element.innerHTML = `<i data-lucide="${config.icon}" aria-hidden="true"></i><span>${config.label}</span>`;
+        if (window.lucide?.createIcons) window.lucide.createIcons();
     };
 
     const playRockPaperScissors = (playerChoice) => {
@@ -1771,28 +1798,34 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const choices = ["rock", "scissors", "paper"];
         const computerChoice = choices[getRandomIntInclusive(0, choices.length - 1)];
-        const player = rpsLabels[playerChoice];
-        const computer = rpsLabels[computerChoice];
 
-        rpsPlayerVisualEl.innerText = `${player.emoji} ${player.label}`;
-        rpsComputerVisualEl.innerText = `${computer.emoji} ${computer.label}`;
+        renderRpsChoice(rpsPlayerVisualEl, playerChoice);
+        renderRpsChoice(rpsComputerVisualEl, computerChoice);
 
         rpsPlayerVisualEl.classList.remove("is-played");
         rpsComputerVisualEl.classList.remove("is-played");
+        rpsPlayerVisualEl.classList.remove("is-winner");
+        rpsComputerVisualEl.classList.remove("is-winner");
+        rpsResultEl.classList.remove("is-win", "is-loss", "is-draw");
         void rpsPlayerVisualEl.offsetWidth;
         rpsPlayerVisualEl.classList.add("is-played");
         rpsComputerVisualEl.classList.add("is-played");
 
         if (playerChoice === computerChoice) {
             rpsResultEl.innerText = "Uavgjort!";
+            rpsResultEl.classList.add("is-draw");
         } else if (
             (playerChoice === "rock" && computerChoice === "scissors") ||
             (playerChoice === "scissors" && computerChoice === "paper") ||
             (playerChoice === "paper" && computerChoice === "rock")
         ) {
             rpsResultEl.innerText = "Du vant!";
+            rpsResultEl.classList.add("is-win");
+            rpsPlayerVisualEl.classList.add("is-winner");
         } else {
             rpsResultEl.innerText = "Du tapte!";
+            rpsResultEl.classList.add("is-loss");
+            rpsComputerVisualEl.classList.add("is-winner");
         }
     };
 
@@ -1808,6 +1841,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const diceRollFormulaEl = document.getElementById("diceRollFormula");
     const diceSumResultEl = document.getElementById("diceSumResult");
     let diceRollTimer = 0;
+    let diceRollAnimationTimer = 0;
 
     const buildDiceChip = (sides, value, rolling = false) => {
         const chip = document.createElement("span");
@@ -1818,11 +1852,32 @@ document.addEventListener("DOMContentLoaded", () => {
         dieLabel.className = "dice-chip__die";
         dieLabel.textContent = `d${sides}`;
 
-        const dieValue = document.createElement("span");
-        dieValue.className = "dice-chip__value";
-        dieValue.textContent = String(value);
+        const dieFace = document.createElement("span");
+        dieFace.className = "dice-chip__face";
+        if (rolling) {
+            dieFace.innerHTML = '<i data-lucide="dices" aria-hidden="true"></i>';
+            dieFace.classList.add("is-rolling-face");
+        } else if (sides === 6 && Number.isInteger(value) && value >= 1 && value <= 6) {
+            dieFace.classList.add("dice-chip__face--d6");
+            const dotPositions = {
+                1: [5],
+                2: [1, 9],
+                3: [1, 5, 9],
+                4: [1, 3, 7, 9],
+                5: [1, 3, 5, 7, 9],
+                6: [1, 3, 4, 6, 7, 9],
+            };
+            for (let position = 1; position <= 9; position += 1) {
+                const dot = document.createElement("span");
+                dot.className = "dice-dot";
+                dot.classList.toggle("is-visible", dotPositions[value].includes(position));
+                dieFace.appendChild(dot);
+            }
+        } else {
+            dieFace.textContent = String(value);
+        }
 
-        chip.append(dieLabel, dieValue);
+        chip.append(dieLabel, dieFace);
         return chip;
     };
 
@@ -1857,8 +1912,23 @@ document.addEventListener("DOMContentLoaded", () => {
             window.clearTimeout(diceRollTimer);
             diceRollTimer = 0;
         }
+        if (diceRollAnimationTimer) {
+            window.clearInterval(diceRollAnimationTimer);
+            diceRollAnimationTimer = 0;
+        }
+
+        diceRollAnimationTimer = window.setInterval(() => {
+            const previewCount = count;
+            diceResultEl.innerHTML = "";
+            for (let index = 0; index < previewCount; index += 1) {
+                diceResultEl.appendChild(buildDiceChip(sides, getRandomIntInclusive(1, sides), true));
+            }
+            if (window.lucide?.createIcons) window.lucide.createIcons();
+        }, 85);
 
         diceRollTimer = window.setTimeout(() => {
+            window.clearInterval(diceRollAnimationTimer);
+            diceRollAnimationTimer = 0;
             const rolls = Array.from({ length: count }, () => getRandomIntInclusive(1, sides));
             const subtotal = rolls.reduce((acc, value) => acc + value, 0);
             const total = subtotal + safeModifier;
@@ -1875,7 +1945,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             diceSumResultEl.innerText = `Total: ${total}`;
             diceRollTimer = 0;
-        }, 540);
+        }, 1100);
     };
 
     if (rollDiceBtn) rollDiceBtn.addEventListener("click", rollRpgDice);
@@ -2048,6 +2118,10 @@ document.addEventListener("DOMContentLoaded", () => {
         spinWheelIsSpinning = true;
         spinWheelBtn.disabled = true;
         if (spinWheelResultEl) spinWheelResultEl.innerText = "Vinner: Snurrer...";
+        if (spinWheelResultEl) {
+            spinWheelResultEl.classList.remove("is-winner");
+            spinWheelResultEl.classList.add("is-spinning");
+        }
 
         const fullTurns = getRandomIntInclusive(5, 8);
         const randomOffset = secureRandomFraction() * Math.PI * 2;
@@ -2071,6 +2145,10 @@ document.addEventListener("DOMContentLoaded", () => {
             spinWheelRotation = normalizeAngle(targetRotation);
             const winner = resolveSpinWheelWinner(options, spinWheelRotation);
             if (spinWheelResultEl) spinWheelResultEl.innerText = winner ? `Vinner: ${winner}` : "Vinner: -";
+            if (spinWheelResultEl) {
+                spinWheelResultEl.classList.remove("is-spinning");
+                spinWheelResultEl.classList.toggle("is-winner", Boolean(winner));
+            }
             if (winner) burstSpinWheelConfetti();
             spinWheelIsSpinning = false;
             spinWheelBtn.disabled = false;
@@ -2093,6 +2171,7 @@ document.addEventListener("DOMContentLoaded", () => {
             drawSpinWheel(defaultSpinWheelOptions, spinWheelRotation);
             if (spinWheelConfettiEl) spinWheelConfettiEl.innerHTML = "";
             if (spinWheelResultEl) spinWheelResultEl.innerText = "Vinner: -";
+            if (spinWheelResultEl) spinWheelResultEl.classList.remove("is-winner", "is-spinning");
         });
     }
 

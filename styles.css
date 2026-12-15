@@ -1228,7 +1228,7 @@ h6 {
 }
 
 .coin-flip-visual.is-flipping {
-    animation: coinFlipSpin 0.55s ease;
+    animation: coinFlipSpin 1.4s cubic-bezier(0.22, 0.75, 0.25, 1);
 }
 
 .rps-grid {
@@ -1262,6 +1262,12 @@ h6 {
     font-weight: 600;
 }
 
+.rps-choice svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 1.8;
+}
+
 .rps-visual {
     min-height: 54px;
     display: grid;
@@ -1285,6 +1291,54 @@ h6 {
     animation: rpsPlay 0.45s ease;
 }
 
+.rps-visual > span:not(.rps-visual__divider) {
+    min-height: 38px;
+    display: grid;
+    grid-auto-flow: column;
+    place-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    border-radius: 8px;
+}
+
+.rps-visual > span:not(.rps-visual__divider) svg {
+    width: 22px;
+    height: 22px;
+}
+
+.rps-visual > span.is-winner {
+    background: rgba(var(--color-success), 0.18);
+    color: rgb(var(--color-success));
+    box-shadow: inset 0 0 0 1px rgba(var(--color-success), 0.5);
+}
+
+.random-number-result.is-win,
+.random-number-result.is-loss,
+.random-number-result.is-draw {
+    font-weight: 800;
+    text-align: center;
+    padding: 0.45rem 0.55rem;
+    border-radius: 8px;
+}
+
+.random-number-result.is-win {
+    color: rgb(var(--color-success));
+    background: rgba(var(--color-success), 0.14);
+    border: 1px solid rgba(var(--color-success), 0.48);
+}
+
+.random-number-result.is-loss {
+    color: rgb(var(--color-aqi));
+    background: rgba(var(--color-aqi), 0.14);
+    border: 1px solid rgba(var(--color-aqi), 0.48);
+}
+
+.random-number-result.is-draw {
+    color: rgb(var(--color-uv));
+    background: rgba(var(--color-uv), 0.14);
+    border: 1px solid rgba(var(--color-uv), 0.48);
+}
+
 @keyframes rpsPlay {
     0% {
         transform: scale(0.75) rotate(-4deg);
@@ -1304,10 +1358,10 @@ h6 {
         transform: rotateY(0deg) scale(1);
     }
     50% {
-        transform: rotateY(540deg) scale(1.07);
+        transform: rotateY(1080deg) scale(1.12);
     }
     100% {
-        transform: rotateY(1080deg) scale(1);
+        transform: rotateY(2160deg) scale(1);
     }
 }
 
@@ -1352,6 +1406,34 @@ h6 {
     min-height: 1.4em;
 }
 
+.random-number-result.is-spinning {
+    color: rgba(var(--color-text-muted), 0.95);
+    animation: randomNumberPulse 0.28s ease-in-out infinite alternate;
+}
+
+.random-number-result.is-winner {
+    font-weight: 800;
+    text-align: center;
+    padding: 0.45rem 0.55rem;
+    border-radius: 8px;
+    color: rgb(var(--color-success));
+    background: rgba(var(--color-success), 0.14);
+    border: 1px solid rgba(var(--color-success), 0.48);
+    animation: winnerPop 0.5s ease;
+}
+
+@keyframes winnerPop {
+    0% {
+        transform: scale(0.92);
+    }
+    65% {
+        transform: scale(1.04);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
 .dice-controls {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1392,6 +1474,52 @@ h6 {
 .dice-chip__value {
     font-size: 1.06rem;
     font-weight: 700;
+}
+
+.dice-chip__face {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(var(--color-border), 0.8);
+    border-radius: 10px;
+    background: rgb(var(--color-card-surface));
+    color: rgb(var(--color-text-base));
+    font-size: 1.12rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    clip-path: polygon(50% 0%, 92% 25%, 92% 75%, 50% 100%, 8% 75%, 8% 25%);
+    box-shadow: inset 0 0 12px rgba(var(--color-text-base), 0.04);
+}
+
+.dice-chip__face.is-rolling-face {
+    clip-path: none;
+}
+
+.dice-chip__face.is-rolling-face svg {
+    width: 26px;
+    height: 26px;
+}
+
+.dice-chip__face--d6 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 2px;
+    padding: 7px;
+    clip-path: none;
+    border-radius: 9px;
+}
+
+.dice-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    place-self: center;
+    background: transparent;
+}
+
+.dice-dot.is-visible {
+    background: rgb(var(--color-text-base));
 }
 
 .dice-chip.is-rolling {
