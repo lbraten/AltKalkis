@@ -41,6 +41,9 @@
     --color-text-inverted: 37, 38, 41;
     --color-fill: 37, 38, 41;
     --color-page-background: 20, 21, 24;
+    --color-page-surface: 31, 32, 35;
+    --color-card-surface: 39, 40, 43;
+    --color-nested-surface: 44, 45, 48;
     --muted: 117, 117, 117;
     --color: 198, 118, 159;
     --color-humidity: var(--color-secondary-rgb);
@@ -57,6 +60,27 @@
     --color-ring-muted: 117, 117, 117;
     --masonry-gutter: 16px;
     --app-body-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%23f1dde7' stroke-opacity='.075' stroke-width='1'/%3E%3C/svg%3E");
+    color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+    --color-text-base: 48, 48, 48;
+    --color-text-muted: 97, 97, 97;
+    --color-page-background: 234, 234, 234;
+    --color-page-surface: 244, 244, 244;
+    --color-card-surface: 255, 255, 255;
+    --color-nested-surface: 251, 251, 251;
+    --color: 162, 91, 127;
+    --color-humidity: 68, 128, 97;
+    --color-button-muted: 224, 224, 224;
+    --color-bg-elevated: 255, 255, 255;
+    --color-bg-input: 244, 244, 244;
+    --color-border: 174, 174, 174;
+    --color-success: 48, 112, 78;
+    --color-uv: 150, 112, 43;
+    --color-aqi: 165, 76, 84;
+    --app-body-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%234b2538' stroke-opacity='.08' stroke-width='1'/%3E%3C/svg%3E");
+    color-scheme: light;
 }
 
 html,
@@ -186,6 +210,32 @@ body {
     width: 40px;
     height: 40px;
     object-fit: contain;
+}
+
+.topbar__logo--light,
+[data-theme="light"] .topbar__logo--dark {
+    display: none;
+}
+
+[data-theme="light"] .topbar__logo--light {
+    display: block;
+}
+
+.topbar__theme {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 40px;
+    padding: 0.4rem 0.7rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+.topbar__theme svg {
+    width: 18px;
+    height: 18px;
 }
 
 .topbar__nav {
@@ -519,7 +569,7 @@ div.background1 {
     border: 1px solid rgba(var(--color-border), 0.58);
     padding: clamp(0.75rem, 2vw, 1.25rem);
     border-radius: 16px;
-    background: rgb(31, 32, 35);
+    background: rgb(var(--color-page-surface));
     box-shadow: none;
     width: min(100%, 1400px);
     margin: 0 auto;
@@ -583,7 +633,7 @@ div.background1 {
 }
 
 .bordershadow {
-    background: rgb(39, 40, 43);
+    background: rgb(var(--color-card-surface));
     padding: 1rem;
     border-radius: 16px;
     border: 1px solid rgba(var(--color-border), 0.42);
@@ -600,7 +650,7 @@ div.background1 {
 }
 
 .background1 .bordershadow {
-    background: rgb(39, 40, 43);
+    background: rgb(var(--color-card-surface));
     border: 1px solid rgba(var(--color-border), 0.36);
     box-shadow: none;
 }
@@ -2015,6 +2065,13 @@ h6 {
     transition: background 0.45s ease, border-color 0.45s ease;
     overflow: hidden;
     isolation: isolate;
+}
+
+[data-theme="light"] .weather-now-scene {
+    --color-text-base: 244, 244, 244;
+    --color-bg-elevated: 48, 48, 48;
+    --color-bg-input: 37, 38, 41;
+    background-color: rgb(39, 40, 43);
 }
 
 .weather-now-scene::after {
@@ -3567,7 +3624,7 @@ a:hover {
 .background1 .clock-widget__panel,
 .background1 .holiday:not(.holiday--next),
 .background1 .nrk-news-item {
-    background: rgb(44, 45, 48);
+    background: rgb(var(--color-nested-surface));
     border: 1px solid rgba(var(--color-border), 0.36);
     box-shadow: none;
     backdrop-filter: blur(16px) saturate(120%);
@@ -3713,6 +3770,18 @@ a:hover {
     .topbar__brand {
         gap: 0.5rem;
         margin: 0;
+    }
+
+    .topbar__theme {
+        position: absolute;
+        right: max(0.55rem, env(safe-area-inset-right));
+        width: 44px;
+        min-height: 44px;
+        padding: 0;
+    }
+
+    .topbar__theme span {
+        display: none;
     }
 
     .topbar__logo {

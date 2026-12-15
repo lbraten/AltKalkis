@@ -6125,9 +6125,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     //aksjer og krypto (gratis)
+    let lastMarketChart = null;
     function replaceAndDrawMarketChart(labels, points, options = {}) {
         const current = document.getElementById("marketChart");
         if (!current || !current.parentNode) return;
+        lastMarketChart = { labels, points, options };
         const fresh = current.cloneNode(true);
         current.parentNode.replaceChild(fresh, current);
         drawTemperatureLineChart(fresh, labels, points, options);
@@ -6739,6 +6741,13 @@ document.addEventListener("DOMContentLoaded", () => {
         updateMarketChart();
     }
 
+    window.addEventListener("altkalkis:themechange", () => {
+        if (omLastRenderedTrendState) renderTrendChartState(omLastRenderedTrendState);
+        if (lastMarketChart) {
+            const { labels, points, options } = lastMarketChart;
+            replaceAndDrawMarketChart(labels, points, { ...options, animateTemp: false });
+        }
+    });
 
     document.addEventListener("open-meteo:forecast", (evt) => {
         const { lat, lon } = evt?.detail || {};
