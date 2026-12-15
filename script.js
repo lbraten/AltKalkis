@@ -7093,7 +7093,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 label: "Tid og dato",
                 description: "Klokker, tidssoner, datoer, helligdager og tidsberegninger.",
                 cardIds: [
-                    "datetimeCard", "ageCard", "dateDiffCard", "timeDiffCard",
+                    "datetimeCard", "ageCard", "dateDiffCard", "workingDaysCard", "timeDiffCard",
                     "timezoneCard", "klokke", "stopwatchCard", "alarmCard", "holidayCard",
                 ],
             },
@@ -7149,6 +7149,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     "salaryCard",
                     "ageCard",
                     "dateDiffCard",
+                    "workingDaysCard",
                     "timeDiffCard",
                     "randomNumberCard",
                     "coinFlipCard",

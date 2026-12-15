@@ -162,6 +162,7 @@
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="datetimeCard" checked><span>Dagens dato og klokkeslett</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="ageCard" checked><span>Alder</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="dateDiffCard" checked><span>Dato-differanse</span></label>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="workingDaysCard" checked><span>Arbeidsdager</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="timeDiffCard" checked><span>Klokkeslett-differanse</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="timezoneCard" checked><span>Tidssoner</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="klokke" checked><span>Nedtelling</span></label>
@@ -534,6 +535,24 @@
                 </div>
                 <div class="result-box" aria-live="polite">
                     <p id="dateDiffResult"></p>
+                </div>
+            </div>
+
+            <div class="bordershadow card--s" id="workingDaysCard">
+                <h2>Arbeidsdager</h2>
+                <p class="protein-helper">Tell ukedager mellom datoer, med norske helligdager trukket fra. Start- og sluttdato er inkludert.</p>
+                <div class="date-diff-row">
+                    <label class="date-diff-group" for="workingDaysFrom">
+                        <span>Fra:</span>
+                        <input class="klokkeslettinput" id="workingDaysFrom" type="date" />
+                    </label>
+                    <label class="date-diff-group" for="workingDaysTo">
+                        <span>Til:</span>
+                        <input class="klokkeslettinput" id="workingDaysTo" type="date" />
+                    </label>
+                </div>
+                <div class="result-box" aria-live="polite">
+                    <p id="workingDaysResult"></p>
                 </div>
             </div>
 
@@ -1097,6 +1116,7 @@ Pasta</textarea>
     <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script src="script.js"></script>
+    <script src="javascript/working-days.js"></script>
     <script src="javascript/klokke.js"></script>
 </body>
 </html>
