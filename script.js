@@ -18,6 +18,39 @@
 document.addEventListener("DOMContentLoaded", () => {
     console.log("✅ DOM er lastet");
 
+    const appBody = document.querySelector(".app-body");
+    let gridPointerFrame = 0;
+    let gridPointerX = -180;
+    let gridPointerY = -180;
+
+    if (appBody) {
+        const updateGridPointer = (event) => {
+            const rect = appBody.getBoundingClientRect();
+            gridPointerX = event.clientX - rect.left;
+            gridPointerY = event.clientY - rect.top;
+
+            if (gridPointerFrame) return;
+            gridPointerFrame = window.requestAnimationFrame(() => {
+                appBody.style.setProperty("--grid-pointer-x", `${gridPointerX}px`);
+                appBody.style.setProperty("--grid-pointer-y", `${gridPointerY}px`);
+                gridPointerFrame = 0;
+            });
+        };
+
+        const hideGridPointer = () => {
+            gridPointerX = -180;
+            gridPointerY = -180;
+            appBody.style.setProperty("--grid-pointer-x", "-180px");
+            appBody.style.setProperty("--grid-pointer-y", "-180px");
+        };
+
+        document.addEventListener("pointermove", updateGridPointer, { passive: true });
+        window.addEventListener("pointerout", (event) => {
+            if (!event.relatedTarget) hideGridPointer();
+        });
+        window.addEventListener("blur", hideGridPointer);
+    }
+
     const menuBtn = document.querySelector(".topbar__menu");
     const sidebar = document.getElementById("sidebarDrawer");
     const backdrop = document.querySelector("[data-drawer-backdrop]");

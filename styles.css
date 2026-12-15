@@ -60,6 +60,7 @@
     --color-ring-muted: 117, 117, 117;
     --masonry-gutter: 16px;
     --app-body-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%23f1dde7' stroke-opacity='.075' stroke-width='1'/%3E%3C/svg%3E");
+    --app-body-grid-highlight: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%23c6769f' stroke-opacity='.52' stroke-width='1.25'/%3E%3C/svg%3E");
     color-scheme: dark;
 }
 
@@ -80,6 +81,7 @@
     --color-uv: 150, 112, 43;
     --color-aqi: 165, 76, 84;
     --app-body-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%234b2538' stroke-opacity='.08' stroke-width='1'/%3E%3C/svg%3E");
+    --app-body-grid-highlight: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='55.42562584' height='32' viewBox='0 0 55.42562584 32'%3E%3Cpath d='M0 0V32M27.71281292 0V32M0 0L27.71281292 16L55.42562584 0M0 32L27.71281292 16L55.42562584 32' fill='none' stroke='%23a25b7f' stroke-opacity='.5' stroke-width='1.25'/%3E%3C/svg%3E");
     color-scheme: light;
 }
 
@@ -347,12 +349,55 @@ body.is-drawer-open .mobile-nav {
 }
 
 .app-body {
+    position: relative;
+    isolation: isolate;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
     align-items: start;
     padding: 1.5rem 1.5rem 3rem;
-    background: rgb(var(--color-page-background)) var(--app-body-grid) repeat 0 0 / 55.42562584px 32px;
+    --grid-pointer-x: -180px;
+    --grid-pointer-y: -180px;
+    background: rgb(var(--color-page-background));
+}
+
+.app-body::before,
+.app-body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-repeat: repeat;
+    background-position: 0 0;
+    background-size: 55.42562584px 32px;
+}
+
+.app-body::before {
+    background-image: var(--app-body-grid);
+}
+
+.app-body::after {
+    background-image: var(--app-body-grid-highlight);
+    -webkit-mask-image: radial-gradient(
+        circle 125px at var(--grid-pointer-x) var(--grid-pointer-y),
+        #000 0,
+        rgba(0, 0, 0, 0.92) 38%,
+        rgba(0, 0, 0, 0.35) 68%,
+        transparent 100%
+    );
+    mask-image: radial-gradient(
+        circle 125px at var(--grid-pointer-x) var(--grid-pointer-y),
+        #000 0,
+        rgba(0, 0, 0, 0.92) 38%,
+        rgba(0, 0, 0, 0.35) 68%,
+        transparent 100%
+    );
+}
+
+.app-body > .background1 {
+    position: relative;
+    z-index: 1;
 }
 
 .sidebar {
