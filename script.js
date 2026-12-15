@@ -7177,7 +7177,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         //vis/skjul bokser fra sidebar + kategori-ruting
         const routePageTitleEl = document.getElementById("routePageTitle");
-        const routePageDescriptionEl = document.getElementById("routePageDescription");
         const cardToggleHintEl = document.querySelector("[data-card-toggle-hint]");
         const routeLinks = Array.from(document.querySelectorAll("[data-route-link]"));
         const cardToggles = Array.from(document.querySelectorAll("[data-toggle-card]"));
@@ -7368,7 +7367,6 @@ document.addEventListener("DOMContentLoaded", () => {
             const route = routeConfig[routeKey];
             if (!route) return;
             if (routePageTitleEl) routePageTitleEl.textContent = route.label;
-            if (routePageDescriptionEl) routePageDescriptionEl.textContent = route.description;
             document.body.dataset.activeRoute = routeKey;
         };
 

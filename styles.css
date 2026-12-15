@@ -566,10 +566,10 @@ main.is-route-enter .bordershadow:not(.is-hidden) {
 }
 
 div.background1 {
-    border: 1px solid rgba(var(--color-border), 0.58);
+    border: 0;
     padding: clamp(0.75rem, 2vw, 1.25rem);
-    border-radius: 16px;
-    background: rgb(var(--color-page-surface));
+    border-radius: 0;
+    background: transparent;
     box-shadow: none;
     width: min(100%, 1400px);
     margin: 0 auto;
@@ -583,14 +583,6 @@ div.background1 {
     padding: 0.2rem 0.25rem 0.35rem;
 }
 
-.route-summary__eyebrow {
-    margin: 0;
-    font-size: 0.72rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: rgba(var(--color-text-muted), 0.95);
-}
-
 .route-summary__title {
     margin: 0;
     font-family: 'Satoshi', sans-serif;
@@ -600,12 +592,6 @@ div.background1 {
     text-align: left;
 }
 
-.route-summary__description {
-    margin: 0;
-    max-width: 74ch;
-    color: rgba(var(--color-text-muted), 0.95);
-    line-height: 1.45;
-}
 
 @media (max-width: 1100px) {
     .grid-sizer,
@@ -4008,7 +3994,6 @@ a:hover {
     }
 
     div.background1 {
-        border-radius: 12px;
         padding: 0.55rem;
     }
 
