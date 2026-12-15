@@ -26,20 +26,31 @@
     --color-primary-600: #A25B7F;
     --color-primary-700: #4B2538;
     --color-primary-800: #2E1120;
+    --color-secondary-50: #DDF1E7;
+    --color-secondary-100: #CCEADA;
+    --color-secondary-200: #BBE3CE;
+    --color-secondary-300: #A9DBC2;
+    --color-secondary-400: #9BD8B9;
+    --color-secondary-500: #76C69D;
+    --color-secondary-600: #5BA27E;
+    --color-secondary-700: #254B38;
+    --color-secondary-800: #112E1F;
+    --color-secondary-rgb: 118, 198, 157;
     --color-text-base: 244, 244, 244;
     --color-text-muted: 160, 160, 160;
     --color-text-inverted: 37, 38, 41;
     --color-fill: 37, 38, 41;
+    --color-page-background: 20, 21, 24;
     --muted: 117, 117, 117;
     --color: 198, 118, 159;
-    --color-humidity: 143, 169, 156;
+    --color-humidity: var(--color-secondary-rgb);
     --color-button-accent: 198, 118, 159;
     --color-button-accent-hover: 216, 155, 186;
     --color-button-muted: 61, 65, 70;
     --color-bg-elevated: 48, 48, 48;
     --color-bg-input: 37, 38, 41;
     --color-border: 61, 65, 70;
-    --color-success: 143, 169, 156;
+    --color-success: var(--color-secondary-rgb);
     --color-uv: 194, 165, 103;
     --color-aqi: 199, 127, 133;
     --color-ring: 198, 118, 159;
@@ -61,7 +72,7 @@
             rgba(255, 255, 255, 0.00) 42%,
             rgba(0, 0, 0, 0.12) 100%)
         ,
-        rgb(var(--color-fill));
+        rgb(var(--color-page-background));
     --app-body-gradient:
         radial-gradient(32% 30% at 12% 10%,
             rgba(198, 118, 159, 0.14) 0%,
@@ -104,13 +115,13 @@ body {
                 rgba(255, 255, 255, 0.00) 48%,
                 rgba(0, 0, 0, 0.1) 100%)
             ,
-            rgb(var(--color-fill));
+            rgb(var(--color-page-background));
     }
 }
 
 body {
     font-family: 'Open Sans', sans-serif;
-    background-color: rgb(var(--color-fill));
+    background-color: rgb(var(--color-page-background));
     background-image: var(--bg-gradient);
     background-repeat: no-repeat;
     background-size: cover;
@@ -374,7 +385,7 @@ body.is-drawer-open .mobile-nav {
     background:
         var(--app-body-gradient),
         var(--app-body-grid),
-        rgb(var(--color-fill));
+        rgb(var(--color-page-background));
     background-repeat:
         no-repeat, no-repeat, no-repeat,
         repeat, no-repeat;
@@ -600,10 +611,7 @@ div.background1 {
     border: 1px solid rgba(var(--color-border), 0.58);
     padding: clamp(0.75rem, 2vw, 1.25rem);
     border-radius: 16px;
-    background:
-        linear-gradient(145deg,
-            rgba(var(--color-bg-elevated), 0.48) 0%,
-            rgba(var(--color-bg-input), 0.38) 100%);
+    background: rgb(31, 32, 35);
     backdrop-filter: blur(16px) saturate(118%);
     -webkit-backdrop-filter: blur(16px) saturate(118%);
     box-shadow: none;
@@ -676,10 +684,7 @@ div.background1 {
 }
 
 .bordershadow {
-    background:
-        linear-gradient(160deg,
-            rgba(var(--color-bg-elevated), 0.42) 0%,
-            rgba(var(--color-bg-input), 0.30) 100%);
+    background: rgb(39, 40, 43);
     padding: 1rem;
     border-radius: 16px;
     border: 1px solid rgba(var(--color-border), 0.42);
@@ -698,10 +703,7 @@ div.background1 {
 }
 
 .background1 .bordershadow {
-    background:
-        linear-gradient(160deg,
-            rgba(var(--color-bg-elevated), 0.34) 0%,
-            rgba(var(--color-bg-input), 0.20) 100%);
+    background: rgb(39, 40, 43);
     border: 1px solid rgba(var(--color-border), 0.36);
     box-shadow: none;
     backdrop-filter: blur(18px) saturate(122%);
@@ -1271,7 +1273,7 @@ h6 {
     height: 74px;
     border-radius: 50%;
     border: 2px solid rgba(var(--color-border), 0.65);
-    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.12), rgba(var(--color-button-accent), 0.5));
+    background: rgb(var(--color-button-accent));
     color: rgb(var(--color-text-inverted));
     display: grid;
     place-items: center;
@@ -1306,7 +1308,7 @@ h6 {
     min-height: 64px;
     border-radius: 11px;
     border: 1px solid rgba(var(--color-border), 0.6);
-    background: linear-gradient(140deg, rgba(var(--color-bg-input), 0.92), rgba(var(--color-button-muted), 0.9));
+    background: rgb(var(--color-bg-input));
     color: rgb(var(--color-text-base));
     display: grid;
     place-items: center;
@@ -1362,7 +1364,7 @@ h6 {
     padding: 0.38rem 0.55rem 0.45rem;
     border-radius: 10px;
     border: 1px solid rgba(var(--color-border), 0.6);
-    background: linear-gradient(160deg, rgba(var(--color-bg-input), 0.93), rgba(var(--color-button-muted), 0.9));
+    background: rgb(var(--color-bg-input));
     color: rgba(var(--color-text-base), 0.96);
     box-shadow: none;
 }
@@ -2351,8 +2353,24 @@ h6 {
     bottom: 10px;
     z-index: 5;
     padding: 0.42rem 0.56rem 0.5rem;
-    background: rgba(24, 25, 27, 0.94);
-    border-radius: 10px;
+    isolation: isolate;
+}
+
+.weather-now-main::before {
+    content: "";
+    position: absolute;
+    inset: -24px 60px -24px -24px;
+    z-index: -1;
+    pointer-events: none;
+    background: rgba(var(--color-bg-elevated), 0.2);
+    -webkit-backdrop-filter: blur(5px) saturate(135%);
+    backdrop-filter: blur(5px) saturate(135%);
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 85%, transparent 100%),
+        linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
+    mask-image: linear-gradient(to right, #000 0%, #000 85%, transparent 100%),
+        linear-gradient(to bottom, transparent, #000 15%, #000 85%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
 }
 
 .weather-now-controls {
@@ -2386,7 +2404,7 @@ h6 {
     min-width: 0;
     font-size: 0.74rem;
     line-height: 1.2;
-    color: var(--color-gray-4);
+    color: rgb(var(--color-text-base));
 }
 
 .weather-now-stat__label {
@@ -2394,7 +2412,7 @@ h6 {
     align-items: center;
     gap: 4px;
     font-weight: 600;
-    color: var(--color-gray-4);
+    color: rgb(var(--color-text-base));
 }
 
 .weather-now-stat__icon {
@@ -2424,7 +2442,7 @@ h6 {
     font-size: 0.88rem;
     line-height: 1.2;
     font-weight: 600;
-    color: var(--color-gray-4);
+    color: rgb(var(--color-text-base));
 }
 
 .weather-now-scene[data-mode="sunny"][data-period="day"],
@@ -3587,9 +3605,7 @@ a:hover {
 
 .holiday--next {
     border-color: rgba(var(--color-success), 0.8);
-    background: linear-gradient(120deg,
-        rgba(var(--color-success), 0.22),
-        rgba(var(--color-bg-elevated), 0.7));
+    background: rgba(var(--color-success), 0.15);
     box-shadow: 0 0 0 1px rgba(var(--color-success), 0.25);
 }
 
@@ -3662,10 +3678,7 @@ a:hover {
 .background1 .clock-widget__panel,
 .background1 .holiday:not(.holiday--next),
 .background1 .nrk-news-item {
-    background:
-        linear-gradient(160deg,
-            rgba(var(--color-bg-elevated), 0.30) 0%,
-            rgba(var(--color-bg-input), 0.18) 100%);
+    background: rgb(44, 45, 48);
     border: 1px solid rgba(var(--color-border), 0.36);
     box-shadow: none;
     backdrop-filter: blur(16px) saturate(120%);
@@ -3776,10 +3789,7 @@ a:hover {
         padding: 0.32rem;
         border-radius: 16px;
         border: 1px solid rgba(var(--color-border), 0.78);
-        background:
-            linear-gradient(180deg,
-                rgba(var(--color-bg-elevated), 0.94) 0%,
-                rgba(var(--color-bg-input), 0.88) 100%);
+        background: rgba(var(--color-bg-elevated), 0.96);
         box-shadow: none;
         -webkit-backdrop-filter: blur(14px);
         backdrop-filter: blur(14px);

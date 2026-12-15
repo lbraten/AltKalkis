@@ -3458,10 +3458,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const rootStyles = getComputedStyle(document.documentElement);
         const accent = rootStyles.getPropertyValue("--color").trim() || "189, 150, 255";
-        const humidityAccent = rootStyles.getPropertyValue("--color-humidity").trim() || "88, 196, 255";
+        const humidityAccent = rootStyles.getPropertyValue("--color-humidity").trim() || "118, 198, 157";
         const uvAccent = rootStyles.getPropertyValue("--color-uv").trim() || "246, 198, 82";
         const aqiAccent = rootStyles.getPropertyValue("--color-aqi").trim() || "255, 110, 130";
-        const successAccent = rootStyles.getPropertyValue("--color-success").trim() || "88, 214, 141";
+        const successAccent = rootStyles.getPropertyValue("--color-success").trim() || "118, 198, 157";
         const bgElevated = rootStyles.getPropertyValue("--color-bg-elevated").trim() || "8, 14, 24";
         const textBase = rootStyles.getPropertyValue("--color-text-base").trim() || "243, 243, 246";
 
