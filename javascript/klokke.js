@@ -89,74 +89,92 @@ function drawAnalogClock() {
   if (!ctx) return;
 
   const rootStyles = getComputedStyle(document.documentElement);
-  const getVar = (name, fallback) => rootStyles.getPropertyValue(name).trim() || fallback;
-  const rgb = (value, alpha = 1) => {
-    if (!value) return alpha === 1 ? "rgb(255, 255, 255)" : "rgba(255, 255, 255, 0.8)";
-    return alpha === 1 ? `rgb(${value})` : `rgba(${value}, ${alpha})`;
-  };
-
-  const accent = getVar("--color-button-accent", getVar("--color", "186, 145, 255"));
-  const textBase = getVar("--color-text-base", "241, 243, 248");
-  const textMuted = getVar("--color-text-muted", "167, 174, 191");
-  const bgElevated = getVar("--color-bg-elevated", "18, 24, 40");
-  const bgInput = getVar("--color-bg-input", "14, 20, 36");
-  const border = getVar("--color-border", "42, 50, 70");
+  const accent = `rgb(${rootStyles.getPropertyValue("--color-button-accent").trim()})`;
+  const palette = document.documentElement.dataset.theme === "light"
+    ? {
+        rim: ["#f7f7f7", "#e0e0e0"],
+        face: "#eeeeee",
+        center: ["#e3e3e3", "#f7f7f7"],
+        centerBorder: ["#dedede", "#fafafa"],
+        hub: "#dddddd",
+        hand: "#555555",
+        marker: "#d0d0d0",
+        quarter: "#aaaaaa",
+        shadow: "rgba(0, 0, 0, 0.18)",
+      }
+    : {
+        rim: ["#53565b", "#282a2e"],
+        face: "#303237",
+        center: ["#292b2f", "#404348"],
+        centerBorder: ["#242629", "#484b50"],
+        hub: "#55585e",
+        hand: "#e5e5e5",
+        marker: "#71747a",
+        quarter: "#b1b2b5",
+        shadow: "rgba(0, 0, 0, 0.4)",
+      };
 
   //skarp på høy-dpi skjermer (retina)
   const dpr = window.devicePixelRatio || 1;
   const rect = canvas.getBoundingClientRect();
   const size = Math.round(Math.min(rect.width, rect.height));
   if (size <= 0) return;
-  if (canvas.width !== size * dpr || canvas.height !== size * dpr) {
-    canvas.width = size * dpr;
-    canvas.height = size * dpr;
+  const pixelSize = Math.round(size * dpr);
+  if (canvas.width !== pixelSize || canvas.height !== pixelSize) {
+    canvas.width = pixelSize;
+    canvas.height = pixelSize;
   }
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const scale = pixelSize / size;
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
 
   const radius = size / 2;
+  const unit = size / 260;
   ctx.clearRect(0, 0, size, size);
 
-  //midtpunkt
   ctx.save();
   ctx.translate(radius, radius);
 
-  //bakgrunn (moderne, uten ramme)
-  ctx.beginPath();
-  ctx.arc(0, 0, radius - 4, 0, Math.PI * 2);
-  const faceGradient = ctx.createRadialGradient(0, -radius * 0.2, radius * 0.2, 0, 0, radius);
-  faceGradient.addColorStop(0, rgb(bgInput, 0.95));
-  faceGradient.addColorStop(1, rgb(bgElevated, 0.95));
-  ctx.fillStyle = faceGradient;
-  ctx.fill();
-
-  //markører (moderne prikker + subtile minuttstreker)
-  ctx.save();
-  ctx.strokeStyle = rgb(textMuted, 0.6);
-  ctx.fillStyle = rgb(textBase, 0.9);
-  ctx.lineCap = "round";
-
-  //minuttstreker
-  for (let i = 0; i < 60; i++) {
-    const angle = (i * Math.PI) / 30;
-    ctx.rotate(angle);
+  const gradient = (top, bottom, colors) => {
+    const fill = ctx.createLinearGradient(0, top, 0, bottom);
+    fill.addColorStop(0, colors[0]);
+    fill.addColorStop(1, colors[1]);
+    return fill;
+  };
+  const circle = (r, fill) => {
     ctx.beginPath();
-    ctx.moveTo(0, -(radius - 10));
-    ctx.lineTo(0, -(radius - (i % 5 === 0 ? 20 : 16)));
-    ctx.lineWidth = i % 5 === 0 ? 2.2 : 1;
-    ctx.stroke();
-    ctx.rotate(-angle);
-  }
-
-  //timeprikker
-  for (let n = 1; n <= 12; n++) {
-    const angle = (n * Math.PI) / 6;
-    const tx = Math.sin(angle) * (radius - 26);
-    const ty = -Math.cos(angle) * (radius - 26);
-    ctx.beginPath();
-    ctx.arc(tx, ty, 2.6, 0, Math.PI * 2);
+    ctx.arc(0, 0, r * unit, 0, Math.PI * 2);
+    ctx.fillStyle = fill;
     ctx.fill();
+  };
+
+  ctx.shadowColor = palette.shadow;
+  ctx.shadowBlur = 10 * unit;
+  ctx.shadowOffsetY = 4 * unit;
+  circle(124, gradient(-124 * unit, 124 * unit, palette.rim));
+  ctx.shadowColor = "transparent";
+  ctx.shadowBlur = 0;
+  ctx.shadowOffsetY = 0;
+  circle(119, palette.face);
+
+  circle(75, gradient(-75 * unit, 75 * unit, palette.center));
+  ctx.beginPath();
+  ctx.arc(0, 0, 75 * unit, 0, Math.PI * 2);
+  ctx.strokeStyle = gradient(-75 * unit, 75 * unit, palette.centerBorder);
+  ctx.lineWidth = unit;
+  ctx.stroke();
+  circle(10, palette.hub);
+
+  for (let n = 0; n < 12; n++) {
+    ctx.save();
+    ctx.rotate((n * Math.PI) / 6);
+    ctx.beginPath();
+    ctx.moveTo(0, -115 * unit);
+    ctx.lineTo(0, -111 * unit);
+    ctx.lineWidth = 2 * unit;
+    ctx.strokeStyle = n === 0 ? accent : n % 3 === 0 ? palette.quarter : palette.marker;
+    ctx.stroke();
+    ctx.restore();
   }
-  ctx.restore();
 
   //tid nå
   const now = new Date();
@@ -170,36 +188,30 @@ function drawAnalogClock() {
   const minuteAngle = ((minute + second / 60 + ms / 60000) * Math.PI) / 30;
   const hourAngle = ((hour + minute / 60 + second / 3600) * Math.PI) / 6;
 
-  //visere
-  function drawHand(angle, length, width, color) {
+  function drawHand(angle, length, tail, width, color, counterweight = false) {
     ctx.save();
     ctx.rotate(angle);
     ctx.beginPath();
-    ctx.moveTo(0, 8);            //litt bak midten for estetikk
-    ctx.lineTo(0, -length);
-    ctx.lineWidth = width;
+    ctx.moveTo(0, tail * unit);
+    ctx.lineTo(0, -length * unit);
+    ctx.lineWidth = width * unit;
     ctx.strokeStyle = color;
     ctx.lineCap = "round";
+    ctx.shadowColor = palette.shadow;
+    ctx.shadowBlur = 2 * unit;
     ctx.stroke();
+    if (counterweight) {
+      ctx.beginPath();
+      ctx.arc(0, 0, 6 * unit, 0, Math.PI * 2);
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
     ctx.restore();
   }
 
-  //timeviser
-  drawHand(hourAngle, radius * 0.50, 5, rgb(textBase, 0.95));
-
-  //minuttviser
-  drawHand(minuteAngle, radius * 0.70, 4, rgb(textMuted, 0.95));
-
-  //sekundviser (rød)
-  drawHand(secondAngle, radius * 0.82, 1.6, rgb(accent, 1));
-
-  //senterknapp
-  ctx.beginPath();
-  ctx.arc(0, 0, 4, 0, Math.PI * 2);
-  ctx.fillStyle = rgb(accent, 1);
-  ctx.fill();
-
-  //ingen ytre ring (bevisst moderne)
+  drawHand(hourAngle, 50, 15, 4, palette.hand);
+  drawHand(minuteAngle, 70, 15, 4, palette.hand);
+  drawHand(secondAngle, 110, 20, 2, accent, true);
 
   ctx.restore();
 }
