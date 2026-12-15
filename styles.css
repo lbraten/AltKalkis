@@ -2096,7 +2096,7 @@ h6 {
     border-radius: 999px;
     background: linear-gradient(145deg,
         rgba(244, 244, 244, 0.76),
-        rgba(var(--color-humidity), 0.58));
+        rgba(212, 233, 222, 0.58));
     opacity: 0.6;
     transform: translateX(0);
     transition: opacity 0.45s ease;
