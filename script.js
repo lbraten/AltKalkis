@@ -3323,7 +3323,7 @@ document.addEventListener("DOMContentLoaded", () => {
             : "";
 
         if (cleanQuote && author) {
-        el.innerText = `"${cleanQuote}" - ${author}`;
+        el.innerText = `"${cleanQuote}"\n- ${author}`;
         } else {
         el.innerText = "Ingen sitat tilgjengelig.";
         }
