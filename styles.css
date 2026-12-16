@@ -3792,6 +3792,22 @@ h6 {
     gap: 0.6rem;
 }
 
+.clock-widget__duration-inputs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+}
+
+.clock-widget__duration-field {
+    display: grid;
+    gap: 0.35rem;
+}
+
+.clock-widget__duration-field span {
+    font-size: 0.78rem;
+    color: rgba(var(--color-text-muted), 0.9);
+}
+
 .clock-widget__buttons {
     display: flex;
     gap: 0.6rem;
@@ -3815,6 +3831,16 @@ h6 {
     align-items: center;
     gap: 0.65rem;
     min-height: 1.5rem;
+}
+
+.metronome-countdown-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.metronome-countdown-toggle input {
+    width: auto;
 }
 
 .metronome-beat {

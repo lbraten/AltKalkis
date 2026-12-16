@@ -7060,9 +7060,10 @@ document.addEventListener("DOMContentLoaded", () => {
     //nedtelling-widget
     const countdownDisplay = document.getElementById("countdownDisplay");
     const countdownStatus = document.getElementById("countdownStatus");
+    const countdownHoursInput = document.getElementById("countdownHours");
     const countdownMinutesInput = document.getElementById("countdownMinutes");
     const countdownTargetTimeInput = document.getElementById("countdownTargetTime");
-    const startMinutesBtn = document.getElementById("startMinutesBtn");
+    const startDurationBtn = document.getElementById("startDurationBtn");
     const startTimeBtn = document.getElementById("startTimeBtn");
     const pauseCountdownBtn = document.getElementById("pauseCountdownBtn");
     const resetCountdownBtn = document.getElementById("resetCountdownBtn");
@@ -7123,15 +7124,30 @@ document.addEventListener("DOMContentLoaded", () => {
             countdownInterval = setInterval(tick, 1000);
         };
 
-        const startFromMinutes = (minutesValue) => {
-            const quickSelection = Number.isFinite(minutesValue);
-            const minutes = quickSelection ? minutesValue : Number(countdownMinutesInput?.value);
-            if ((!quickSelection && !countdownMinutesInput?.value) || !Number.isSafeInteger(minutes) || minutes <= 0) {
-                setStatus("Velg et helt antall minutter over 0.");
+        const startFromDuration = (quickMinutes = null) => {
+            const quickSelection = quickMinutes !== null;
+            const hoursValue = quickSelection ? 0 : Number(countdownHoursInput?.value || 0);
+            const minutesValue = quickSelection ? quickMinutes : Number(countdownMinutesInput?.value || 0);
+            if (
+                !Number.isSafeInteger(hoursValue) || hoursValue < 0 ||
+                !Number.isSafeInteger(minutesValue) || minutesValue < 0 || minutesValue > 59
+            ) {
+                setStatus("Velg hele timer og 0–59 minutter.");
                 return;
             }
-            if (countdownMinutesInput) countdownMinutesInput.value = String(minutes);
-            startCountdown(minutes * 60, `Kjører nedtelling: ${minutes} min.`);
+            const seconds = hoursValue * 3600 + minutesValue * 60;
+            if (!Number.isSafeInteger(seconds) || seconds <= 0) {
+                setStatus("Velg en varighet over 0.");
+                return;
+            }
+
+            if (countdownHoursInput) countdownHoursInput.value = String(hoursValue);
+            if (countdownMinutesInput) countdownMinutesInput.value = String(minutesValue);
+            const duration = [
+                hoursValue ? `${hoursValue} t` : "",
+                minutesValue ? `${minutesValue} min` : "",
+            ].filter(Boolean).join(" ");
+            startCountdown(seconds, `Kjører nedtelling: ${duration}.`);
         };
 
         const startToClockTime = () => {
@@ -7156,7 +7172,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         };
 
-        if (startMinutesBtn) startMinutesBtn.addEventListener("click", () => startFromMinutes());
+        if (startDurationBtn) startDurationBtn.addEventListener("click", () => startFromDuration());
         if (startTimeBtn) startTimeBtn.addEventListener("click", startToClockTime);
 
         if (pauseCountdownBtn) {
@@ -7182,7 +7198,7 @@ document.addEventListener("DOMContentLoaded", () => {
         quickButtons.forEach((button) => {
             button.addEventListener("click", () => {
                 const minutes = Number(button.dataset.quickMinutes);
-                startFromMinutes(minutes);
+                startFromDuration(minutes);
             });
         });
 

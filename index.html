@@ -919,10 +919,19 @@ Pasta</textarea>
                         </div>
 
                         <div class="clock-widget__row">
-                            <div class="clock-widget__label">Nedtelling i minutter</div>
-                            <div class="clock-widget__inline">
-                                <input id="countdownMinutes" type="number" min="1" step="1" placeholder="10" />
-                                <button id="startMinutesBtn" type="button">Start</button>
+                            <div class="clock-widget__label">Nedtelling etter varighet</div>
+                            <div class="clock-widget__inline clock-widget__duration">
+                                <div class="clock-widget__duration-inputs">
+                                    <label class="clock-widget__duration-field" for="countdownHours">
+                                        <span>Timer</span>
+                                        <input id="countdownHours" type="number" min="0" step="1" placeholder="0" />
+                                    </label>
+                                    <label class="clock-widget__duration-field" for="countdownMinutes">
+                                        <span>Minutter</span>
+                                        <input id="countdownMinutes" type="number" min="0" max="59" step="1" placeholder="0" />
+                                    </label>
+                                </div>
+                                <button id="startDurationBtn" type="button">Start</button>
                             </div>
                         </div>
 
@@ -1004,11 +1013,28 @@ Pasta</textarea>
                                 <option value="6">6 slag</option>
                             </select>
                         </label>
+                        <label class="metronome-countdown-toggle">
+                            <input id="metronomeCountdownEnabled" type="checkbox" aria-controls="metronomeCountdownSettings" />
+                            <span>Bruk nedtelling</span>
+                        </label>
+                        <div id="metronomeCountdownSettings" hidden>
+                            <div class="clock-widget__duration-inputs">
+                                <label class="clock-widget__duration-field" for="metronomeCountdownHours">
+                                    <span>Timer</span>
+                                    <input id="metronomeCountdownHours" type="number" min="0" step="1" value="0" />
+                                </label>
+                                <label class="clock-widget__duration-field" for="metronomeCountdownMinutes">
+                                    <span>Minutter</span>
+                                    <input id="metronomeCountdownMinutes" type="number" min="0" max="59" step="1" value="10" />
+                                </label>
+                            </div>
+                            <p class="protein-helper">Tid igjen: <span id="metronomeCountdownDisplay">00:10:00</span></p>
+                        </div>
                         <div class="clock-widget__buttons">
                             <button id="startMetronomeBtn" type="button">Start</button>
                             <button id="stopMetronomeBtn" type="button" disabled>Stopp</button>
                         </div>
-                        <p class="protein-helper">Første slag i takten betones. Hold siden åpen for lyd.</p>
+                        <p class="protein-helper">Første slag i takten betones. Nedtellingen stopper metronomen og gir lydvarsel. Hold siden åpen for lyd.</p>
                     </div>
                 </div>
             </div>
@@ -1178,7 +1204,7 @@ Pasta</textarea>
     <script src="javascript/norwegian-time.js"></script>
     <script src="javascript/sound.js"></script>
     <script src="script.js"></script>
-    <script src="javascript/metronome.js"></script>
+    <script src="javascript/metronome.js?v=2"></script>
     <script src="javascript/working-days.js"></script>
     <script src="javascript/klokke.js?v=4"></script>
 </body>
