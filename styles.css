@@ -707,6 +707,33 @@ div.background1 {
     width: 100%;
 }
 
+.route-saved {
+    margin-top: 0.75rem;
+}
+
+.route-saved h3,
+.route-saved p {
+    margin: 0 0 0.4rem;
+}
+
+.route-saved__list {
+    display: grid;
+    gap: 0.4rem;
+}
+
+.route-saved__item {
+    display: flex;
+    gap: 0.5rem;
+    align-items: stretch;
+}
+
+.route-saved__search {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
 .route-input-group {
     position: relative;
 }

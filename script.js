@@ -2795,11 +2795,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const enturDateInput = document.getElementById("enturDate");
     const enturTimeInput = document.getElementById("enturTime");
     const enturStatusEl = document.getElementById("enturStatus");
+    const enturSaveBtn = document.getElementById("enturSaveBtn");
+    const enturSavedRoutesEl = document.getElementById("enturSavedRoutes");
+    const enturSavedRoutesList = document.getElementById("enturSavedRoutesList");
     const enturMapEl = document.getElementById("enturMap");
     const enturResultsEl = document.getElementById("enturResults");
     const ENTUR_CLIENT_NAME = "alt-i-ett-kalkulator";
     const ENTUR_GEOCODER_API = "https://api.entur.io/geocoder/v1/autocomplete";
     const ENTUR_JOURNEY_API = "https://api.entur.io/journey-planner/v3/graphql";
+    const ENTUR_SAVED_ROUTES_KEY = "altkalkis-entur-saved-routes";
     let enturMap = null;
     let enturMapLayer = null;
     let enturCurrentTrips = [];
@@ -2881,6 +2885,7 @@ document.addEventListener("DOMContentLoaded", () => {
         let resultsData = [];
         let activeIndex = -1;
         let searchTimer = null;
+        let searchVersion = 0;
 
         const close = () => {
             resultsEl.hidden = true;
@@ -2947,21 +2952,22 @@ document.addEventListener("DOMContentLoaded", () => {
             setActiveResult(-1);
         };
 
-        const fetchAndRender = async (queryText) => {
+        const fetchAndRender = async (queryText, version) => {
             try {
                 const suggestions = await fetchEnturPlaceSuggestions(queryText, 8);
-                render(suggestions);
+                if (version === searchVersion) render(suggestions);
             } catch (error) {
                 console.error(error);
-                close();
+                if (version === searchVersion) close();
             }
         };
 
         inputEl.addEventListener("input", () => {
             setSelected(null);
             if (searchTimer) clearTimeout(searchTimer);
+            const version = ++searchVersion;
             searchTimer = setTimeout(() => {
-                fetchAndRender(inputEl.value);
+                fetchAndRender(inputEl.value, version);
             }, 220);
         });
 
@@ -3000,6 +3006,13 @@ document.addEventListener("DOMContentLoaded", () => {
             if (!container) return;
             if (!container.contains(event.target)) close();
         });
+
+        return () => {
+            clearTimeout(searchTimer);
+            searchVersion++;
+            resultsData = [];
+            close();
+        };
     };
 
     const renderEnturResults = (trips = []) => {
@@ -3261,19 +3274,125 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     };
 
-    setupEnturAutocomplete({
+    const resetEnturFromAutocomplete = setupEnturAutocomplete({
         inputEl: enturFromInput,
         resultsEl: enturFromResults,
         setSelected: (value) => { enturSelectedFromPlace = value; },
         getOtherOpenResults: () => enturToResults,
     });
 
-    setupEnturAutocomplete({
+    const resetEnturToAutocomplete = setupEnturAutocomplete({
         inputEl: enturToInput,
         resultsEl: enturToResults,
         setSelected: (value) => { enturSelectedToPlace = value; },
         getOtherOpenResults: () => enturFromResults,
     });
+
+    const readEnturSavedRoutes = () => {
+        const raw = localStorage.getItem(ENTUR_SAVED_ROUTES_KEY);
+        if (raw === null) return [];
+        const routes = JSON.parse(raw);
+        if (!Array.isArray(routes) || !routes.every((route) =>
+            route && typeof route.from === "string" && route.from.trim() &&
+            typeof route.to === "string" && route.to.trim() &&
+            (route.fromId === null || typeof route.fromId === "string") &&
+            (route.toId === null || typeof route.toId === "string")
+        )) throw new Error("Ugyldige lagrede ruter.");
+        return routes;
+    };
+
+    const showEnturStorageError = (error) => {
+        console.error("Kunne ikke bruke lagrede Entur-ruter:", error);
+        if (enturStatusEl) enturStatusEl.textContent = "Kunne ikke bruke lagrede ruter i nettleseren.";
+    };
+
+    const renderEnturSavedRoutes = (routes) => {
+        if (!enturSavedRoutesEl || !enturSavedRoutesList) return;
+        enturSavedRoutesEl.hidden = routes.length === 0;
+        enturSavedRoutesList.replaceChildren();
+        routes.forEach((route) => {
+            const item = document.createElement("div");
+            item.className = "route-saved__item";
+            const search = document.createElement("button");
+            search.type = "button";
+            search.className = "route-saved__search";
+            search.textContent = `${route.from} → ${route.to}`;
+            search.setAttribute("aria-label", `Søk etter ${route.from} til ${route.to}`);
+            search.addEventListener("click", () => {
+                resetEnturFromAutocomplete?.();
+                resetEnturToAutocomplete?.();
+                enturFromInput.value = route.from;
+                enturToInput.value = route.to;
+                enturSelectedFromPlace = route.fromId ? { id: route.fromId } : null;
+                enturSelectedToPlace = route.toId ? { id: route.toId } : null;
+                fetchEnturRoutes();
+            });
+            const remove = document.createElement("button");
+            remove.type = "button";
+            remove.textContent = "Slett";
+            remove.setAttribute("aria-label", `Slett rute fra ${route.from} til ${route.to}`);
+            remove.addEventListener("click", () => {
+                try {
+                    const current = readEnturSavedRoutes();
+                    const matchIndex = current.findIndex((entry) =>
+                        entry.from === route.from && entry.to === route.to &&
+                        entry.fromId === route.fromId && entry.toId === route.toId
+                    );
+                    if (matchIndex === -1) {
+                        renderEnturSavedRoutes(current);
+                        return;
+                    }
+                    current.splice(matchIndex, 1);
+                    localStorage.setItem(ENTUR_SAVED_ROUTES_KEY, JSON.stringify(current));
+                    renderEnturSavedRoutes(current);
+                    enturStatusEl.textContent = "Ruten er slettet.";
+                } catch (error) {
+                    showEnturStorageError(error);
+                }
+            });
+            item.append(search, remove);
+            enturSavedRoutesList.appendChild(item);
+        });
+    };
+
+    if (enturSaveBtn) enturSaveBtn.addEventListener("click", () => {
+        const from = enturFromInput.value.trim();
+        const to = enturToInput.value.trim();
+        if (!from || !to) {
+            enturStatusEl.textContent = "Skriv inn både Fra og Til før du lagrer.";
+            return;
+        }
+        const route = {
+            from,
+            to,
+            fromId: enturSelectedFromPlace?.id || null,
+            toId: enturSelectedToPlace?.id || null,
+        };
+        try {
+            const routes = readEnturSavedRoutes();
+            const samePlace = (name, id, otherName, otherId) =>
+                id && otherId ? id === otherId : name.toLocaleLowerCase("nb-NO") === otherName.toLocaleLowerCase("nb-NO");
+            if (routes.some((entry) =>
+                samePlace(route.from, route.fromId, entry.from, entry.fromId) &&
+                samePlace(route.to, route.toId, entry.to, entry.toId)
+            )) {
+                enturStatusEl.textContent = "Ruten er allerede lagret.";
+                return;
+            }
+            routes.push(route);
+            localStorage.setItem(ENTUR_SAVED_ROUTES_KEY, JSON.stringify(routes));
+            renderEnturSavedRoutes(routes);
+            enturStatusEl.textContent = "Ruten er lagret i denne nettleseren.";
+        } catch (error) {
+            showEnturStorageError(error);
+        }
+    });
+
+    try {
+        renderEnturSavedRoutes(readEnturSavedRoutes());
+    } catch (error) {
+        showEnturStorageError(error);
+    }
 
     if (enturBtn) enturBtn.addEventListener("click", fetchEnturRoutes);
     [enturFromInput, enturToInput, enturDateInput, enturTimeInput].forEach((input) => {

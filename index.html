@@ -869,8 +869,14 @@ Pasta</textarea>
                     <input id="enturDate" type="date" aria-label="Reisedato" />
                     <input id="enturTime" class="time-input" type="text" inputmode="numeric" placeholder="TT:MM" maxlength="5" aria-label="Tidspunkt (norsk tid, 24 timer)" />
                     <button id="enturSearchBtn" class="vanligknapp" type="button">Søk</button>
+                    <button id="enturSaveBtn" class="vanligknapp" type="button">Lagre rute</button>
                 </div>
                 <p id="enturStatus" class="muted" aria-live="polite"></p>
+                <section id="enturSavedRoutes" class="route-saved" aria-labelledby="enturSavedRoutesHeading" hidden>
+                    <h3 id="enturSavedRoutesHeading">Lagrede ruter</h3>
+                    <p class="muted">Søk med valgt dato og klokkeslett. Rutene lagres i denne nettleseren.</p>
+                    <div id="enturSavedRoutesList" class="route-saved__list"></div>
+                </section>
                 <div id="enturMap" class="route-map" aria-label="Kart for valgt rute"></div>
                 <div id="enturResults" class="route-results" aria-live="polite"></div>
             </div>
