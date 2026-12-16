@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-16T17:28:56.412Z",
+  "updatedAt": "2026-12-16T23:31:10.363Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Ungarn godtar EU-forhandlinger for Ukraina og Moldova",
+      "link": "https://www.nrk.no/nyheter/ungarn-godtar-eu-forhandlinger-for-ukraina-og-moldova-1.18097291",
+      "category": "Den europeiske union (EU)",
+      "pubDate": "Wed, 16 Dec 2026 22:25:16 GMT"
+    },
+    {
+      "title": "Spansk økonom blir ny europeisk sentralbanksjef",
+      "link": "https://www.nrk.no/nyheter/spansk-okonom-blir-ny-europeisk-sentralbanksjef-1.18097290",
+      "category": "Den europeiske union (EU)",
+      "pubDate": "Wed, 16 Dec 2026 22:02:19 GMT"
+    },
+    {
+      "title": "Fire drept i israelsk feilangrep mot FN-post",
+      "link": "https://www.nrk.no/nyheter/fire-drept-i-israelsk-feilangrep-mot-fn-post-1.18097274",
+      "category": "Israel",
+      "pubDate": "Wed, 16 Dec 2026 20:02:38 GMT"
+    },
     {
       "title": "Regjeringen vil ikke forby kundeutbytte",
       "link": "https://www.nrk.no/nyheter/regjeringen-vil-ikke-forby-kundeutbytte-1.18097275",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/arild-hermstad-er-kreftfri-1.18097269",
       "category": "Miljøpartiet De Grønne",
       "pubDate": "Wed, 16 Dec 2026 16:03:58 GMT"
-    },
-    {
-      "title": "AfD-styrt delstat skroter allmennkringkaster",
-      "link": "https://www.nrk.no/nyheter/afd-styrt-delstat-skroter-allmennkringkaster-1.18097261",
-      "category": "Tyskland",
-      "pubDate": "Wed, 16 Dec 2026 15:53:44 GMT"
-    },
-    {
-      "title": "Én alvorlig skadet etter lekkasje på fjernvarmenettet i Oslo",
-      "link": "https://www.nrk.no/nyheter/en-alvorlig-skadet-etter-lekkasje-pa-fjernvarmenettet-i-oslo-1.18097256",
-      "category": "NRK Nyheter",
-      "pubDate": "Wed, 16 Dec 2026 14:47:44 GMT"
-    },
-    {
-      "title": "Ukraina og Russland har utvekslet 502 fanger hver",
-      "link": "https://www.nrk.no/nyheter/ukraina-og-russland-har-utvekslet-502-fanger-hver-1.18097212",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Wed, 16 Dec 2026 13:19:29 GMT"
     }
   ]
 }
