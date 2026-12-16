@@ -4,14 +4,13 @@ function updateDateTime() {
   const el = document.getElementById("currentDateTime");
   if (el) {
     const pad = (value) => String(value).padStart(2, "0");
-    const hours = pad(now.getHours());
-    const minutes = pad(now.getMinutes());
-    const seconds = pad(now.getSeconds());
+    const oslo = NorwegianTime.parts(now);
     const dateStr = now.toLocaleDateString("nb-NO", {
       weekday: "long",
       day: "2-digit",
       month: "long",
       year: "numeric",
+      timeZone: NorwegianTime.timeZone,
     });
     const daysLeft = getDaysLeftInYear(now);
     if (!el.querySelector(".digital-clock__time")) {
@@ -35,9 +34,9 @@ function updateDateTime() {
     }
 
     const digitsMap = {
-      hours: pad(now.getHours()),
-      minutes: pad(now.getMinutes()),
-      seconds: pad(now.getSeconds()),
+      hours: pad(oslo.hour),
+      minutes: pad(oslo.minute),
+      seconds: pad(oslo.second),
     };
     Object.entries(digitsMap).forEach(([part, value]) => {
       const group = el.querySelector(`.digital-clock__digits[data-part="${part}"]`);
@@ -58,12 +57,13 @@ function updateDateTime() {
     const dateEl = el.querySelector(".digital-clock__date");
     const metaEl = el.querySelector(".digital-clock__meta");
     if (dateEl) dateEl.textContent = `${dateStr} (uke ${getIsoWeek(now)})`;
-    if (metaEl) metaEl.textContent = `${daysLeft} dager igjen av ${now.getFullYear()}`;
+    if (metaEl) metaEl.textContent = `${daysLeft} dager igjen av ${oslo.year} · Norsk tid`;
   }
 }
 
 function getIsoWeek(date) {
-  const tmp = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
+  const { year, month, day: osloDay } = NorwegianTime.parts(date);
+  const tmp = new Date(Date.UTC(year, month - 1, osloDay));
   const day = tmp.getUTCDay() || 7;
   tmp.setUTCDate(tmp.getUTCDate() + 4 - day);
   const yearStart = new Date(Date.UTC(tmp.getUTCFullYear(), 0, 1));
@@ -72,11 +72,11 @@ function getIsoWeek(date) {
 }
 
 function getDaysLeftInYear(date) {
-  const year = date.getFullYear();
-  const start = new Date(year, 0, 1);
-  const today = new Date(year, date.getMonth(), date.getDate());
+  const { year, month, day } = NorwegianTime.parts(date);
+  const start = Date.UTC(year, 0, 1);
+  const today = Date.UTC(year, month - 1, day);
   const dayOfYear = Math.floor((today - start) / 86400000) + 1;
-  const daysInYear = new Date(year, 1, 29).getMonth() === 1 ? 366 : 365;
+  const daysInYear = new Date(Date.UTC(year, 1, 29)).getUTCMonth() === 1 ? 366 : 365;
   return Math.max(0, daysInYear - dayOfYear);
 }
 
@@ -178,9 +178,10 @@ function drawAnalogClock() {
 
   //tid nå
   const now = new Date();
-  const hour = now.getHours() % 12;
-  const minute = now.getMinutes();
-  const second = now.getSeconds();
+  const oslo = NorwegianTime.parts(now);
+  const hour = oslo.hour % 12;
+  const minute = oslo.minute;
+  const second = oslo.second;
   const ms = now.getMilliseconds();
 
   //vinkelberegninger

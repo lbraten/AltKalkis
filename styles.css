@@ -401,6 +401,7 @@ body.is-drawer-open .mobile-nav {
 }
 
 .sidebar {
+    box-sizing: border-box;
     position: fixed;
     top: 56px;
     left: 0;
@@ -1066,6 +1067,7 @@ button.vanligknapp {
 input[type="number"],
 input[type="date"],
 input[type="time"],
+.time-input,
 #birthDate,
 #birthTime {
     box-sizing: border-box;
@@ -3776,8 +3778,33 @@ h6 {
 }
 
 .clock-widget__controls input[type="number"],
-.clock-widget__controls input[type="time"] {
+.clock-widget__controls .time-input {
     width: 100%;
+}
+
+.time-input {
+    box-sizing: border-box;
+    min-width: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.metronome-beats {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-height: 1.5rem;
+}
+
+.metronome-beat {
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 50%;
+    background: rgba(var(--color-border), 0.7);
+}
+
+.metronome-beat.is-active {
+    background: rgb(var(--color));
+    box-shadow: 0 0 0 4px rgba(var(--color), 0.15);
 }
 
 .clock-widget__quick {

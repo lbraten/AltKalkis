@@ -17,6 +17,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
     console.log("✅ DOM er lastet");
+    const norwegianTime = window.NorwegianTime;
 
     const appBody = document.querySelector(".app-body");
     let gridPointerFrame = 0;
@@ -56,8 +57,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const backdrop = document.querySelector("[data-drawer-backdrop]");
     const mobilePanelBtn = document.querySelector("[data-mobile-panel-toggle]");
     const sidebarToggleSection = document.getElementById("sidebarTogglesSection");
+    let drawerTrigger = null;
     const setDrawerOpen = (open) => {
         if (!sidebar || !backdrop) return;
+        const wasOpen = sidebar.classList.contains("is-open");
+        if (open && !wasOpen) drawerTrigger = document.activeElement;
+        if (!open && wasOpen && sidebar.contains(document.activeElement)) drawerTrigger?.focus();
+        sidebar.inert = !open;
         sidebar.classList.toggle("is-open", open);
         backdrop.classList.toggle("is-open", open);
         if (menuBtn) {
@@ -1441,8 +1447,8 @@ document.addEventListener("DOMContentLoaded", () => {
             ageResultEl.innerText = "Omtrent ...";
             return;
         }
-        const birth = parseBirthDate(birthStr);
-        if (!birth) {
+        const birthDate = parseBirthDate(birthStr);
+        if (!birthDate) {
             ageResultEl.innerText = "Skriv inn en gyldig fødselsdato (DD.MM.ÅÅÅÅ).";
             return;
         }
@@ -1454,10 +1460,12 @@ document.addEventListener("DOMContentLoaded", () => {
             ageResultEl.innerText = "Bruk 24-timersformatet TT:MM eller TT:MM:SS.";
             return;
         }
-        const [hours, minutes, seconds = 0] = birthTimeInput.value.split(":").map(Number);
-        birth.setHours(hours, minutes, seconds, 0);
-        if (birth.getHours() !== hours || birth.getMinutes() !== minutes || birth.getSeconds() !== seconds) {
-            ageResultEl.innerText = "Dette klokkeslettet finnes ikke på fødselsdatoen.";
+        const birthKey = `${birthDate.getFullYear()}-${String(birthDate.getMonth() + 1).padStart(2, "0")}-${String(birthDate.getDate()).padStart(2, "0")}`;
+        let birth;
+        try {
+            birth = new Date(norwegianTime.toTimestamp(birthKey, birthTimeInput.value));
+        } catch (error) {
+            ageResultEl.innerText = error.message;
             return;
         }
         const now = new Date();
@@ -1468,13 +1476,14 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
         const totalWeeks = Math.floor(totalDays / 7);
-        let totalMonths = (now.getFullYear() - birth.getFullYear()) * 12 + now.getMonth() - birth.getMonth();
-        const lastDayOfMonth = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate();
-        const monthAnniversary = new Date(
-            now.getFullYear(), now.getMonth(), Math.min(birth.getDate(), lastDayOfMonth),
-            hours, minutes, seconds,
-        );
-        if (now < monthAnniversary) totalMonths--;
+        const currentParts = norwegianTime.parts(now);
+        const birthParts = norwegianTime.parts(birth);
+        let totalMonths = (currentParts.year - birthParts.year) * 12 + currentParts.month - birthParts.month;
+        const lastDayOfMonth = new Date(Date.UTC(currentParts.year, currentParts.month, 0)).getUTCDate();
+        const anniversaryDay = Math.min(birthParts.day, lastDayOfMonth);
+        const currentDaySeconds = currentParts.hour * 3600 + currentParts.minute * 60 + currentParts.second;
+        const birthDaySeconds = birthParts.hour * 3600 + birthParts.minute * 60 + birthParts.second;
+        if (currentParts.day < anniversaryDay || (currentParts.day === anniversaryDay && currentDaySeconds < birthDaySeconds)) totalMonths--;
         const formatCount = (value) => value.toLocaleString("nb-NO");
         ageDetailsEl.innerText = [
             `Hele måneder: ${formatCount(totalMonths)}`,
@@ -1548,11 +1557,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     if (ageLookupDateInput && !ageLookupDateInput.value) {
-        const now = new Date();
-        const year = now.getFullYear();
-        const month = String(now.getMonth() + 1).padStart(2, "0");
-        const day = String(now.getDate()).padStart(2, "0");
-        ageLookupDateInput.value = `${year}-${month}-${day}`;
+        ageLookupDateInput.value = norwegianTime.dateKey();
     }
 
     if (ageLookupBtn) ageLookupBtn.addEventListener("click", runAgeLookup);
@@ -1613,10 +1618,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     //første input til nåværende tid
     if (time1Input) {
-        const now = new Date();
-        const pad = n => n.toString().padStart(2, '0');
-        const currentTime = pad(now.getHours()) + ":" + pad(now.getMinutes());
-        time1Input.value = currentTime;
+        time1Input.value = norwegianTime.timeValue();
     }
     if (time2Input) {
         time2Input.value = "";
@@ -1632,6 +1634,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         if (!t1 || !t2) {
             timeDiffResultEl.innerText = "Fyll inn begge klokkeslett.";
+            return;
+        }
+        if (![t1, t2].every((value) => /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value))) {
+            timeDiffResultEl.innerText = "Bruk 24-timersformatet TT:MM.";
             return;
         }
         const [h1, m1] = t1.split(":").map(Number);
@@ -2222,7 +2228,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const tzLabel = tzSelect.options[tzSelect.selectedIndex].text;
             const el = document.getElementById("timezoneResult");
             try {
-                const now = new Date().toLocaleString("nb-NO", { timeZone: tzId });
+                const now = new Date().toLocaleString("nb-NO", { timeZone: tzId, hourCycle: "h23" });
                 if (el) el.innerText = `Tid i ${tzLabel}: ${now}`;
             } catch {
                 if (el) el.innerText = `Ugyldig tidssone`;
@@ -2803,14 +2809,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const setEnturDefaults = () => {
         if (!enturDateInput || !enturTimeInput) return;
         const now = new Date();
-        if (!enturDateInput.value) enturDateInput.value = now.toISOString().slice(0, 10);
-        if (!enturTimeInput.value) enturTimeInput.value = now.toTimeString().slice(0, 5);
+        if (!enturDateInput.value) enturDateInput.value = norwegianTime.dateKey(now);
+        if (!enturTimeInput.value) enturTimeInput.value = norwegianTime.timeValue(now);
     };
 
     const formatEnturTime = (iso) => {
         if (!iso) return "";
         const date = new Date(iso);
-        return date.toLocaleTimeString("nb-NO", { hour: "2-digit", minute: "2-digit" });
+        return norwegianTime.timeValue(date);
     };
 
     const formatEnturDuration = (seconds) => {
@@ -3133,14 +3139,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const toIsoLocalDateTime = (date, time) => {
-        const parsed = new Date(`${date}T${time}:00`);
-        if (Number.isNaN(parsed.getTime())) return `${date}T${time}:00`;
-        const offsetMinutes = -parsed.getTimezoneOffset();
-        const sign = offsetMinutes >= 0 ? "+" : "-";
-        const absolute = Math.abs(offsetMinutes);
-        const hours = String(Math.floor(absolute / 60)).padStart(2, "0");
-        const minutes = String(absolute % 60).padStart(2, "0");
-        return `${date}T${time}:00${sign}${hours}:${minutes}`;
+        return new Date(norwegianTime.toTimestamp(date, time)).toISOString();
     };
 
     const resolveEnturPlace = async (query) => {
@@ -3151,6 +3150,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const fetchEnturRoutesDirect = async ({ from, to, date, time, fromPlace, toPlace }) => {
+        const dateTime = toIsoLocalDateTime(date, time);
         const [resolvedFromPlace, resolvedToPlace] = await Promise.all([
             fromPlace?.id ? Promise.resolve(fromPlace) : resolveEnturPlace(from),
             toPlace?.id ? Promise.resolve(toPlace) : resolveEnturPlace(to),
@@ -3177,7 +3177,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const variables = {
             from: { place: resolvedFromPlace.id },
             to: { place: resolvedToPlace.id },
-            dateTime: toIsoLocalDateTime(date, time),
+            dateTime,
             num: 5,
         };
 
@@ -3283,6 +3283,14 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
     setEnturDefaults();
+    initEnturMap();
+    if (enturMapEl && enturMap) {
+        new ResizeObserver((entries) => {
+            if (entries[0].contentRect.width > 0 && entries[0].contentRect.height > 0) {
+                enturMap.invalidateSize({ pan: false });
+            }
+        }).observe(enturMapEl);
+    }
 
 
     //sitat fra lokal JSON-liste (random per dag)
@@ -3340,7 +3348,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!dateStr) return "";
         const date = new Date(dateStr);
         if (Number.isNaN(date.getTime())) return "";
-        return date.toLocaleTimeString("nb-NO", { hour: "2-digit", minute: "2-digit" });
+        return norwegianTime.timeValue(date);
     };
 
     const renderNrkNews = (items) => {
@@ -3382,14 +3390,14 @@ document.addEventListener("DOMContentLoaded", () => {
         if (Number.isNaN(date.getTime())) return "";
 
         const now = new Date();
-        const dateOnly = new Date(date.getFullYear(), date.getMonth(), date.getDate());
-        const nowOnly = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const dateOnly = new Date(norwegianTime.dateKey(date));
+        const nowOnly = new Date(norwegianTime.dateKey(now));
         const diffDays = Math.round((dateOnly - nowOnly) / 86400000);
-        const timePart = date.toLocaleTimeString("nb-NO", { hour: "2-digit", minute: "2-digit" });
+        const timePart = norwegianTime.timeValue(date);
 
         if (diffDays === 0) return `Sist oppdatert i dag kl. ${timePart}`;
         if (diffDays === -1) return `Sist oppdatert i går kl. ${timePart}`;
-        const datePart = date.toLocaleDateString("nb-NO", { day: "2-digit", month: "2-digit", year: "numeric" });
+        const datePart = date.toLocaleDateString("nb-NO", { timeZone: norwegianTime.timeZone, day: "2-digit", month: "2-digit", year: "numeric" });
         return `Sist oppdatert ${datePart} kl. ${timePart}`;
     };
 
@@ -4725,14 +4733,12 @@ document.addEventListener("DOMContentLoaded", () => {
         const date = new Date(isoStr);
         if (Number.isNaN(date.getTime())) return "";
         const datePart = date.toLocaleDateString("nb-NO", {
+            timeZone: norwegianTime.timeZone,
             day: "2-digit",
             month: "2-digit",
             year: "numeric",
         });
-        const timePart = date.toLocaleTimeString("nb-NO", {
-            hour: "2-digit",
-            minute: "2-digit",
-        });
+        const timePart = norwegianTime.timeValue(date);
         return `Delt UV-data sist oppdatert: ${datePart} kl. ${timePart}`;
     };
 
@@ -5036,13 +5042,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const date = new Date(isoDate);
         if (Number.isNaN(date.getTime())) return "";
         const datePart = date.toLocaleDateString("nb-NO", {
+            timeZone: norwegianTime.timeZone,
             day: "2-digit",
             month: "2-digit",
         });
-        const timePart = date.toLocaleTimeString("nb-NO", {
-            hour: "2-digit",
-            minute: "2-digit",
-        });
+        const timePart = norwegianTime.timeValue(date);
         return `Oppdatert ${datePart} kl. ${timePart}`;
     };
 
@@ -6891,6 +6895,49 @@ document.addEventListener("DOMContentLoaded", () => {
         return `${hours}:${minutes}:${seconds}`;
     };
 
+    const createTimerSound = (buttonId, status) => {
+        const channel = window.AltkalkisSound.createChannel();
+        const button = document.getElementById(buttonId);
+        let ringing = null;
+        const stop = () => {
+            clearInterval(ringing);
+            ringing = null;
+            channel.stop();
+            button.disabled = true;
+        };
+        const reportError = (error) => {
+            console.error("Lydfeil:", error);
+            status.textContent += ` ${error.message}`;
+        };
+        button.addEventListener("click", stop);
+        return {
+            stop,
+            async unlock() {
+                try {
+                    await channel.unlock();
+                    return true;
+                } catch (error) {
+                    reportError(error);
+                    return false;
+                }
+            },
+            ring() {
+                stop();
+                const play = () => {
+                    try {
+                        for (let i = 0; i < 3; i++) channel.tone(880, channel.currentTime + i * 0.3);
+                    } catch (error) {
+                        stop();
+                        reportError(error);
+                    }
+                };
+                ringing = setInterval(play, 1500);
+                button.disabled = false;
+                play();
+            },
+        };
+    };
+
     //nedtelling-widget
     const countdownDisplay = document.getElementById("countdownDisplay");
     const countdownStatus = document.getElementById("countdownStatus");
@@ -6903,6 +6950,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const quickButtons = Array.from(document.querySelectorAll("#klokke [data-quick-minutes]"));
 
     if (countdownDisplay) {
+        const sound = createTimerSound("stopCountdownSoundBtn", countdownStatus);
         let countdownSeconds = 600;
         let countdownInterval = null;
         let targetTimestamp = null;
@@ -6926,6 +6974,7 @@ document.addEventListener("DOMContentLoaded", () => {
             targetTimestamp = null;
             updateDisplay();
             setStatus("Ferdig! Tiden er ute.");
+            sound.ring();
         };
 
         const tick = () => {
@@ -6945,11 +6994,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 setStatus("Velg en gyldig tid over 0.");
                 return;
             }
+            sound.stop();
             stopCountdown();
             targetTimestamp = nextTargetTimestamp ?? Date.now() + seconds * 1000;
             countdownSeconds = Math.ceil(seconds);
             updateDisplay();
             setStatus(statusMessage);
+            sound.unlock();
             countdownInterval = setInterval(tick, 1000);
         };
 
@@ -6977,15 +7028,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            const now = new Date();
-            const target = new Date(now);
-            target.setHours(hours, minutes, 0, 0);
-            if (target <= now) {
-                target.setDate(target.getDate() + 1);
+            try {
+                const target = norwegianTime.nextOccurrence(timeValue);
+                const seconds = Math.ceil((target - Date.now()) / 1000);
+                startCountdown(seconds, `Kjører nedtelling til ${timeValue} norsk tid.`, target);
+            } catch (error) {
+                setStatus(error.message);
             }
-
-            const seconds = Math.ceil((target.getTime() - now.getTime()) / 1000);
-            startCountdown(seconds, `Kjører nedtelling til ${timeValue}.`, target.getTime());
         };
 
         if (startMinutesBtn) startMinutesBtn.addEventListener("click", () => startFromMinutes());
@@ -6994,6 +7043,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (pauseCountdownBtn) {
             pauseCountdownBtn.addEventListener("click", () => {
                 stopCountdown();
+                sound.stop();
                 targetTimestamp = null;
                 setStatus("Stoppet.");
             });
@@ -7002,6 +7052,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (resetCountdownBtn) {
             resetCountdownBtn.addEventListener("click", () => {
                 stopCountdown();
+                sound.stop();
                 targetTimestamp = null;
                 countdownSeconds = 600;
                 updateDisplay();
@@ -7085,29 +7136,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const cancelBtn = document.getElementById("cancelAlarmBtn");
         let alarmTimestamp = null;
         let interval = null;
-        let audioContext = null;
-
-        const soundAlarm = () => {
-            if (!audioContext) return;
-            audioContext.resume().then(() => {
-                for (let i = 0; i < 3; i++) {
-                    const oscillator = audioContext.createOscillator();
-                    const gain = audioContext.createGain();
-                    const start = audioContext.currentTime + i * 0.35;
-                    oscillator.frequency.value = 880;
-                    gain.gain.setValueAtTime(0.001, start);
-                    gain.gain.exponentialRampToValueAtTime(0.25, start + 0.02);
-                    gain.gain.exponentialRampToValueAtTime(0.001, start + 0.25);
-                    oscillator.connect(gain);
-                    gain.connect(audioContext.destination);
-                    oscillator.start(start);
-                    oscillator.stop(start + 0.26);
-                }
-            }).catch((error) => {
-                console.error("Alarmlyd kunne ikke spilles av:", error);
-                status.textContent += " Lyd kunne ikke spilles av.";
-            });
-        };
+        const sound = createTimerSound("stopAlarmSoundBtn", status);
 
         const tickAlarm = () => {
             if (alarmTimestamp === null) return;
@@ -7119,7 +7148,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 alarmDisplay.textContent = "00:00:00";
                 cancelBtn.disabled = true;
                 status.textContent = "Alarm! Klokkeslettet er nå.";
-                soundAlarm();
+                sound.ring();
                 return;
             }
             alarmDisplay.textContent = formatClockDuration(remaining);
@@ -7133,36 +7162,26 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            const now = new Date();
-            const target = new Date(now);
-            target.setHours(hours, minutes, 0, 0);
-            if (target <= now) target.setDate(target.getDate() + 1);
-            alarmTimestamp = target.getTime();
+            let target;
+            try {
+                target = norwegianTime.nextOccurrence(value);
+            } catch (error) {
+                status.textContent = error.message;
+                return;
+            }
+            sound.stop();
+            alarmTimestamp = target;
             clearInterval(interval);
             interval = setInterval(tickAlarm, 1000);
             cancelBtn.disabled = false;
-            status.textContent = `Alarm satt til ${value} (${target.toLocaleDateString("nb-NO")}). Hold siden åpen.`;
+            status.textContent = `Alarm satt til ${value} norsk tid (${new Date(target).toLocaleDateString("nb-NO", { timeZone: norwegianTime.timeZone })}). Hold siden åpen.`;
             tickAlarm();
-
-            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-            if (!AudioContextClass) {
-                status.textContent += " Lyd støttes ikke i denne nettleseren.";
-            } else {
-                try {
-                    if (!audioContext) audioContext = new AudioContextClass();
-                    audioContext.resume().catch((error) => {
-                        console.error("Alarmlyd kunne ikke aktiveres:", error);
-                        status.textContent += " Lyd kunne ikke aktiveres.";
-                    });
-                } catch (error) {
-                    console.error("Alarmlyd kunne ikke aktiveres:", error);
-                    status.textContent += " Lyd kunne ikke aktiveres.";
-                }
-            }
+            sound.unlock();
         });
 
         cancelBtn.addEventListener("click", () => {
             clearInterval(interval);
+            sound.stop();
             interval = null;
             alarmTimestamp = null;
             alarmDisplay.textContent = "--:--:--";
@@ -7242,9 +7261,9 @@ document.addEventListener("DOMContentLoaded", () => {
             },
             tilfeldigheter: {
                 slug: "tilfeldigheter",
-                label: "Tilfeldigheter",
-                description: "Trekk tilfeldige tall, spill mot datamaskinen, kast terninger eller la et snurrehjul velge.",
-                cardIds: ["randomNumberCard", "coinFlipCard", "rpsCard", "diceCard", "spinWheelCard"],
+                label: "Lek og rytme",
+                description: "Bruk metronom, trekk tilfeldige tall, spill mot datamaskinen eller la et snurrehjul velge.",
+                cardIds: ["metronomeCard", "randomNumberCard", "coinFlipCard", "rpsCard", "diceCard", "spinWheelCard"],
             },
             "vaer-aktuelt": {
                 slug: "vaer-aktuelt",

@@ -48,7 +48,7 @@
                 </a>
                 <a class="topbar__route" href="/tilfeldigheter" data-route-link="tilfeldigheter">
                     <i data-lucide="dices" aria-hidden="true"></i>
-                    <span>Tilfeldigheter</span>
+                    <span>Lek og rytme</span>
                 </a>
                 <a class="topbar__route" href="/vaer-aktuelt" data-route-link="vaer-aktuelt">
                     <i data-lucide="cloud-sun" aria-hidden="true"></i>
@@ -88,9 +88,9 @@
                 <i data-lucide="paintbrush" aria-hidden="true"></i>
                 <span>Design</span>
             </a>
-            <a class="mobile-nav__route" href="/tilfeldigheter" data-route-link="tilfeldigheter" aria-label="Tilfeldigheter">
+            <a class="mobile-nav__route" href="/tilfeldigheter" data-route-link="tilfeldigheter" aria-label="Lek og rytme">
                 <i data-lucide="dices" aria-hidden="true"></i>
-                <span>Tilfeldig</span>
+                <span>Lek</span>
             </a>
             <a class="mobile-nav__route" href="/vaer-aktuelt" data-route-link="vaer-aktuelt" aria-label="Vær og aktuelt">
                 <i data-lucide="cloud-sun" aria-hidden="true"></i>
@@ -106,8 +106,7 @@
             </button>
         </nav>
         <div class="drawer-backdrop" data-drawer-backdrop aria-hidden="true"></div>
-        <div class="app-body">
-            <aside class="sidebar" id="sidebarDrawer" aria-label="Navigasjon">
+            <aside class="sidebar" id="sidebarDrawer" aria-label="Navigasjon" inert>
                 <div class="sidebar__section">
                     <div class="sidebar__title">Kategorier</div>
                     <nav class="sidebar__routes" aria-label="Kategorier">
@@ -133,7 +132,7 @@
                         </a>
                         <a class="sidebar__route" href="/tilfeldigheter" data-route-link="tilfeldigheter">
                             <i data-lucide="dices" aria-hidden="true"></i>
-                            <span>Tilfeldigheter</span>
+                            <span>Lek og rytme</span>
                         </a>
                         <a class="sidebar__route" href="/vaer-aktuelt" data-route-link="vaer-aktuelt">
                             <i data-lucide="cloud-sun" aria-hidden="true"></i>
@@ -170,7 +169,8 @@
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="alarmCard" checked><span>Alarm</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="holidayCard" checked><span>Helligdager</span></label>
 
-                        <div class="sidebar__category">Tilfeldigheter</div>
+                        <div class="sidebar__category">Lek og rytme</div>
+                        <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="metronomeCard" checked><span>Metronom</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="randomNumberCard" checked><span>Tilfeldig tall</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="coinFlipCard" checked><span>Kron eller mynt</span></label>
                         <label class="sidebar__toggle"><input type="checkbox" data-toggle-card="rpsCard" checked><span>Stein, saks, papir</span></label>
@@ -199,6 +199,7 @@
                     </div>
                 </div>
             </aside>
+        <div class="app-body">
             <div class="background1">
                 <section class="route-summary" aria-live="polite">
                     <h1 id="routePageTitle" class="route-summary__title">Oversikt</h1>
@@ -488,7 +489,7 @@
                     <input id="birthDate" type="text" placeholder="DD.MM.ÅÅÅÅ" maxlength="10" />
                 </label>
                 <label class="unit-converter-field" for="birthTime">
-                    <span>Fødselsklokkeslett (24 timer, standard 00:00)</span>
+                    <span>Fødselsklokkeslett (norsk tid, 24 timer, standard 00:00)</span>
                     <input id="birthTime" type="text" value="00:00" placeholder="TT:MM eller TT:MM:SS" maxlength="8" />
                 </label>
                 <div class="percentResult">
@@ -559,8 +560,8 @@
             <div class="bordershadow card--s" id="timeDiffCard">
                 <h2>Differanse mellom klokkeslett</h2>
                 <div class="time-diff-row">
-                    <input id="time1" type="time" />
-                    <input id="time2" type="time" />
+                    <input id="time1" class="time-input" type="text" inputmode="numeric" placeholder="TT:MM" maxlength="5" aria-label="Fra klokkeslett, 24 timer" />
+                    <input id="time2" class="time-input" type="text" inputmode="numeric" placeholder="TT:MM" maxlength="5" aria-label="Til klokkeslett, 24 timer" />
                 </div>
                 <p id="timeDiffResult"></p>
             </div>
@@ -667,37 +668,38 @@ Pasta</textarea>
             <div class="bordershadow card--s" id="timezoneCard">
                 <h2>Tidssoner</h2>
                 <select id="timezoneSelect" class="lysereboks">
-                    <option value="Europe/London">GMT / London</option>
-                    <option value="Atlantic/Reykjavik">GMT / Reykjavik</option>
-                    <option value="Europe/Berlin">CET / Berlin</option>
-                    <option value="Europe/Oslo" selected>CET / Oslo</option>
-                    <option value="Europe/Moscow">MSK / Moscow</option>
+                    <option value="Europe/London">London</option>
+                    <option value="Atlantic/Reykjavik">Reykjavik</option>
+                    <option value="Europe/Berlin">Berlin</option>
+                    <option value="Europe/Oslo" selected>Oslo (norsk tid)</option>
+                    <option value="Europe/Moscow">Moscow</option>
 
-                    <option value="America/New_York">EST / New York</option>
-                    <option value="America/Chicago">CST / Chicago</option>
-                    <option value="America/Denver">MST / Denver</option>
-                    <option value="America/Los_Angeles">PST / Los Angeles</option>
-                    <option value="America/Sao_Paulo">BRT / São Paulo</option>
+                    <option value="America/New_York">New York</option>
+                    <option value="America/Chicago">Chicago</option>
+                    <option value="America/Denver">Denver</option>
+                    <option value="America/Los_Angeles">Los Angeles</option>
+                    <option value="America/Sao_Paulo">São Paulo</option>
 
-                    <option value="Africa/Cairo">EET / Cairo</option>
-                    <option value="Africa/Johannesburg">SAST / Johannesburg</option>
-                    <option value="Africa/Lagos">WAT / Lagos</option>
+                    <option value="Africa/Cairo">Cairo</option>
+                    <option value="Africa/Johannesburg">Johannesburg</option>
+                    <option value="Africa/Lagos">Lagos</option>
 
-                    <option value="Asia/Dubai">GST / Dubai</option>
+                    <option value="Asia/Dubai">Dubai</option>
 
-                    <option value="Asia/Kolkata">IST / New Delhi</option>
-                    <option value="Asia/Singapore">SGT / Singapore</option>
-                    <option value="Asia/Tokyo">JST / Tokyo</option>
-                    <option value="Asia/Shanghai">CST / Shanghai</option>
-                    <option value="Asia/Seoul">KST / Seoul</option>
-                    <option value="Asia/Hong_Kong">HKT / Hong Kong</option>
+                    <option value="Asia/Kolkata">New Delhi</option>
+                    <option value="Asia/Singapore">Singapore</option>
+                    <option value="Asia/Tokyo">Tokyo</option>
+                    <option value="Asia/Shanghai">Shanghai</option>
+                    <option value="Asia/Seoul">Seoul</option>
+                    <option value="Asia/Hong_Kong">Hong Kong</option>
 
-                    <option value="Australia/Perth">AWST / Perth</option>
-                    <option value="Australia/Sydney">AEST / Sydney</option>
-                    <option value="Pacific/Auckland">NZST / Auckland</option>
+                    <option value="Australia/Perth">Perth</option>
+                    <option value="Australia/Sydney">Sydney</option>
+                    <option value="Pacific/Auckland">Auckland</option>
                 </select>
                 <button id="timezoneButton" class="vanligknapp">Vis tid</button>
                 <p id="timezoneResult"></p>
+                <p class="protein-helper">Tiden vises i 24-timersformat og følger valgt steds sommer-/vintertid.</p>
             </div>
 
             <!-- Kalkulator -->
@@ -865,7 +867,7 @@ Pasta</textarea>
                         <div id="enturToResults" class="route-location-results" role="listbox" aria-label="Forslag for til-sted" hidden></div>
                     </div>
                     <input id="enturDate" type="date" aria-label="Reisedato" />
-                    <input id="enturTime" type="time" aria-label="Tidspunkt" />
+                    <input id="enturTime" class="time-input" type="text" inputmode="numeric" placeholder="TT:MM" maxlength="5" aria-label="Tidspunkt (norsk tid, 24 timer)" />
                     <button id="enturSearchBtn" class="vanligknapp" type="button">Søk</button>
                 </div>
                 <p id="enturStatus" class="muted" aria-live="polite"></p>
@@ -921,7 +923,7 @@ Pasta</textarea>
                         <div class="clock-widget__row">
                             <div class="clock-widget__label">Nedtelling til klokkeslett</div>
                             <div class="clock-widget__inline">
-                                <input id="countdownTargetTime" type="time" />
+                                <input id="countdownTargetTime" class="time-input" type="text" inputmode="numeric" placeholder="TT:MM" maxlength="5" aria-label="Nedtelling til norsk klokkeslett, 24 timer" />
                                 <button id="startTimeBtn" type="button">Start</button>
                             </div>
                         </div>
@@ -929,7 +931,9 @@ Pasta</textarea>
                         <div class="clock-widget__buttons">
                             <button id="pauseCountdownBtn" type="button">Stopp</button>
                             <button id="resetCountdownBtn" type="button">Nullstill</button>
+                            <button id="stopCountdownSoundBtn" type="button" disabled>Stopp lyd</button>
                         </div>
+                        <p class="protein-helper">Norsk tid (Europe/Oslo), automatisk sommer-/vintertid. Lyd når tiden er ute. Hold siden åpen.</p>
                     </div>
                 </div>
             </div>
@@ -961,10 +965,44 @@ Pasta</textarea>
                     <div class="clock-widget__controls">
                         <label class="clock-widget__label" for="alarmTime">Klokkeslett</label>
                         <div class="clock-widget__inline">
-                            <input id="alarmTime" type="time" />
+                            <input id="alarmTime" class="time-input" type="text" inputmode="numeric" placeholder="TT:MM" maxlength="5" aria-label="Alarmtid (norsk tid, 24 timer)" />
                             <button id="setAlarmBtn" type="button">Sett alarm</button>
                         </div>
                         <button id="cancelAlarmBtn" type="button" disabled>Avbryt alarm</button>
+                        <button id="stopAlarmSoundBtn" type="button" disabled>Stopp lyd</button>
+                        <p class="protein-helper">Norsk tid (Europe/Oslo), automatisk sommer-/vintertid. Lyd ved alarm. Hold siden åpen.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bordershadow card--m" id="metronomeCard">
+                <div class="clock-widget">
+                    <h2>Metronom</h2>
+                    <div class="clock-widget__panel">
+                        <div class="clock-widget__label">Slag per minutt</div>
+                        <div id="metronomeDisplay" class="clock-widget__display">120 BPM</div>
+                        <div id="metronomeBeats" class="metronome-beats" aria-hidden="true"></div>
+                        <p id="metronomeStatus" class="clock-widget__status muted" role="status">Velg tempo og trykk start.</p>
+                    </div>
+                    <div class="clock-widget__controls">
+                        <label class="unit-converter-field" for="metronomeBpm">
+                            <span>Tempo (30–240 BPM)</span>
+                            <input id="metronomeBpm" type="number" min="30" max="240" step="1" value="120" />
+                        </label>
+                        <label class="unit-converter-field" for="metronomeMeter">
+                            <span>Slag i takten</span>
+                            <select id="metronomeMeter" class="lysereboks">
+                                <option value="1">Uten betoning</option>
+                                <option value="3">3 slag</option>
+                                <option value="4" selected>4 slag</option>
+                                <option value="6">6 slag</option>
+                            </select>
+                        </label>
+                        <div class="clock-widget__buttons">
+                            <button id="startMetronomeBtn" type="button">Start</button>
+                            <button id="stopMetronomeBtn" type="button" disabled>Stopp</button>
+                        </div>
+                        <p class="protein-helper">Første slag i takten betones. Hold siden åpen for lyd.</p>
                     </div>
                 </div>
             </div>
@@ -1131,8 +1169,11 @@ Pasta</textarea>
     <script src="javascript/onthisday.js"></script>
     <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="javascript/norwegian-time.js"></script>
+    <script src="javascript/sound.js"></script>
     <script src="script.js"></script>
+    <script src="javascript/metronome.js"></script>
     <script src="javascript/working-days.js"></script>
-    <script src="javascript/klokke.js?v=3"></script>
+    <script src="javascript/klokke.js?v=4"></script>
 </body>
 </html>
