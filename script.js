@@ -2791,8 +2791,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const enturStatusEl = document.getElementById("enturStatus");
     const enturMapEl = document.getElementById("enturMap");
     const enturResultsEl = document.getElementById("enturResults");
-    const isLocalHost = ["localhost", "127.0.0.1"].includes(window.location.hostname);
-    const ENTUR_REMOTE_FUNCTION_BASE = "https://altkalkis.lbraten.xyz";
     const ENTUR_CLIENT_NAME = "alt-i-ett-kalkulator";
     const ENTUR_GEOCODER_API = "https://api.entur.io/geocoder/v1/autocomplete";
     const ENTUR_JOURNEY_API = "https://api.entur.io/journey-planner/v3/graphql";
@@ -3163,8 +3161,8 @@ document.addEventListener("DOMContentLoaded", () => {
                   endTime
                   legs {
                     mode
-                                        fromPlace { name latitude longitude }
-                                        toPlace { name latitude longitude }
+                    fromPlace { name latitude longitude }
+                    toPlace { name latitude longitude }
                     line { publicCode }
                   }
                 }
@@ -3191,12 +3189,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const contentType = res.headers.get("content-type") || "";
         if (!contentType.includes("application/json")) {
-            throw new Error("Uventet svar fra Entur API.");
+            throw new Error(`Uventet svar fra Entur API (${res.status}).`);
         }
 
         const payload = await res.json();
         if (!res.ok || payload?.errors?.length) {
-            throw new Error(payload?.errors?.[0]?.message || "Entur API-feil.");
+            throw new Error(payload?.errors?.[0]?.message || `Entur API-feil (${res.status}).`);
         }
 
         const tripPatterns = payload?.data?.trip?.tripPatterns || [];
@@ -3242,49 +3240,14 @@ document.addEventListener("DOMContentLoaded", () => {
         renderEnturResults([]);
 
         try {
-            const params = new URLSearchParams({ from, to, date, time });
-            const candidateEndpoints = ["/.netlify/functions/entur-routes"];
-            if (isLocalHost) {
-                candidateEndpoints.push(`${ENTUR_REMOTE_FUNCTION_BASE}/.netlify/functions/entur-routes`);
-            }
-
-            let data = null;
-            let lastError = null;
-
-            for (const endpoint of candidateEndpoints) {
-                const res = await fetch(`${endpoint}?${params.toString()}`, {
-                    headers: { Accept: "application/json" },
-                });
-                const contentType = res.headers.get("content-type") || "";
-
-                if (!contentType.includes("application/json")) {
-                    const text = await res.text();
-                    lastError = new Error(`Uventet svar fra Entur-tjenesten (${res.status}).`);
-                    const htmlGetError = text.includes("Cannot GET") || text.includes("<!DOCTYPE html>");
-                    if (isLocalHost && htmlGetError) continue;
-                    throw lastError;
-                }
-
-                data = await res.json();
-                if (!res.ok) {
-                    lastError = new Error(data?.error || `HTTP ${res.status}`);
-                    continue;
-                }
-
-                lastError = null;
-                break;
-            }
-
-            if (lastError) {
-                data = await fetchEnturRoutesDirect({
-                    from,
-                    to,
-                    date,
-                    time,
-                    fromPlace: enturSelectedFromPlace,
-                    toPlace: enturSelectedToPlace,
-                });
-            }
+            const data = await fetchEnturRoutesDirect({
+                from,
+                to,
+                date,
+                time,
+                fromPlace: enturSelectedFromPlace,
+                toPlace: enturSelectedToPlace,
+            });
 
             enturStatusEl.textContent = data?.message || "";
             renderEnturResults(data?.trips || []);
@@ -5313,18 +5276,18 @@ document.addEventListener("DOMContentLoaded", () => {
         renderRainDrops({ symbol, precipMm });
     };
 
-    const yrSymbolToEmoji = (symbolCode) => {
+    const weatherSymbolToIcon = (symbolCode) => {
         const key = String(symbolCode || "").toLowerCase();
-        if (!key) return "🌡️";
-        if (key.includes("thunder")) return "⛈️";
-        if (key.includes("snow")) return "❄️";
-        if (key.includes("sleet")) return "🌨️";
-        if (key.includes("rain")) return "🌧️";
-        if (key.includes("fog")) return "🌫️";
-        if (key.includes("partlycloudy")) return "⛅";
-        if (key.includes("cloudy")) return "☁️";
-        if (key.includes("clearsky") || key.includes("fair")) return "☀️";
-        return "🌡️";
+        if (key.includes("thunder")) return "cloud-lightning";
+        if (key.includes("snow")) return "cloud-snow";
+        if (key.includes("sleet")) return "cloud-rain";
+        if (key.includes("lightrain") || key.includes("rainshowers")) return "cloud-drizzle";
+        if (key.includes("rain")) return "cloud-rain";
+        if (key.includes("fog")) return "cloud-fog";
+        if (key.includes("partlycloudy") || key.includes("fair")) return "cloud-sun";
+        if (key.includes("clearsky")) return "sun";
+        if (key.includes("cloudy")) return "cloud";
+        return "cloud";
     };
 
     const aggregateYrForecastDays = (timeseries = []) => {
@@ -5457,14 +5420,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const openMeteoCodeToSummary = (code) => {
         const numeric = Number(code);
-        if (numeric === 0) return { symbol: "clearsky", icon: "☀️" };
-        if (numeric === 1 || numeric === 2) return { symbol: "partlycloudy", icon: "⛅" };
-        if (numeric === 3) return { symbol: "cloudy", icon: "☁️" };
-        if (numeric === 45 || numeric === 48) return { symbol: "fog", icon: "🌫️" };
-        if ((numeric >= 51 && numeric <= 67) || (numeric >= 80 && numeric <= 82)) return { symbol: "rain", icon: "🌧️" };
-        if ((numeric >= 71 && numeric <= 77) || numeric === 85 || numeric === 86) return { symbol: "snow", icon: "❄️" };
-        if (numeric >= 95) return { symbol: "thunder", icon: "⛈️" };
-        return { symbol: "weather", icon: "🌡️" };
+        if (numeric === 0) return { symbol: "clearsky" };
+        if (numeric === 1 || numeric === 2) return { symbol: "partlycloudy" };
+        if (numeric === 3) return { symbol: "cloudy" };
+        if (numeric === 45 || numeric === 48) return { symbol: "fog" };
+        if ((numeric >= 51 && numeric <= 67) || (numeric >= 80 && numeric <= 82)) return { symbol: "rain" };
+        if ((numeric >= 71 && numeric <= 77) || numeric === 85 || numeric === 86) return { symbol: "snow" };
+        if (numeric >= 95) return { symbol: "thunder" };
+        return { symbol: "cloudy" };
     };
 
     const fetchOpenMeteoForecastForCoords = async (lat, lon) => {
@@ -5501,7 +5464,6 @@ document.addEventListener("DOMContentLoaded", () => {
                     precip: Number.isFinite(precip[idx]) ? precip[idx] : null,
                     windMax: Number.isFinite(wind[idx]) ? wind[idx] : null,
                     symbol: summary.symbol,
-                    icon: summary.icon,
                 };
             }),
         };
@@ -5532,23 +5494,25 @@ document.addEventListener("DOMContentLoaded", () => {
                 const dayName = dayNameFormatter.format(date);
                 const dateLabel = dayDateFormatter.format(date);
                 const symbolText = normalizeYrSymbolLabel(day.symbol);
-                const icon = day.icon || yrSymbolToEmoji(day.symbol);
+                const icon = weatherSymbolToIcon(day.symbol);
+                const mode = resolveWeatherSceneMode(day.symbol);
 
                 return `
                     <article class="weather-day" aria-label="${dayName} ${dateLabel}">
                         <div class="weather-day__top">
                             <span class="weather-day__name">${dayName} ${dateLabel}</span>
-                            <span class="weather-day__icon" aria-hidden="true">${icon}</span>
+                            <i data-lucide="${icon}" class="weather-day__icon weather-day__icon--${mode}" aria-hidden="true"></i>
                         </div>
                         <div class="weather-day__temp">${formatWeatherValue(day.min, " °C", 0)} / ${formatWeatherValue(day.max, " °C", 0)}</div>
-                        <div class="weather-day__meta">Nedbør: ${formatWeatherValue(day.precip, " mm", 1)}</div>
-                        <div class="weather-day__meta">Vind: ${formatWeatherValue(day.windMax, " m/s", 1)}</div>
                         <div class="weather-day__symbol">${symbolText}</div>
+                        <div class="weather-day__meta"><i data-lucide="droplets" aria-hidden="true"></i>${formatWeatherValue(day.precip, " mm", 1)}</div>
+                        <div class="weather-day__meta"><i data-lucide="wind" aria-hidden="true"></i>${formatWeatherValue(day.windMax, " m/s", 1)}</div>
                     </article>
                 `;
             })
             .join("");
 
+        applyLucideIcons();
         weatherForecastStatusEl.textContent = "";
     };
 
