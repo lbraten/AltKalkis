@@ -7261,7 +7261,7 @@ document.addEventListener("DOMContentLoaded", () => {
             },
             tilfeldigheter: {
                 slug: "tilfeldigheter",
-                label: "Lek og rytme",
+                label: "Spill og tilfeldigheter",
                 description: "Bruk metronom, trekk tilfeldige tall, spill mot datamaskinen eller la et snurrehjul velge.",
                 cardIds: ["metronomeCard", "randomNumberCard", "coinFlipCard", "rpsCard", "diceCard", "spinWheelCard"],
             },
