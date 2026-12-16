@@ -3055,9 +3055,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const initEnturMap = () => {
         if (!enturMapEl || !window.L || enturMap) return;
         enturMap = window.L.map(enturMapEl, {
-            zoomControl: true,
+            zoomControl: false,
             scrollWheelZoom: false,
         });
+        window.L.control.zoom({
+            position: "topright",
+            zoomInTitle: "Zoom inn",
+            zoomOutTitle: "Zoom ut",
+        }).addTo(enturMap);
         window.L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
             maxZoom: 18,
             attribution: "&copy; OpenStreetMap",
@@ -3112,16 +3117,15 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         const line = window.L.polyline(coords, {
-            color: "rgb(var(--color-ring))",
-            weight: 4,
-            opacity: 0.9,
+            className: "route-map__line",
+            weight: 5,
+            opacity: 1,
         });
         const markers = coords.map((coord, index) => window.L.circleMarker(coord, {
-            radius: index === 0 || index === coords.length - 1 ? 6 : 4,
-            color: "rgba(var(--color-text-base), 0.9)",
-            weight: 2,
-            fillColor: "rgb(var(--color-button-accent))",
-            fillOpacity: 0.9,
+            className: "route-map__marker",
+            radius: index === 0 || index === coords.length - 1 ? 7 : 4,
+            weight: 3,
+            fillOpacity: 1,
         }));
 
         enturMapLayer = window.L.featureGroup([line, ...markers]).addTo(enturMap);
