@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-17T17:44:45.802Z",
+  "updatedAt": "2026-12-17T21:52:12.424Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Mulig gasslekkasje på resturant i Bergen",
+      "link": "https://www.nrk.no/nyheter/mulig-gasslekkasje-pa-resturant-i-bergen-1.18097511",
+      "category": "NRK Nyheter",
+      "pubDate": "Thu, 17 Dec 2026 21:46:41 GMT"
+    },
+    {
+      "title": "400.000 nordmenn har allerede endret skattekortet",
+      "link": "https://www.nrk.no/nyheter/400.000-nordmenn-har-allerede-endret-skattekortet-1.18097506",
+      "category": "Skatt og avgifter",
+      "pubDate": "Thu, 17 Dec 2026 20:35:31 GMT"
+    },
+    {
+      "title": "Kong Harald mente politiet registrerte kongefamiliens bevegelser for mye",
+      "link": "https://www.nrk.no/nyheter/-kong-harald-mente-politiet-registrerte-kongefamiliens-bevegelser-for-mye-1.18097503",
+      "category": "Kongefamilien",
+      "pubDate": "Thu, 17 Dec 2026 19:25:06 GMT"
+    },
+    {
+      "title": "Kongressen tvinger gjennom Epstein-lov",
+      "link": "https://www.nrk.no/nyheter/kongressen-tvinger-gjennom-epstein-lov-1.18097492",
+      "category": "Jeffrey Epstein-saken",
+      "pubDate": "Thu, 17 Dec 2026 19:04:16 GMT"
+    },
     {
       "title": "Norden vil styrke samarbeidet for å hjelpe egne borgere i utlandet",
       "link": "https://www.nrk.no/nyheter/norden-vil-styrke-samarbeidet-for-a-hjelpe-egne-borgere-i-utlandet-1.18097479",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/trumps-veto-overprovd-i-representantenes-hus-1.18097474",
       "category": "Jeffrey Epstein-saken",
       "pubDate": "Thu, 17 Dec 2026 15:40:58 GMT"
-    },
-    {
-      "title": "Ber om to års fengsel for forfatter tiltalt for voldtekt",
-      "link": "https://www.nrk.no/nyheter/ber-om-to-ars-fengsel-for-forfatter-tiltalt-for-voldtekt-1.18097472",
-      "category": "Seksuelle overgrep",
-      "pubDate": "Thu, 17 Dec 2026 15:27:27 GMT"
-    },
-    {
-      "title": "Flertall på Stortinget for å forby ekornjakt",
-      "link": "https://www.nrk.no/nyheter/flertall-pa-stortinget-for-a-forby-ekornjakt-1.18097454",
-      "category": "Jakt",
-      "pubDate": "Thu, 17 Dec 2026 15:00:13 GMT"
-    },
-    {
-      "title": "Staten anker dommen om Norsk vegansamfunn til Høyesterett",
-      "link": "https://www.nrk.no/nyheter/staten-anker-dommen-om-norsk-vegansamfunn-til-hoyesterett-1.18097452",
-      "category": "Religion og livssyn",
-      "pubDate": "Thu, 17 Dec 2026 14:12:24 GMT"
-    },
-    {
-      "title": "Barnehagestreiken trappes opp etter nyttår",
-      "link": "https://www.nrk.no/nyheter/barnehagestreiken-trappes-opp-etter-nyttar-1.18097451",
-      "category": "Barnehager og SFO",
-      "pubDate": "Thu, 17 Dec 2026 14:03:49 GMT"
     }
   ]
 }
