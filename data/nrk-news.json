@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-18T01:16:33.742Z",
+  "updatedAt": "2026-12-18T13:44:50.520Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Zelenskyj takker europeiske ledere etter G20-møtet",
-      "link": "https://www.nrk.no/nyheter/zelenskyj-takker-europeiske-ledere-etter-g20-motet-1.18097545",
+      "title": "Tsunamivarsel etter jordskjelv",
+      "link": "https://www.nrk.no/nyheter/tsunamivarsel-etter-jordskjelv-1.18097678",
+      "category": "Japan",
+      "pubDate": "Fri, 18 Dec 2026 13:17:26 GMT"
+    },
+    {
+      "title": "Angrep mot Kertsjbroen til Krym",
+      "link": "https://www.nrk.no/nyheter/angrep-mot-kertsjbroen-til-krym-1.18097568",
       "category": "Krigen i Ukraina",
-      "pubDate": "Fri, 18 Dec 2026 00:41:35 GMT"
+      "pubDate": "Fri, 18 Dec 2026 06:42:30 GMT"
     },
     {
-      "title": "Medlemmer av Cubas regjering vil ut: – Har bedt USA om hjelp",
-      "link": "https://www.nrk.no/nyheter/medlemmer-av-cubas-regjering-vil-ut_-_-har-bedt-usa-om-hjelp-1.18097516",
-      "category": "Cuba",
-      "pubDate": "Thu, 17 Dec 2026 22:53:39 GMT"
+      "title": "Regjeringen ønsker aktivitet i Sydvaranger gruve",
+      "link": "https://www.nrk.no/nyheter/regjeringen-onsker-aktivitet-i-sydvaranger-gruve-1.18097565",
+      "category": "Gruvedrift i Finnmark",
+      "pubDate": "Fri, 18 Dec 2026 06:08:31 GMT"
     },
     {
-      "title": "Mulig gasslekkasje på restaurant i Bergen",
-      "link": "https://www.nrk.no/nyheter/mulig-gasslekkasje-pa-restaurant-i-bergen-1.18097511",
+      "title": "Mann alvorlig skadet etter arbeidsulykke i Vestby",
+      "link": "https://www.nrk.no/nyheter/mann-alvorlig-skadet-etter-arbeidsulykke-i-vestby-1.18097556",
       "category": "NRK Nyheter",
-      "pubDate": "Thu, 17 Dec 2026 21:46:41 GMT"
+      "pubDate": "Fri, 18 Dec 2026 04:49:08 GMT"
     },
     {
-      "title": "400.000 nordmenn har allerede endret skattekortet",
-      "link": "https://www.nrk.no/nyheter/400.000-nordmenn-har-allerede-endret-skattekortet-1.18097506",
-      "category": "Skatt og avgifter",
-      "pubDate": "Thu, 17 Dec 2026 20:35:31 GMT"
+      "title": "Minst 19 mistet livet i jordskred i Peru",
+      "link": "https://www.nrk.no/nyheter/minst-19-mistet-livet-i-jordskred-i-peru-1.18097554",
+      "category": "Peru",
+      "pubDate": "Fri, 18 Dec 2026 04:22:22 GMT"
     },
     {
-      "title": "Kong Harald mente politiet registrerte kongefamiliens bevegelser for mye",
-      "link": "https://www.nrk.no/nyheter/-kong-harald-mente-politiet-registrerte-kongefamiliens-bevegelser-for-mye-1.18097503",
-      "category": "Kongefamilien",
-      "pubDate": "Thu, 17 Dec 2026 19:25:06 GMT"
-    },
-    {
-      "title": "Kongressen tvinger gjennom Epstein-lov",
-      "link": "https://www.nrk.no/nyheter/kongressen-tvinger-gjennom-epstein-lov-1.18097492",
-      "category": "Jeffrey Epstein-saken",
-      "pubDate": "Thu, 17 Dec 2026 19:04:16 GMT"
+      "title": "Styringsrenten i Japan hevet til det høyeste nivået på 31 år",
+      "link": "https://www.nrk.no/nyheter/styringsrenten-i-japan-hevet-til-det-hoyeste-nivaet-pa-31-ar-1.18097549",
+      "category": "Japan",
+      "pubDate": "Fri, 18 Dec 2026 04:16:42 GMT"
     }
   ]
 }
