@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T18:40:21.401Z",
+  "updatedAt": "2026-12-18T22:39:22.608Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Chilenske brannfolk dømt til fengsel for å ha startet dødsbranner",
+      "link": "https://www.nrk.no/nyheter/-chilenske-brannfolk-domt-til-fengsel-for-a-ha-startet-dodsbranner-1.18097743",
+      "category": "Chile",
+      "pubDate": "Fri, 18 Dec 2026 21:06:53 GMT"
+    },
+    {
+      "title": "Mann dømt til livstid for terrorrelatert trippeldrap i Nice",
+      "link": "https://www.nrk.no/nyheter/mann-domt-til-livstid-for-terrorrelatert-trippeldrap-i-nice-1.18097741",
+      "category": "Frankrike",
+      "pubDate": "Fri, 18 Dec 2026 19:59:32 GMT"
+    },
+    {
+      "title": "Minister: To handelsfartøy truffet av droner i rumensk del av Svartehavet",
+      "link": "https://www.nrk.no/nyheter/minister_-to-handelsfartoy-truffet-av-droner-i-rumensk-del-av-svartehavet-1.18097736",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Fri, 18 Dec 2026 19:11:50 GMT"
+    },
     {
       "title": "Bjørn Arild Gram: Åpen for å ta over som partileder",
       "link": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/ud-skjerper-reiseadvarselen-for-mosambik-1.18097720",
       "category": "UDs reiseadvarsel",
       "pubDate": "Fri, 18 Dec 2026 15:59:22 GMT"
-    },
-    {
-      "title": "Vern av skogområder",
-      "link": "https://www.nrk.no/nyheter/vern-av-skogomrader-1.18097711",
-      "category": "Klima og miljø",
-      "pubDate": "Fri, 18 Dec 2026 15:14:23 GMT"
-    },
-    {
-      "title": "T-banen går under Norges storkamp mot England i mars",
-      "link": "https://www.nrk.no/nyheter/t-banen-gar-under-norges-storkamp-mot-england-i-mars-1.18097696",
-      "category": "Kollektivtrafikk i Stor-Oslo",
-      "pubDate": "Fri, 18 Dec 2026 14:33:54 GMT"
-    },
-    {
-      "title": "Sju barn druknet da gummibåt forliste ved italiensk øy",
-      "link": "https://www.nrk.no/nyheter/sju-barn-druknet-da-gummibat-forliste-ved-italiensk-oy-1.18097690",
-      "category": "Båtflyktninger i Middelhavet",
-      "pubDate": "Fri, 18 Dec 2026 14:26:07 GMT"
     }
   ]
 }
