@@ -1,10 +1,22 @@
 {
-  "updatedAt": "2026-12-17T21:52:12.424Z",
+  "updatedAt": "2026-12-18T01:16:33.742Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Mulig gasslekkasje på resturant i Bergen",
-      "link": "https://www.nrk.no/nyheter/mulig-gasslekkasje-pa-resturant-i-bergen-1.18097511",
+      "title": "Zelenskyj takker europeiske ledere etter G20-møtet",
+      "link": "https://www.nrk.no/nyheter/zelenskyj-takker-europeiske-ledere-etter-g20-motet-1.18097545",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Fri, 18 Dec 2026 00:41:35 GMT"
+    },
+    {
+      "title": "Medlemmer av Cubas regjering vil ut: – Har bedt USA om hjelp",
+      "link": "https://www.nrk.no/nyheter/medlemmer-av-cubas-regjering-vil-ut_-_-har-bedt-usa-om-hjelp-1.18097516",
+      "category": "Cuba",
+      "pubDate": "Thu, 17 Dec 2026 22:53:39 GMT"
+    },
+    {
+      "title": "Mulig gasslekkasje på restaurant i Bergen",
+      "link": "https://www.nrk.no/nyheter/mulig-gasslekkasje-pa-restaurant-i-bergen-1.18097511",
       "category": "NRK Nyheter",
       "pubDate": "Thu, 17 Dec 2026 21:46:41 GMT"
     },
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/kongressen-tvinger-gjennom-epstein-lov-1.18097492",
       "category": "Jeffrey Epstein-saken",
       "pubDate": "Thu, 17 Dec 2026 19:04:16 GMT"
-    },
-    {
-      "title": "Norden vil styrke samarbeidet for å hjelpe egne borgere i utlandet",
-      "link": "https://www.nrk.no/nyheter/norden-vil-styrke-samarbeidet-for-a-hjelpe-egne-borgere-i-utlandet-1.18097479",
-      "category": "NRK Nyheter",
-      "pubDate": "Thu, 17 Dec 2026 17:04:50 GMT"
-    },
-    {
-      "title": "Trumps veto overprøvd i Representantenes hus",
-      "link": "https://www.nrk.no/nyheter/trumps-veto-overprovd-i-representantenes-hus-1.18097474",
-      "category": "Jeffrey Epstein-saken",
-      "pubDate": "Thu, 17 Dec 2026 15:40:58 GMT"
     }
   ]
 }
