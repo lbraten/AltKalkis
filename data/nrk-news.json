@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-19T07:34:49.034Z",
+  "updatedAt": "2026-12-19T13:54:18.287Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Fire palestinere drept i Gaza",
+      "link": "https://www.nrk.no/nyheter/fire-palestinere-drept-i-gaza-1.18097759",
+      "category": "Krigen i Gaza",
+      "pubDate": "Sat, 19 Dec 2026 10:15:51 GMT"
+    },
+    {
+      "title": "Pollestad er positiv til å delta i lederkampen i Sp",
+      "link": "https://www.nrk.no/nyheter/pollestad-er-positiv-til-a-delta-i-lederkampen-i-sp-1.18097765",
+      "category": "Senterpartiet",
+      "pubDate": "Sat, 19 Dec 2026 10:15:48 GMT"
+    },
+    {
+      "title": "Kjersti Toppe gir seg i Sp-ledelsen",
+      "link": "https://www.nrk.no/nyheter/kjersti-toppe-gir-seg-i-sp-ledelsen-1.18097762",
+      "category": "Senterpartiet",
+      "pubDate": "Sat, 19 Dec 2026 08:59:25 GMT"
+    },
+    {
+      "title": "Israelsk storaksjon på Vestbredden",
+      "link": "https://www.nrk.no/nyheter/israelsk-storaksjon-pa-vestbredden-1.18097758",
+      "category": "Vestbredden",
+      "pubDate": "Sat, 19 Dec 2026 07:50:46 GMT"
+    },
     {
       "title": "E39 åpnet igjen etter ulykke i Ålesund",
       "link": "https://www.nrk.no/nyheter/e39-apnet-igjen-etter-ulykke-i-alesund-1.18097756",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/flere-mistet-livet-i-flom-i-ecuador-1.18097753",
       "category": "Ecuador",
       "pubDate": "Sat, 19 Dec 2026 03:57:19 GMT"
-    },
-    {
-      "title": "Spurte ChatGPT om råd før angrep mot Rihanna",
-      "link": "https://www.nrk.no/nyheter/spurte-chatgpt-om-rad-for-angrep-mot-rihanna-1.18097754",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 19 Dec 2026 03:38:25 GMT"
-    },
-    {
-      "title": "Én drept i russiske angrep mot Zaporizjzja",
-      "link": "https://www.nrk.no/nyheter/en-drept-i-russiske-angrep-mot-zaporizjzja-1.18097752",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Sat, 19 Dec 2026 01:54:05 GMT"
-    },
-    {
-      "title": "Rubio: Somaliske flyktninger uten permanent oppholdstillatelse kan utvises",
-      "link": "https://www.nrk.no/nyheter/rubio_-somaliske-flyktninger-uten-permanent-oppholdstillatelse-kan-utvises-1.18097751",
-      "category": "USA",
-      "pubDate": "Sat, 19 Dec 2026 01:02:39 GMT"
-    },
-    {
-      "title": "Trump sier noe dramatisk kommer til å skje på Cuba",
-      "link": "https://www.nrk.no/nyheter/trump-sier-noe-dramatisk-kommer-til-a-skje-pa-cuba-1.18097749",
-      "category": "Donald Trump",
-      "pubDate": "Sat, 19 Dec 2026 00:27:10 GMT"
     }
   ]
 }
