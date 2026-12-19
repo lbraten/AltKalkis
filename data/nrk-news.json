@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-19T18:08:46.477Z",
+  "updatedAt": "2026-12-19T21:35:50.084Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Forlenger arbeidet til gruppe som gransker påstått kinesisk innblanding",
+      "link": "https://www.nrk.no/nyheter/forlenger-arbeidet-til-gruppe-som-gransker-pastatt-kinesisk-innblanding--1.18097781",
+      "category": "Donald Trump",
+      "pubDate": "Sat, 19 Dec 2026 21:12:01 GMT"
+    },
+    {
+      "title": "Netanyahu: «De jobber for å ødelegge Israel»",
+      "link": "https://www.nrk.no/nyheter/netanyahu_-_de-jobber-for-a-odelegge-israel_-1.18097779",
+      "category": "Israel",
+      "pubDate": "Sat, 19 Dec 2026 19:57:19 GMT"
+    },
+    {
+      "title": "Tusenvis protesterer mot Israels nye regjering",
+      "link": "https://www.nrk.no/nyheter/tusenvis-protesterer-mot-israels-nye-regjering--1.18097778",
+      "category": "Israel",
+      "pubDate": "Sat, 19 Dec 2026 18:59:27 GMT"
+    },
     {
       "title": "Nær 400 anholdt i demonstrasjoner i Frankrike",
       "link": "https://www.nrk.no/nyheter/naer-400-anholdt-i-demonstrasjoner-i-frankrike-1.18097776",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/tankskip-i-brann-i-hormuzstredet-1.18097773",
       "category": "Krigen i Midtøsten",
       "pubDate": "Sat, 19 Dec 2026 16:05:54 GMT"
-    },
-    {
-      "title": "Vurderer å forby elsparkesykler i Danmark",
-      "link": "https://www.nrk.no/nyheter/vurderer-a-forby-elsparkesykler-i-danmark-1.18097772",
-      "category": "Danmark",
-      "pubDate": "Sat, 19 Dec 2026 15:25:49 GMT"
-    },
-    {
-      "title": "Romania skjøt ned drone over Svartehavet",
-      "link": "https://www.nrk.no/nyheter/romania-skjot-ned-drone-over-svartehavet-1.18097771",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Sat, 19 Dec 2026 14:45:42 GMT"
-    },
-    {
-      "title": "Israelsk høyreside planlegger ny massedemonstrasjon",
-      "link": "https://www.nrk.no/nyheter/israelsk-hoyreside-planlegger-ny-massedemonstrasjon--1.18097770",
-      "category": "Israel",
-      "pubDate": "Sat, 19 Dec 2026 14:04:58 GMT"
     }
   ]
 }
