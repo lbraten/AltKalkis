@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-19T01:55:49.539Z",
+  "updatedAt": "2026-12-19T07:34:49.034Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "E39 åpnet igjen etter ulykke i Ålesund",
+      "link": "https://www.nrk.no/nyheter/e39-apnet-igjen-etter-ulykke-i-alesund-1.18097756",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 19 Dec 2026 04:46:59 GMT"
+    },
+    {
+      "title": "Flere mistet livet i flom i Ecuador",
+      "link": "https://www.nrk.no/nyheter/flere-mistet-livet-i-flom-i-ecuador-1.18097753",
+      "category": "Ecuador",
+      "pubDate": "Sat, 19 Dec 2026 03:57:19 GMT"
+    },
+    {
+      "title": "Spurte ChatGPT om råd før angrep mot Rihanna",
+      "link": "https://www.nrk.no/nyheter/spurte-chatgpt-om-rad-for-angrep-mot-rihanna-1.18097754",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 19 Dec 2026 03:38:25 GMT"
+    },
     {
       "title": "Én drept i russiske angrep mot Zaporizjzja",
       "link": "https://www.nrk.no/nyheter/en-drept-i-russiske-angrep-mot-zaporizjzja-1.18097752",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/trump-sier-noe-dramatisk-kommer-til-a-skje-pa-cuba-1.18097749",
       "category": "Donald Trump",
       "pubDate": "Sat, 19 Dec 2026 00:27:10 GMT"
-    },
-    {
-      "title": "Trump truer med å trekke soldater ut av Sør-Korea",
-      "link": "https://www.nrk.no/nyheter/trump-truer-med-a-trekke-soldater-ut-av-sor-korea-1.18097748",
-      "category": "Sør-Korea",
-      "pubDate": "Sat, 19 Dec 2026 00:13:48 GMT"
-    },
-    {
-      "title": "Dødstallet stiger etter jordskredet i Peru",
-      "link": "https://www.nrk.no/nyheter/dodstallet-stiger-etter-jordskredet-i-peru-1.18097747",
-      "category": "Peru",
-      "pubDate": "Fri, 18 Dec 2026 23:38:03 GMT"
-    },
-    {
-      "title": "Trump varsler mulig møte med Kim Jong-un",
-      "link": "https://www.nrk.no/nyheter/trump-varsler-mulig-mote-med-kim-jong-un-1.18097746",
-      "category": "Nord-Korea og USA",
-      "pubDate": "Fri, 18 Dec 2026 22:48:34 GMT"
     }
   ]
 }
