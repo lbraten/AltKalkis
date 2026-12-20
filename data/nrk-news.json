@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-20T11:52:01.405Z",
+  "updatedAt": "2026-12-20T16:58:21.708Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "To bilbomber gikk av i Iran",
-      "link": "https://www.nrk.no/nyheter/to-bilbomber-gikk-av-i-iran-1.18097813",
+      "title": "Røyk stiger opp fra Trondheim Spektrum",
+      "link": "https://www.nrk.no/nyheter/royk-stiger-opp-fra-trondheim-spektrum-1.18097819",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 20 Dec 2026 13:44:28 GMT"
+    },
+    {
+      "title": "To drept av bilbombe i Iran",
+      "link": "https://www.nrk.no/nyheter/to-drept-av-bilbombe-i-iran-1.18097813",
       "category": "Iran",
       "pubDate": "Sun, 20 Dec 2026 11:38:38 GMT"
     },
@@ -31,12 +37,6 @@
       "link": "https://www.nrk.no/nyheter/usa-drepte-fire-smuglermistenkte-1.18097790",
       "category": "USA",
       "pubDate": "Sun, 20 Dec 2026 03:16:04 GMT"
-    },
-    {
-      "title": "Flere henrettet for kirkeangrep i Jordan",
-      "link": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
-      "category": "Jordan",
-      "pubDate": "Sun, 20 Dec 2026 03:09:48 GMT"
     }
   ]
 }
