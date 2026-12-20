@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-20T05:56:31.849Z",
+  "updatedAt": "2026-12-20T11:52:01.405Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "To bilbomber gikk av i Iran",
+      "link": "https://www.nrk.no/nyheter/to-bilbomber-gikk-av-i-iran-1.18097813",
+      "category": "Iran",
+      "pubDate": "Sun, 20 Dec 2026 11:38:38 GMT"
+    },
+    {
+      "title": "Meldinger om nye angrep mot Kertsjbroen",
+      "link": "https://www.nrk.no/nyheter/meldinger-om-nye-angrep-mot-kertsjbroen-1.18097797",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Sun, 20 Dec 2026 06:22:46 GMT"
+    },
     {
       "title": "Flere drepte etter israelsk angrep i Gaza",
       "link": "https://www.nrk.no/nyheter/flere-drepte-etter-israelsk-angrep-i-gaza-1.18097788",
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
       "category": "Jordan",
       "pubDate": "Sun, 20 Dec 2026 03:09:48 GMT"
-    },
-    {
-      "title": "Vance møtt med buing: – Kom deg opp på scenen",
-      "link": "https://www.nrk.no/nyheter/vance-mott-med-buing_-_-kom-deg-opp-pa-scenen-1.18097786",
-      "category": "USA",
-      "pubDate": "Sun, 20 Dec 2026 00:39:51 GMT"
-    },
-    {
-      "title": "Melania avviser Epstein-påstand fra republikaner",
-      "link": "https://www.nrk.no/nyheter/melania-avviser-epstein-pastand-fra-republikaner-1.18097785",
-      "category": "Jeffrey Epstein-saken",
-      "pubDate": "Sun, 20 Dec 2026 00:09:16 GMT"
     }
   ]
 }
