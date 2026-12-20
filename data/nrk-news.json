@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-20T16:58:21.708Z",
+  "updatedAt": "2026-12-20T20:31:10.776Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Søker etter gjerningsperson etter mulig knivstikking i Sandefjord",
+      "link": "https://www.nrk.no/nyheter/soker-etter-gjerningsperson-etter-mulig-knivstikking-i-sandefjord-1.18097827",
+      "category": "NRK Nyheter",
+      "pubDate": "Sun, 20 Dec 2026 19:43:18 GMT"
+    },
+    {
+      "title": "Libanons statsminister oppfordrer til samhold",
+      "link": "https://www.nrk.no/nyheter/libanons-statsminister-oppfordrer-til-samhold--1.18097831",
+      "category": "Libanon",
+      "pubDate": "Sun, 20 Dec 2026 18:29:31 GMT"
+    },
+    {
+      "title": "Senatet har godkjent eksportrestriksjoner på databrikker til Kina",
+      "link": "https://www.nrk.no/nyheter/senatet-har-godkjent-eksportrestriksjoner-pa-databrikker-til-kina-1.18097826",
+      "category": "USA og Kina",
+      "pubDate": "Sun, 20 Dec 2026 17:08:47 GMT"
+    },
     {
       "title": "Røyk stiger opp fra Trondheim Spektrum",
       "link": "https://www.nrk.no/nyheter/royk-stiger-opp-fra-trondheim-spektrum-1.18097819",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/meldinger-om-nye-angrep-mot-kertsjbroen-1.18097797",
       "category": "Krigen i Ukraina",
       "pubDate": "Sun, 20 Dec 2026 06:22:46 GMT"
-    },
-    {
-      "title": "Flere drepte etter israelsk angrep i Gaza",
-      "link": "https://www.nrk.no/nyheter/flere-drepte-etter-israelsk-angrep-i-gaza-1.18097788",
-      "category": "Krigen i Gaza",
-      "pubDate": "Sun, 20 Dec 2026 04:27:17 GMT"
-    },
-    {
-      "title": "Dataangrep mot offentlige tjenester i Australia",
-      "link": "https://www.nrk.no/nyheter/dataangrep-mot-offentlige-tjenester-i-australia-1.18097791",
-      "category": "Australia",
-      "pubDate": "Sun, 20 Dec 2026 03:35:02 GMT"
-    },
-    {
-      "title": "USA drepte fire smuglermistenkte",
-      "link": "https://www.nrk.no/nyheter/usa-drepte-fire-smuglermistenkte-1.18097790",
-      "category": "USA",
-      "pubDate": "Sun, 20 Dec 2026 03:16:04 GMT"
     }
   ]
 }
