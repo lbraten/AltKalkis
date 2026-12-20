@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-20T00:32:53.839Z",
+  "updatedAt": "2026-12-20T05:56:31.849Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Flere drepte etter israelsk angrep i Gaza",
+      "link": "https://www.nrk.no/nyheter/flere-drepte-etter-israelsk-angrep-i-gaza-1.18097788",
+      "category": "Krigen i Gaza",
+      "pubDate": "Sun, 20 Dec 2026 04:27:17 GMT"
+    },
+    {
+      "title": "Dataangrep mot offentlige tjenester i Australia",
+      "link": "https://www.nrk.no/nyheter/dataangrep-mot-offentlige-tjenester-i-australia-1.18097791",
+      "category": "Australia",
+      "pubDate": "Sun, 20 Dec 2026 03:35:02 GMT"
+    },
+    {
+      "title": "USA drepte fire smuglermistenkte",
+      "link": "https://www.nrk.no/nyheter/usa-drepte-fire-smuglermistenkte-1.18097790",
+      "category": "USA",
+      "pubDate": "Sun, 20 Dec 2026 03:16:04 GMT"
+    },
+    {
+      "title": "Flere henrettet for kirkeangrep i Jordan",
+      "link": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
+      "category": "Jordan",
+      "pubDate": "Sun, 20 Dec 2026 03:09:48 GMT"
+    },
+    {
+      "title": "Vance møtt med buing: – Kom deg opp på scenen",
+      "link": "https://www.nrk.no/nyheter/vance-mott-med-buing_-_-kom-deg-opp-pa-scenen-1.18097786",
+      "category": "USA",
+      "pubDate": "Sun, 20 Dec 2026 00:39:51 GMT"
+    },
     {
       "title": "Melania avviser Epstein-påstand fra republikaner",
       "link": "https://www.nrk.no/nyheter/melania-avviser-epstein-pastand-fra-republikaner-1.18097785",
       "category": "Jeffrey Epstein-saken",
       "pubDate": "Sun, 20 Dec 2026 00:09:16 GMT"
-    },
-    {
-      "title": "Redningsaksjon ved Færder avsluttet",
-      "link": "https://www.nrk.no/nyheter/redningsaksjon-ved-faerder-avsluttet-1.18097784",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 19 Dec 2026 22:48:52 GMT"
-    },
-    {
-      "title": "Minst ti politifolk skadet i Tel Aviv",
-      "link": "https://www.nrk.no/nyheter/minst-ti-politifolk-skadet-i-tel-aviv-1.18097783",
-      "category": "Israel",
-      "pubDate": "Sat, 19 Dec 2026 21:54:58 GMT"
-    },
-    {
-      "title": "Forlenger arbeidet til gruppe som gransker påstått kinesisk innblanding",
-      "link": "https://www.nrk.no/nyheter/forlenger-arbeidet-til-gruppe-som-gransker-pastatt-kinesisk-innblanding--1.18097781",
-      "category": "Donald Trump",
-      "pubDate": "Sat, 19 Dec 2026 21:12:01 GMT"
-    },
-    {
-      "title": "Netanyahu: «De jobber for å ødelegge Israel»",
-      "link": "https://www.nrk.no/nyheter/netanyahu_-_de-jobber-for-a-odelegge-israel_-1.18097779",
-      "category": "Israel",
-      "pubDate": "Sat, 19 Dec 2026 19:57:19 GMT"
-    },
-    {
-      "title": "Tusenvis protesterer mot Israels nye regjering",
-      "link": "https://www.nrk.no/nyheter/tusenvis-protesterer-mot-israels-nye-regjering--1.18097778",
-      "category": "Israel",
-      "pubDate": "Sat, 19 Dec 2026 18:59:27 GMT"
     }
   ]
 }
