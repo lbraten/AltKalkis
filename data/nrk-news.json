@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-19T21:35:50.084Z",
+  "updatedAt": "2026-12-20T00:32:53.839Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Melania avviser Epstein-påstand fra republikaner",
+      "link": "https://www.nrk.no/nyheter/melania-avviser-epstein-pastand-fra-republikaner-1.18097785",
+      "category": "Jeffrey Epstein-saken",
+      "pubDate": "Sun, 20 Dec 2026 00:09:16 GMT"
+    },
+    {
+      "title": "Redningsaksjon ved Færder avsluttet",
+      "link": "https://www.nrk.no/nyheter/redningsaksjon-ved-faerder-avsluttet-1.18097784",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 19 Dec 2026 22:48:52 GMT"
+    },
+    {
+      "title": "Minst ti politifolk skadet i Tel Aviv",
+      "link": "https://www.nrk.no/nyheter/minst-ti-politifolk-skadet-i-tel-aviv-1.18097783",
+      "category": "Israel",
+      "pubDate": "Sat, 19 Dec 2026 21:54:58 GMT"
+    },
     {
       "title": "Forlenger arbeidet til gruppe som gransker påstått kinesisk innblanding",
       "link": "https://www.nrk.no/nyheter/forlenger-arbeidet-til-gruppe-som-gransker-pastatt-kinesisk-innblanding--1.18097781",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/tusenvis-protesterer-mot-israels-nye-regjering--1.18097778",
       "category": "Israel",
       "pubDate": "Sat, 19 Dec 2026 18:59:27 GMT"
-    },
-    {
-      "title": "Nær 400 anholdt i demonstrasjoner i Frankrike",
-      "link": "https://www.nrk.no/nyheter/naer-400-anholdt-i-demonstrasjoner-i-frankrike-1.18097776",
-      "category": "Frankrike",
-      "pubDate": "Sat, 19 Dec 2026 18:06:03 GMT"
-    },
-    {
-      "title": "Ny redningsaksjon ved Sherpatrappa",
-      "link": "https://www.nrk.no/nyheter/ny-redningsaksjon-ved-sherpatrappa-1.18097774",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 19 Dec 2026 17:25:53 GMT"
-    },
-    {
-      "title": "Tankskip i brann i Hormuzstredet",
-      "link": "https://www.nrk.no/nyheter/tankskip-i-brann-i-hormuzstredet-1.18097773",
-      "category": "Krigen i Midtøsten",
-      "pubDate": "Sat, 19 Dec 2026 16:05:54 GMT"
     }
   ]
 }
