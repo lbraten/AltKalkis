@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-20T20:31:10.776Z",
+  "updatedAt": "2026-12-21T06:02:48.893Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Søker etter gjerningsperson etter mulig knivstikking i Sandefjord",
-      "link": "https://www.nrk.no/nyheter/soker-etter-gjerningsperson-etter-mulig-knivstikking-i-sandefjord-1.18097827",
+      "title": "The Four Seasons-vokalist Frankie Valli er død",
+      "link": "https://www.nrk.no/nyheter/the-four-seasons-vokalist-frankie-valli-er-dod-1.18097856",
+      "category": "Musikk",
+      "pubDate": "Mon, 21 Dec 2026 04:46:49 GMT"
+    },
+    {
+      "title": "To isbjørner skutt på Island",
+      "link": "https://www.nrk.no/nyheter/to-isbjorner-skutt-pa-island-1.18097855",
+      "category": "Island",
+      "pubDate": "Mon, 21 Dec 2026 03:58:43 GMT"
+    },
+    {
+      "title": "Åtte skutt og drept i Colombia",
+      "link": "https://www.nrk.no/nyheter/atte-skutt-og-drept-i-colombia-1.18097849",
+      "category": "Colombia",
+      "pubDate": "Mon, 21 Dec 2026 03:52:40 GMT"
+    },
+    {
+      "title": "E134 stengt etter lastebilvelt i Ullensvang",
+      "link": "https://www.nrk.no/nyheter/e134-stengt-etter-lastebilvelt-i-ullensvang-1.18097850",
       "category": "NRK Nyheter",
-      "pubDate": "Sun, 20 Dec 2026 19:43:18 GMT"
+      "pubDate": "Mon, 21 Dec 2026 03:12:15 GMT"
     },
     {
-      "title": "Libanons statsminister oppfordrer til samhold",
-      "link": "https://www.nrk.no/nyheter/libanons-statsminister-oppfordrer-til-samhold--1.18097831",
-      "category": "Libanon",
-      "pubDate": "Sun, 20 Dec 2026 18:29:31 GMT"
-    },
-    {
-      "title": "Senatet har godkjent eksportrestriksjoner på databrikker til Kina",
-      "link": "https://www.nrk.no/nyheter/senatet-har-godkjent-eksportrestriksjoner-pa-databrikker-til-kina-1.18097826",
-      "category": "USA og Kina",
-      "pubDate": "Sun, 20 Dec 2026 17:08:47 GMT"
-    },
-    {
-      "title": "Røyk stiger opp fra Trondheim Spektrum",
-      "link": "https://www.nrk.no/nyheter/royk-stiger-opp-fra-trondheim-spektrum-1.18097819",
+      "title": "To personer pågrepet etter mulig knivstikking",
+      "link": "https://www.nrk.no/nyheter/to-personer-pagrepet-etter-mulig-knivstikking-1.18097847",
       "category": "NRK Nyheter",
-      "pubDate": "Sun, 20 Dec 2026 13:44:28 GMT"
+      "pubDate": "Mon, 21 Dec 2026 02:08:16 GMT"
     },
     {
-      "title": "To drept av bilbombe i Iran",
-      "link": "https://www.nrk.no/nyheter/to-drept-av-bilbombe-i-iran-1.18097813",
-      "category": "Iran",
-      "pubDate": "Sun, 20 Dec 2026 11:38:38 GMT"
-    },
-    {
-      "title": "Meldinger om nye angrep mot Kertsjbroen",
-      "link": "https://www.nrk.no/nyheter/meldinger-om-nye-angrep-mot-kertsjbroen-1.18097797",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Sun, 20 Dec 2026 06:22:46 GMT"
+      "title": "Dødstallet stiger etter flom i Ecuador",
+      "link": "https://www.nrk.no/nyheter/dodstallet-stiger-etter-flom-i-ecuador-1.18097846",
+      "category": "Ecuador",
+      "pubDate": "Mon, 21 Dec 2026 01:48:26 GMT"
     }
   ]
 }
