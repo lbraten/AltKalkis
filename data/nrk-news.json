@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T15:57:35.980Z",
+  "updatedAt": "2026-12-21T22:55:03.019Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Kongressen har vedtatt eksportrestriksjoner på databrikker",
+      "link": "https://www.nrk.no/nyheter/kongressen-har-vedtatt-eksportrestriksjoner-pa-databrikker-1.18098000",
+      "category": "USA og Kina",
+      "pubDate": "Mon, 21 Dec 2026 21:51:33 GMT"
+    },
+    {
+      "title": "Sikkerhetsrådet utpeker midlertidig FN-topp",
+      "link": "https://www.nrk.no/nyheter/sikkerhetsradet-utpeker-midlertidig-fn-topp-1.18097988",
+      "category": "De forente nasjoner (FN)",
+      "pubDate": "Mon, 21 Dec 2026 21:05:40 GMT"
+    },
+    {
+      "title": "Strømløst i flere ukrainske regioner",
+      "link": "https://www.nrk.no/nyheter/stromlost-i-flere-ukrainske-regioner-1.18097970",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Mon, 21 Dec 2026 16:06:55 GMT"
+    },
     {
       "title": "E24: Petter Stordalen vant over Skatteetaten i Høyesterett",
       "link": "https://www.nrk.no/nyheter/e24_-petter-stordalen-vant-over-skatteetaten-i-hoyesterett-1.18097959",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/kreft-i-brann--og-feieryrkene-inn-pa-yrkessykdomsliste-1.18097935",
       "category": "Kreft",
       "pubDate": "Mon, 21 Dec 2026 14:10:37 GMT"
-    },
-    {
-      "title": "Over 40 drept i Sudan",
-      "link": "https://www.nrk.no/nyheter/over-40-drept-i-sudan-1.18097916",
-      "category": "Sudan",
-      "pubDate": "Mon, 21 Dec 2026 11:49:31 GMT"
-    },
-    {
-      "title": "Åtte drept i israelske angrep i Gaza",
-      "link": "https://www.nrk.no/nyheter/atte-drept-i-israelske-angrep-i-gaza-1.18097906",
-      "category": "Krigen i Gaza",
-      "pubDate": "Mon, 21 Dec 2026 11:21:54 GMT"
-    },
-    {
-      "title": "Dømt til 21 års forvaring for drap",
-      "link": "https://www.nrk.no/nyheter/domt-til-21-ars-forvaring-for-drap-1.18097904",
-      "category": "NRK Nyheter",
-      "pubDate": "Mon, 21 Dec 2026 09:57:31 GMT"
     }
   ]
 }
