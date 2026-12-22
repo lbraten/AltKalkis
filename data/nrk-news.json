@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-22T11:05:19.923Z",
+  "updatedAt": "2026-12-22T18:07:49.371Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Trump-stiftelse sikret seg Røde-kors-bygning",
+      "link": "https://www.nrk.no/nyheter/trump-stiftelse-sikret-seg-rode-kors-bygning-1.18098097",
+      "category": "Donald Trump",
+      "pubDate": "Tue, 22 Dec 2026 16:50:39 GMT"
+    },
+    {
+      "title": "Maradonas lege dømt til fengsel",
+      "link": "https://www.nrk.no/nyheter/maradonas-lege-domt-til-fengsel-1.18098077",
+      "category": "Argentina",
+      "pubDate": "Tue, 22 Dec 2026 15:30:11 GMT"
+    },
+    {
+      "title": "Går til søksmål mot Roblox",
+      "link": "https://www.nrk.no/nyheter/gar-til-soksmal-mot-roblox-1.18098076",
+      "category": "Dataspill",
+      "pubDate": "Tue, 22 Dec 2026 14:06:10 GMT"
+    },
+    {
+      "title": "NVE advarer om kraftig svekket is",
+      "link": "https://www.nrk.no/nyheter/nve-advarer-om-kraftig-svekket-is-1.18098048",
+      "category": "NRK Nyheter",
+      "pubDate": "Tue, 22 Dec 2026 12:11:42 GMT"
+    },
+    {
+      "title": "Ukrainas ambassadør kan få viktig jobb",
+      "link": "https://www.nrk.no/nyheter/ukrainas-ambassador-kan-fa-viktig-jobb-1.18098041",
+      "category": "Ukraina",
+      "pubDate": "Tue, 22 Dec 2026 11:19:29 GMT"
+    },
     {
       "title": "Tiltalt for drap på Torshov",
       "link": "https://www.nrk.no/nyheter/tiltalt-for-drap-pa-torshov-1.18098040",
       "category": "NRK Nyheter",
       "pubDate": "Tue, 22 Dec 2026 10:11:26 GMT"
-    },
-    {
-      "title": "Forventer økning i boligprisen neste år",
-      "link": "https://www.nrk.no/nyheter/forventer-okning-i-boligprisen-neste-ar-1.18098038",
-      "category": "Boligmarkedet",
-      "pubDate": "Tue, 22 Dec 2026 10:02:34 GMT"
-    },
-    {
-      "title": "Russland benekter befatning med Serbia-eksplosjon",
-      "link": "https://www.nrk.no/nyheter/russland-benekter-befatning-med-serbia-eksplosjon-1.18098025",
-      "category": "Russland",
-      "pubDate": "Tue, 22 Dec 2026 09:50:24 GMT"
-    },
-    {
-      "title": "Venter rekordstor handel mellom Kina og Russland",
-      "link": "https://www.nrk.no/nyheter/venter-rekordstor-handel-mellom-kina-og-russland-1.18098021",
-      "category": "Kina og Russland",
-      "pubDate": "Tue, 22 Dec 2026 08:05:33 GMT"
-    },
-    {
-      "title": "Over 13.000 drept i Jemen i år",
-      "link": "https://www.nrk.no/nyheter/over-13.000-drept-i-jemen-i-ar-1.18098020",
-      "category": "Jemen",
-      "pubDate": "Tue, 22 Dec 2026 06:29:07 GMT"
-    },
-    {
-      "title": "Vellykket Starship-oppskyting – bærerakett vendte tilbake",
-      "link": "https://www.nrk.no/nyheter/vellykket-starship-oppskyting-_-baererakett-vendte-tilbake-1.18098011",
-      "category": "Elon Musk",
-      "pubDate": "Tue, 22 Dec 2026 04:38:20 GMT"
     }
   ]
 }
