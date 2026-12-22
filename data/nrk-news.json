@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T18:07:49.371Z",
+  "updatedAt": "2026-12-22T23:27:17.052Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Kyivs ordfører: Minst én drept i angrep",
+      "link": "https://www.nrk.no/nyheter/kyivs-ordforer_-minst-en-drept-i-angrep-1.18098130",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Tue, 22 Dec 2026 22:49:41 GMT"
+    },
+    {
+      "title": "Personopplysningene til 35.000 journalister i Frankrike stjålet",
+      "link": "https://www.nrk.no/nyheter/personopplysningene-til-35.000-journalister-i-frankrike-stjalet-1.18098129",
+      "category": "Dataangrep og hacking",
+      "pubDate": "Tue, 22 Dec 2026 22:30:04 GMT"
+    },
+    {
+      "title": "Kyiv under angrep",
+      "link": "https://www.nrk.no/nyheter/kyiv-under-angrep-1.18098107",
+      "category": "Ukraina",
+      "pubDate": "Tue, 22 Dec 2026 21:05:42 GMT"
+    },
     {
       "title": "Trump-stiftelse sikret seg Røde-kors-bygning",
       "link": "https://www.nrk.no/nyheter/trump-stiftelse-sikret-seg-rode-kors-bygning-1.18098097",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/gar-til-soksmal-mot-roblox-1.18098076",
       "category": "Dataspill",
       "pubDate": "Tue, 22 Dec 2026 14:06:10 GMT"
-    },
-    {
-      "title": "NVE advarer om kraftig svekket is",
-      "link": "https://www.nrk.no/nyheter/nve-advarer-om-kraftig-svekket-is-1.18098048",
-      "category": "NRK Nyheter",
-      "pubDate": "Tue, 22 Dec 2026 12:11:42 GMT"
-    },
-    {
-      "title": "Ukrainas ambassadør kan få viktig jobb",
-      "link": "https://www.nrk.no/nyheter/ukrainas-ambassador-kan-fa-viktig-jobb-1.18098041",
-      "category": "Ukraina",
-      "pubDate": "Tue, 22 Dec 2026 11:19:29 GMT"
-    },
-    {
-      "title": "Tiltalt for drap på Torshov",
-      "link": "https://www.nrk.no/nyheter/tiltalt-for-drap-pa-torshov-1.18098040",
-      "category": "NRK Nyheter",
-      "pubDate": "Tue, 22 Dec 2026 10:11:26 GMT"
     }
   ]
 }
