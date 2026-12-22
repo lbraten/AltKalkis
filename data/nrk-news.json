@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T22:55:03.019Z",
+  "updatedAt": "2026-12-22T03:42:44.894Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Journalist døde i fengsel i Aserbajdsjan",
+      "link": "https://www.nrk.no/nyheter/journalist-dode-i-fengsel-i-aserbajdsjan-1.18098007",
+      "category": "Aserbajdsjan",
+      "pubDate": "Tue, 22 Dec 2026 03:31:21 GMT"
+    },
+    {
+      "title": "Kilder: Militsleder drept i droneangrep i Irak",
+      "link": "https://www.nrk.no/nyheter/kilder_-militsleder-drept-i-droneangrep-i-irak-1.18098006",
+      "category": "NRK Nyheter",
+      "pubDate": "Tue, 22 Dec 2026 01:38:33 GMT"
+    },
+    {
+      "title": "Houthiene sier at flere er drept i luftangrep mot sykehus i Jemen",
+      "link": "https://www.nrk.no/nyheter/houthiene-sier-at-flere-er-drept-i-luftangrep-mot-sykehus-i-jemen-1.18098005",
+      "category": "Jemen",
+      "pubDate": "Tue, 22 Dec 2026 00:16:43 GMT"
+    },
+    {
+      "title": "Iran hevder å ha angrepet Kuwait",
+      "link": "https://www.nrk.no/nyheter/iran-hevder-a-ha-angrepet-kuwait-1.18098001",
+      "category": "Krigen i Midtøsten",
+      "pubDate": "Mon, 21 Dec 2026 23:14:02 GMT"
+    },
     {
       "title": "Kongressen har vedtatt eksportrestriksjoner på databrikker",
       "link": "https://www.nrk.no/nyheter/kongressen-har-vedtatt-eksportrestriksjoner-pa-databrikker-1.18098000",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/sikkerhetsradet-utpeker-midlertidig-fn-topp-1.18097988",
       "category": "De forente nasjoner (FN)",
       "pubDate": "Mon, 21 Dec 2026 21:05:40 GMT"
-    },
-    {
-      "title": "Strømløst i flere ukrainske regioner",
-      "link": "https://www.nrk.no/nyheter/stromlost-i-flere-ukrainske-regioner-1.18097970",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Mon, 21 Dec 2026 16:06:55 GMT"
-    },
-    {
-      "title": "E24: Petter Stordalen vant over Skatteetaten i Høyesterett",
-      "link": "https://www.nrk.no/nyheter/e24_-petter-stordalen-vant-over-skatteetaten-i-hoyesterett-1.18097959",
-      "category": "Petter Stordalen",
-      "pubDate": "Mon, 21 Dec 2026 15:09:00 GMT"
-    },
-    {
-      "title": "Joanne Youngs ektemann dømt til livstid i fengsel",
-      "link": "https://www.nrk.no/nyheter/joanne-youngs-ektemann-domt-til-livstid-i-fengsel-1.18097952",
-      "category": "NRK Nyheter",
-      "pubDate": "Mon, 21 Dec 2026 14:52:57 GMT"
-    },
-    {
-      "title": "Kreft i brann- og feieryrkene inn på yrkessykdomsliste",
-      "link": "https://www.nrk.no/nyheter/kreft-i-brann--og-feieryrkene-inn-pa-yrkessykdomsliste-1.18097935",
-      "category": "Kreft",
-      "pubDate": "Mon, 21 Dec 2026 14:10:37 GMT"
     }
   ]
 }
