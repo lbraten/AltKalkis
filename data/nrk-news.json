@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-22T03:42:44.894Z",
+  "updatedAt": "2026-12-22T11:05:19.923Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Journalist døde i fengsel i Aserbajdsjan",
-      "link": "https://www.nrk.no/nyheter/journalist-dode-i-fengsel-i-aserbajdsjan-1.18098007",
-      "category": "Aserbajdsjan",
-      "pubDate": "Tue, 22 Dec 2026 03:31:21 GMT"
-    },
-    {
-      "title": "Kilder: Militsleder drept i droneangrep i Irak",
-      "link": "https://www.nrk.no/nyheter/kilder_-militsleder-drept-i-droneangrep-i-irak-1.18098006",
+      "title": "Tiltalt for drap på Torshov",
+      "link": "https://www.nrk.no/nyheter/tiltalt-for-drap-pa-torshov-1.18098040",
       "category": "NRK Nyheter",
-      "pubDate": "Tue, 22 Dec 2026 01:38:33 GMT"
+      "pubDate": "Tue, 22 Dec 2026 10:11:26 GMT"
     },
     {
-      "title": "Houthiene sier at flere er drept i luftangrep mot sykehus i Jemen",
-      "link": "https://www.nrk.no/nyheter/houthiene-sier-at-flere-er-drept-i-luftangrep-mot-sykehus-i-jemen-1.18098005",
+      "title": "Forventer økning i boligprisen neste år",
+      "link": "https://www.nrk.no/nyheter/forventer-okning-i-boligprisen-neste-ar-1.18098038",
+      "category": "Boligmarkedet",
+      "pubDate": "Tue, 22 Dec 2026 10:02:34 GMT"
+    },
+    {
+      "title": "Russland benekter befatning med Serbia-eksplosjon",
+      "link": "https://www.nrk.no/nyheter/russland-benekter-befatning-med-serbia-eksplosjon-1.18098025",
+      "category": "Russland",
+      "pubDate": "Tue, 22 Dec 2026 09:50:24 GMT"
+    },
+    {
+      "title": "Venter rekordstor handel mellom Kina og Russland",
+      "link": "https://www.nrk.no/nyheter/venter-rekordstor-handel-mellom-kina-og-russland-1.18098021",
+      "category": "Kina og Russland",
+      "pubDate": "Tue, 22 Dec 2026 08:05:33 GMT"
+    },
+    {
+      "title": "Over 13.000 drept i Jemen i år",
+      "link": "https://www.nrk.no/nyheter/over-13.000-drept-i-jemen-i-ar-1.18098020",
       "category": "Jemen",
-      "pubDate": "Tue, 22 Dec 2026 00:16:43 GMT"
+      "pubDate": "Tue, 22 Dec 2026 06:29:07 GMT"
     },
     {
-      "title": "Iran hevder å ha angrepet Kuwait",
-      "link": "https://www.nrk.no/nyheter/iran-hevder-a-ha-angrepet-kuwait-1.18098001",
-      "category": "Krigen i Midtøsten",
-      "pubDate": "Mon, 21 Dec 2026 23:14:02 GMT"
-    },
-    {
-      "title": "Kongressen har vedtatt eksportrestriksjoner på databrikker",
-      "link": "https://www.nrk.no/nyheter/kongressen-har-vedtatt-eksportrestriksjoner-pa-databrikker-1.18098000",
-      "category": "USA og Kina",
-      "pubDate": "Mon, 21 Dec 2026 21:51:33 GMT"
-    },
-    {
-      "title": "Sikkerhetsrådet utpeker midlertidig FN-topp",
-      "link": "https://www.nrk.no/nyheter/sikkerhetsradet-utpeker-midlertidig-fn-topp-1.18097988",
-      "category": "De forente nasjoner (FN)",
-      "pubDate": "Mon, 21 Dec 2026 21:05:40 GMT"
+      "title": "Vellykket Starship-oppskyting – bærerakett vendte tilbake",
+      "link": "https://www.nrk.no/nyheter/vellykket-starship-oppskyting-_-baererakett-vendte-tilbake-1.18098011",
+      "category": "Elon Musk",
+      "pubDate": "Tue, 22 Dec 2026 04:38:20 GMT"
     }
   ]
 }
