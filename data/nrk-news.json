@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-23T18:04:15.065Z",
+  "updatedAt": "2026-12-23T23:23:44.446Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Hevder Russland traff Røde kors-bygning i Kyiv",
-      "link": "https://www.nrk.no/nyheter/hevder-russland-traff-rode-kors-bygning-i-kyiv-1.18098212",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Wed, 23 Dec 2026 17:47:53 GMT"
+      "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+      "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
+      "category": "NRK Nyheter",
+      "pubDate": "Wed, 23 Dec 2026 21:11:51 GMT"
     },
     {
-      "title": "USA: Dommer stanser deportering av somaliere",
-      "link": "https://www.nrk.no/nyheter/usa_-dommer-stanser-deportering-av-somaliere-1.18098210",
-      "category": "USA",
-      "pubDate": "Wed, 23 Dec 2026 17:37:23 GMT"
-    },
-    {
-      "title": "Paraguay erklærer nasjonal klimakatastrofe",
-      "link": "https://www.nrk.no/nyheter/paraguay-erklaerer-nasjonal-klimakatastrofe-1.18098209",
-      "category": "Paraguay",
-      "pubDate": "Wed, 23 Dec 2026 16:58:18 GMT"
-    },
-    {
-      "title": "Fransk presidentvalg fremskyndes én uke",
-      "link": "https://www.nrk.no/nyheter/fransk-presidentvalg-fremskyndes-en-uke-1.18098202",
-      "category": "Frankrike",
-      "pubDate": "Wed, 23 Dec 2026 16:17:30 GMT"
-    },
-    {
-      "title": "Ryanair kutter alle flygninger fra Oslo lufthavn fra neste vår",
-      "link": "https://www.nrk.no/nyheter/ryanair-kutter-alle-flygninger-fra-oslo-lufthavn-fra-neste-var-1.18098200",
-      "category": "Luftfart",
-      "pubDate": "Wed, 23 Dec 2026 15:15:44 GMT"
-    },
-    {
-      "title": "Over 50.0000 bibliotek-kunder rammet av datainnbrudd",
-      "link": "https://www.nrk.no/nyheter/over-50.0000-bibliotek-kunder-rammet-av-datainnbrudd-1.18098192",
+      "title": "Coop rammet av dataangrep",
+      "link": "https://www.nrk.no/nyheter/coop-rammet-av-dataangrep-1.18098226",
       "category": "Dataangrep og hacking",
-      "pubDate": "Wed, 23 Dec 2026 14:34:07 GMT"
+      "pubDate": "Wed, 23 Dec 2026 20:39:08 GMT"
+    },
+    {
+      "title": "Mehl sier hun har behov for betenkningstid",
+      "link": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
+      "category": "Senterpartiet",
+      "pubDate": "Wed, 23 Dec 2026 20:32:20 GMT"
+    },
+    {
+      "title": "Catherine Pollard er godkjent som FNs midlertidige generalsekretær",
+      "link": "https://www.nrk.no/nyheter/catherine-pollard-er-godkjent-som-fns-midlertidige-generalsekretaer-1.18098221",
+      "category": "De forente nasjoner (FN)",
+      "pubDate": "Wed, 23 Dec 2026 20:25:40 GMT"
+    },
+    {
+      "title": "Fly måtte avbryte takeoff på Oslo lufthavn",
+      "link": "https://www.nrk.no/nyheter/fly-matte-avbryte-takeoff-pa-oslo-lufthavn-1.18098216",
+      "category": "high",
+      "pubDate": "Wed, 23 Dec 2026 19:44:05 GMT"
+    },
+    {
+      "title": "Serbia: Dejan Šoškić får oppdrag om å danne regjering",
+      "link": "https://www.nrk.no/nyheter/serbia_-dejan-_o_ki_-far-oppdrag-om-a-danne-regjering-1.18098215",
+      "category": "Serbia",
+      "pubDate": "Wed, 23 Dec 2026 18:39:07 GMT"
     }
   ]
 }
