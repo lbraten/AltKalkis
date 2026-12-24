@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-23T23:23:44.446Z",
+  "updatedAt": "2026-12-24T03:35:34.347Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Houthiene sier de har angrepet raffineri i Saudi-Arabia",
+      "link": "https://www.nrk.no/nyheter/houthiene-sier-de-har-angrepet-raffineri-i-saudi-arabia-1.18098234",
+      "category": "Saudi-Arabia",
+      "pubDate": "Thu, 24 Dec 2026 02:10:10 GMT"
+    },
+    {
+      "title": "Kina kritiserer amerikansk handelspolitikk",
+      "link": "https://www.nrk.no/nyheter/kina-kritiserer-amerikansk-handelspolitikk-1.18098236",
+      "category": "USA og Kina",
+      "pubDate": "Thu, 24 Dec 2026 01:30:29 GMT"
+    },
+    {
+      "title": "En er død og 26 andre reddet fra oversvømt gullgruve i Bolivia",
+      "link": "https://www.nrk.no/nyheter/en-er-dod-og-26-andre-reddet-fra-oversvomt-gullgruve-i-bolivia-1.18098235",
+      "category": "NRK Nyheter",
+      "pubDate": "Thu, 24 Dec 2026 01:21:17 GMT"
+    },
+    {
+      "title": "Trump forventer at Russland og Ukraina overholder julevåpenhvilen",
+      "link": "https://www.nrk.no/nyheter/trump-forventer-at-russland-og-ukraina-overholder-julevapenhvilen-1.18098233",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Thu, 24 Dec 2026 00:16:38 GMT"
+    },
+    {
+      "title": "USA og Kina forlenger toll",
+      "link": "https://www.nrk.no/nyheter/usa-og-kina-forlenger-toll-1.18098231",
+      "category": "Handelsavtaler og toll",
+      "pubDate": "Thu, 24 Dec 2026 00:05:04 GMT"
+    },
     {
       "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
       "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
       "category": "NRK Nyheter",
       "pubDate": "Wed, 23 Dec 2026 21:11:51 GMT"
-    },
-    {
-      "title": "Coop rammet av dataangrep",
-      "link": "https://www.nrk.no/nyheter/coop-rammet-av-dataangrep-1.18098226",
-      "category": "Dataangrep og hacking",
-      "pubDate": "Wed, 23 Dec 2026 20:39:08 GMT"
-    },
-    {
-      "title": "Mehl sier hun har behov for betenkningstid",
-      "link": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
-      "category": "Senterpartiet",
-      "pubDate": "Wed, 23 Dec 2026 20:32:20 GMT"
-    },
-    {
-      "title": "Catherine Pollard er godkjent som FNs midlertidige generalsekretær",
-      "link": "https://www.nrk.no/nyheter/catherine-pollard-er-godkjent-som-fns-midlertidige-generalsekretaer-1.18098221",
-      "category": "De forente nasjoner (FN)",
-      "pubDate": "Wed, 23 Dec 2026 20:25:40 GMT"
-    },
-    {
-      "title": "Fly måtte avbryte takeoff på Oslo lufthavn",
-      "link": "https://www.nrk.no/nyheter/fly-matte-avbryte-takeoff-pa-oslo-lufthavn-1.18098216",
-      "category": "high",
-      "pubDate": "Wed, 23 Dec 2026 19:44:05 GMT"
-    },
-    {
-      "title": "Serbia: Dejan Šoškić får oppdrag om å danne regjering",
-      "link": "https://www.nrk.no/nyheter/serbia_-dejan-_o_ki_-far-oppdrag-om-a-danne-regjering-1.18098215",
-      "category": "Serbia",
-      "pubDate": "Wed, 23 Dec 2026 18:39:07 GMT"
     }
   ]
 }
