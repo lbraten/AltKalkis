@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-24T17:52:43.763Z",
+  "updatedAt": "2026-12-24T22:34:32.714Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Paven håper julens fred vil nå ut i hele verden",
+      "link": "https://www.nrk.no/nyheter/paven-haper-julens-fred-vil-na-ut-i-hele-verden-1.18098302",
+      "category": "Paven og Vatikanet",
+      "pubDate": "Thu, 24 Dec 2026 22:18:25 GMT"
+    },
+    {
+      "title": "Knivstikking på Oslo S",
+      "link": "https://www.nrk.no/nyheter/knivstikking-pa-oslo-s-1.18098300",
+      "category": "Nyhetssenter Stor-Oslo",
+      "pubDate": "Thu, 24 Dec 2026 19:43:48 GMT"
+    },
+    {
+      "title": "Vil ikke legge ned veto",
+      "link": "https://www.nrk.no/nyheter/vil-ikke-legge-ned-veto-1.18098299",
+      "category": "USA",
+      "pubDate": "Thu, 24 Dec 2026 18:31:03 GMT"
+    },
     {
       "title": "Flere drept i eksplosjon",
       "link": "https://www.nrk.no/nyheter/flere-drept-i-eksplosjon-1.18098298",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/hus-nedbrent-i-telemark-1.18098290",
       "category": "Telemark",
       "pubDate": "Thu, 24 Dec 2026 14:51:09 GMT"
-    },
-    {
-      "title": "Minst 27 drept i selvmordsangrep i Pakistan",
-      "link": "https://www.nrk.no/nyheter/minst-27-drept-i-selvmordsangrep-i-pakistan-1.18098281",
-      "category": "Pakistan",
-      "pubDate": "Thu, 24 Dec 2026 11:15:28 GMT"
-    },
-    {
-      "title": "Slovenia deltar ikke i neste års Eurovision",
-      "link": "https://www.nrk.no/nyheter/slovenia-deltar-ikke-i-neste-ars-eurovision-1.18098280",
-      "category": "NRK Nyheter",
-      "pubDate": "Thu, 24 Dec 2026 10:59:00 GMT"
-    },
-    {
-      "title": "Har funnet missil eller drone som ble skutt ned i Finland",
-      "link": "https://www.nrk.no/nyheter/har-funnet-missil-eller-drone-som-ble-skutt-ned-i-finland-1.18098247",
-      "category": "NRK Nyheter",
-      "pubDate": "Thu, 24 Dec 2026 06:17:46 GMT"
     }
   ]
 }
