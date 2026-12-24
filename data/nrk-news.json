@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-24T03:35:34.347Z",
+  "updatedAt": "2026-12-24T11:13:02.559Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Slovenia deltar ikke i neste års Eurovision",
+      "link": "https://www.nrk.no/nyheter/slovenia-deltar-ikke-i-neste-ars-eurovision-1.18098280",
+      "category": "NRK Nyheter",
+      "pubDate": "Thu, 24 Dec 2026 10:59:00 GMT"
+    },
+    {
+      "title": "Har funnet missil eller drone som ble skutt ned i Finland",
+      "link": "https://www.nrk.no/nyheter/har-funnet-missil-eller-drone-som-ble-skutt-ned-i-finland-1.18098247",
+      "category": "NRK Nyheter",
+      "pubDate": "Thu, 24 Dec 2026 06:17:46 GMT"
+    },
+    {
+      "title": "Over 4500 døde etter august-flommen i Nepal",
+      "link": "https://www.nrk.no/nyheter/over-4500-dode-etter-august-flommen-i-nepal-1.18098242",
+      "category": "Nepal",
+      "pubDate": "Thu, 24 Dec 2026 06:01:00 GMT"
+    },
+    {
+      "title": "Minst elleve døde i bussulykke i Mexico",
+      "link": "https://www.nrk.no/nyheter/minst-elleve-dode-i-bussulykke-i-mexico-1.18098239",
+      "category": "Mexico",
+      "pubDate": "Thu, 24 Dec 2026 04:54:12 GMT"
+    },
+    {
+      "title": "SpaceX bekrefter å ha begrenset Starlink-hastigheten i Ukraina",
+      "link": "https://www.nrk.no/nyheter/spacex-bekrefter-a-ha-begrenset-starlink-hastigheten-i-ukraina-1.18098238",
+      "category": "NRK Nyheter",
+      "pubDate": "Thu, 24 Dec 2026 04:49:50 GMT"
+    },
     {
       "title": "Houthiene sier de har angrepet raffineri i Saudi-Arabia",
       "link": "https://www.nrk.no/nyheter/houthiene-sier-de-har-angrepet-raffineri-i-saudi-arabia-1.18098234",
       "category": "Saudi-Arabia",
       "pubDate": "Thu, 24 Dec 2026 02:10:10 GMT"
-    },
-    {
-      "title": "Kina kritiserer amerikansk handelspolitikk",
-      "link": "https://www.nrk.no/nyheter/kina-kritiserer-amerikansk-handelspolitikk-1.18098236",
-      "category": "USA og Kina",
-      "pubDate": "Thu, 24 Dec 2026 01:30:29 GMT"
-    },
-    {
-      "title": "En er død og 26 andre reddet fra oversvømt gullgruve i Bolivia",
-      "link": "https://www.nrk.no/nyheter/en-er-dod-og-26-andre-reddet-fra-oversvomt-gullgruve-i-bolivia-1.18098235",
-      "category": "NRK Nyheter",
-      "pubDate": "Thu, 24 Dec 2026 01:21:17 GMT"
-    },
-    {
-      "title": "Trump forventer at Russland og Ukraina overholder julevåpenhvilen",
-      "link": "https://www.nrk.no/nyheter/trump-forventer-at-russland-og-ukraina-overholder-julevapenhvilen-1.18098233",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Thu, 24 Dec 2026 00:16:38 GMT"
-    },
-    {
-      "title": "USA og Kina forlenger toll",
-      "link": "https://www.nrk.no/nyheter/usa-og-kina-forlenger-toll-1.18098231",
-      "category": "Handelsavtaler og toll",
-      "pubDate": "Thu, 24 Dec 2026 00:05:04 GMT"
-    },
-    {
-      "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
-      "link": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
-      "category": "NRK Nyheter",
-      "pubDate": "Wed, 23 Dec 2026 21:11:51 GMT"
     }
   ]
 }
