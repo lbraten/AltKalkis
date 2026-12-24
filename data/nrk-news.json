@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-24T11:13:02.559Z",
+  "updatedAt": "2026-12-24T17:52:43.763Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Flere drept i eksplosjon",
+      "link": "https://www.nrk.no/nyheter/flere-drept-i-eksplosjon-1.18098298",
+      "category": "Syria",
+      "pubDate": "Thu, 24 Dec 2026 17:27:19 GMT"
+    },
+    {
+      "title": "Stoppa «julenisse» på E6",
+      "link": "https://www.nrk.no/nyheter/stoppa-__julenisse_-pa-e6-1.18098296",
+      "category": "Politiloggen Trøndelag",
+      "pubDate": "Thu, 24 Dec 2026 16:50:46 GMT"
+    },
+    {
+      "title": "Hus nedbrent i Telemark",
+      "link": "https://www.nrk.no/nyheter/hus-nedbrent-i-telemark-1.18098290",
+      "category": "Telemark",
+      "pubDate": "Thu, 24 Dec 2026 14:51:09 GMT"
+    },
+    {
+      "title": "Minst 27 drept i selvmordsangrep i Pakistan",
+      "link": "https://www.nrk.no/nyheter/minst-27-drept-i-selvmordsangrep-i-pakistan-1.18098281",
+      "category": "Pakistan",
+      "pubDate": "Thu, 24 Dec 2026 11:15:28 GMT"
+    },
     {
       "title": "Slovenia deltar ikke i neste års Eurovision",
       "link": "https://www.nrk.no/nyheter/slovenia-deltar-ikke-i-neste-ars-eurovision-1.18098280",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/har-funnet-missil-eller-drone-som-ble-skutt-ned-i-finland-1.18098247",
       "category": "NRK Nyheter",
       "pubDate": "Thu, 24 Dec 2026 06:17:46 GMT"
-    },
-    {
-      "title": "Over 4500 døde etter august-flommen i Nepal",
-      "link": "https://www.nrk.no/nyheter/over-4500-dode-etter-august-flommen-i-nepal-1.18098242",
-      "category": "Nepal",
-      "pubDate": "Thu, 24 Dec 2026 06:01:00 GMT"
-    },
-    {
-      "title": "Minst elleve døde i bussulykke i Mexico",
-      "link": "https://www.nrk.no/nyheter/minst-elleve-dode-i-bussulykke-i-mexico-1.18098239",
-      "category": "Mexico",
-      "pubDate": "Thu, 24 Dec 2026 04:54:12 GMT"
-    },
-    {
-      "title": "SpaceX bekrefter å ha begrenset Starlink-hastigheten i Ukraina",
-      "link": "https://www.nrk.no/nyheter/spacex-bekrefter-a-ha-begrenset-starlink-hastigheten-i-ukraina-1.18098238",
-      "category": "NRK Nyheter",
-      "pubDate": "Thu, 24 Dec 2026 04:49:50 GMT"
-    },
-    {
-      "title": "Houthiene sier de har angrepet raffineri i Saudi-Arabia",
-      "link": "https://www.nrk.no/nyheter/houthiene-sier-de-har-angrepet-raffineri-i-saudi-arabia-1.18098234",
-      "category": "Saudi-Arabia",
-      "pubDate": "Thu, 24 Dec 2026 02:10:10 GMT"
     }
   ]
 }
