@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-25T17:10:33.966Z",
+  "updatedAt": "2026-12-25T22:04:09.074Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
+      "link": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
+      "category": "Finland",
+      "pubDate": "Fri, 25 Dec 2026 20:35:24 GMT"
+    },
+    {
+      "title": "Nord-Kypros får regjering som støtter gjenforening",
+      "link": "https://www.nrk.no/nyheter/nord-kypros-far-regjering-som-stotter-gjenforening-1.18098345",
+      "category": "Kypros",
+      "pubDate": "Fri, 25 Dec 2026 19:49:27 GMT"
+    },
+    {
+      "title": "Tenåringsgutt siktet for forsøk på terrorhandling",
+      "link": "https://www.nrk.no/nyheter/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1.18098344",
+      "category": "high",
+      "pubDate": "Fri, 25 Dec 2026 17:54:09 GMT"
+    },
+    {
+      "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
+      "link": "https://www.nrk.no/nyheter/dataangrep-hos-helsenorge-leverandor-_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
+      "category": "Datasikkerhet",
+      "pubDate": "Fri, 25 Dec 2026 17:35:47 GMT"
+    },
     {
       "title": "Minst 19 omkom under matutdeling i Nigeria 1. juledag, ifølge politiet",
       "link": "https://www.nrk.no/nyheter/minst-19-omkom-under-matutdeling-i-nigeria-1.-juledag_-ifolge-politiet-1.18098333",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/historisk-flomrekord-i-paraguay-1.18098338",
       "category": "Klima og miljø",
       "pubDate": "Fri, 25 Dec 2026 16:17:55 GMT"
-    },
-    {
-      "title": "Stubb: Flygande objekt var truleg russisk",
-      "link": "https://www.nrk.no/nyheter/stubb_-flygande-objekt-var-truleg-russisk-1.18098321",
-      "category": "Finland",
-      "pubDate": "Fri, 25 Dec 2026 10:50:46 GMT"
-    },
-    {
-      "title": "Rykte ut etter funn av bil sjøen i Nordland",
-      "link": "https://www.nrk.no/nyheter/rykte-ut-etter-funn-av-bil-sjoen-i-nordland-1.18098318",
-      "category": "NRK Nyheter",
-      "pubDate": "Fri, 25 Dec 2026 08:00:28 GMT"
-    },
-    {
-      "title": "Ukraina: Fire såra i angrep i Zaporizjzja",
-      "link": "https://www.nrk.no/nyheter/ukraina_-fire-sara-i-angrep-i-zaporizjzja-1.18098316",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Fri, 25 Dec 2026 05:57:57 GMT"
-    },
-    {
-      "title": "Brann i et søppelanlegg i Troms",
-      "link": "https://www.nrk.no/nyheter/brann-i-et-soppelanlegg-i-troms--1.18098314",
-      "category": "NRK Nyheter",
-      "pubDate": "Fri, 25 Dec 2026 04:50:08 GMT"
     }
   ]
 }
