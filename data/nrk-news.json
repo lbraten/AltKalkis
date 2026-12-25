@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-25T02:55:00.794Z",
+  "updatedAt": "2026-12-25T09:58:01.519Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Bilist kjørte mot kjøreretningen på E18",
-      "link": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308",
+      "title": "Rykte ut etter funn av bil sjøen i Nordland",
+      "link": "https://www.nrk.no/nyheter/rykte-ut-etter-funn-av-bil-sjoen-i-nordland-1.18098318",
       "category": "NRK Nyheter",
-      "pubDate": "Fri, 25 Dec 2026 01:44:47 GMT"
+      "pubDate": "Fri, 25 Dec 2026 08:00:28 GMT"
     },
     {
-      "title": "Melding om brann i flermannsbolig på Nesodden",
-      "link": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
+      "title": "Ukraina: Fire såra i angrep i Zaporizjzja",
+      "link": "https://www.nrk.no/nyheter/ukraina_-fire-sara-i-angrep-i-zaporizjzja-1.18098316",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Fri, 25 Dec 2026 05:57:57 GMT"
+    },
+    {
+      "title": "Brann i et søppelanlegg i Troms",
+      "link": "https://www.nrk.no/nyheter/brann-i-et-soppelanlegg-i-troms--1.18098314",
       "category": "NRK Nyheter",
-      "pubDate": "Fri, 25 Dec 2026 01:28:22 GMT"
+      "pubDate": "Fri, 25 Dec 2026 04:50:08 GMT"
     },
     {
-      "title": "Paven håper julens fred vil nå ut i hele verden",
-      "link": "https://www.nrk.no/nyheter/paven-haper-julens-fred-vil-na-ut-i-hele-verden-1.18098302",
-      "category": "Paven og Vatikanet",
-      "pubDate": "Thu, 24 Dec 2026 22:18:25 GMT"
+      "title": "Estimat: Nær 35.000 kan ha mistet livet i dobbeltskjelvet i Venezuela",
+      "link": "https://www.nrk.no/nyheter/estimat_-naer-35.000-kan-ha-mistet-livet-i-dobbeltskjelvet-i-venezuela-1.18098313",
+      "category": "Venezuela",
+      "pubDate": "Fri, 25 Dec 2026 04:44:44 GMT"
     },
     {
-      "title": "Knivstikking på Oslo S",
-      "link": "https://www.nrk.no/nyheter/knivstikking-pa-oslo-s-1.18098300",
-      "category": "Nyhetssenter Stor-Oslo",
-      "pubDate": "Thu, 24 Dec 2026 19:43:48 GMT"
+      "title": "Minst 115 omkommet i flom i Kongos hovedstad",
+      "link": "https://www.nrk.no/nyheter/minst-115-omkommet-i-flom-i-kongos-hovedstad-1.18098311",
+      "category": "DR Kongo",
+      "pubDate": "Fri, 25 Dec 2026 04:44:02 GMT"
     },
     {
-      "title": "Vil ikke legge ned veto",
-      "link": "https://www.nrk.no/nyheter/vil-ikke-legge-ned-veto-1.18098299",
-      "category": "USA",
-      "pubDate": "Thu, 24 Dec 2026 18:31:03 GMT"
-    },
-    {
-      "title": "Flere drept i eksplosjon",
-      "link": "https://www.nrk.no/nyheter/flere-drept-i-eksplosjon-1.18098298",
-      "category": "Syria",
-      "pubDate": "Thu, 24 Dec 2026 17:27:19 GMT"
+      "title": "Trinidad og Tobago har brutt med Cuba",
+      "link": "https://www.nrk.no/nyheter/trinidad-og-tobago-har-brutt-med-cuba-1.18098309",
+      "category": "Cuba",
+      "pubDate": "Fri, 25 Dec 2026 02:59:35 GMT"
     }
   ]
 }
