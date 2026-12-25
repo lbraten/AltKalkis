@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-25T09:58:01.519Z",
+  "updatedAt": "2026-12-25T17:10:33.966Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Minst 19 omkom under matutdeling i Nigeria 1. juledag, ifølge politiet",
+      "link": "https://www.nrk.no/nyheter/minst-19-omkom-under-matutdeling-i-nigeria-1.-juledag_-ifolge-politiet-1.18098333",
+      "category": "Nigeria",
+      "pubDate": "Fri, 25 Dec 2026 16:26:56 GMT"
+    },
+    {
+      "title": "Historisk flomrekord i Paraguay",
+      "link": "https://www.nrk.no/nyheter/historisk-flomrekord-i-paraguay-1.18098338",
+      "category": "Klima og miljø",
+      "pubDate": "Fri, 25 Dec 2026 16:17:55 GMT"
+    },
+    {
+      "title": "Stubb: Flygande objekt var truleg russisk",
+      "link": "https://www.nrk.no/nyheter/stubb_-flygande-objekt-var-truleg-russisk-1.18098321",
+      "category": "Finland",
+      "pubDate": "Fri, 25 Dec 2026 10:50:46 GMT"
+    },
     {
       "title": "Rykte ut etter funn av bil sjøen i Nordland",
       "link": "https://www.nrk.no/nyheter/rykte-ut-etter-funn-av-bil-sjoen-i-nordland-1.18098318",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/brann-i-et-soppelanlegg-i-troms--1.18098314",
       "category": "NRK Nyheter",
       "pubDate": "Fri, 25 Dec 2026 04:50:08 GMT"
-    },
-    {
-      "title": "Estimat: Nær 35.000 kan ha mistet livet i dobbeltskjelvet i Venezuela",
-      "link": "https://www.nrk.no/nyheter/estimat_-naer-35.000-kan-ha-mistet-livet-i-dobbeltskjelvet-i-venezuela-1.18098313",
-      "category": "Venezuela",
-      "pubDate": "Fri, 25 Dec 2026 04:44:44 GMT"
-    },
-    {
-      "title": "Minst 115 omkommet i flom i Kongos hovedstad",
-      "link": "https://www.nrk.no/nyheter/minst-115-omkommet-i-flom-i-kongos-hovedstad-1.18098311",
-      "category": "DR Kongo",
-      "pubDate": "Fri, 25 Dec 2026 04:44:02 GMT"
-    },
-    {
-      "title": "Trinidad og Tobago har brutt med Cuba",
-      "link": "https://www.nrk.no/nyheter/trinidad-og-tobago-har-brutt-med-cuba-1.18098309",
-      "category": "Cuba",
-      "pubDate": "Fri, 25 Dec 2026 02:59:35 GMT"
     }
   ]
 }
