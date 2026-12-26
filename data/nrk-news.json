@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-26T15:51:12.739Z",
+  "updatedAt": "2026-12-26T19:57:43.096Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Polen: Russisk drone krenkte polsk luftrom",
+      "link": "https://www.nrk.no/nyheter/polen_-russisk-drone-krenkte-polsk-luftrom-1.18098478",
+      "category": "Polen",
+      "pubDate": "Sat, 26 Dec 2026 19:39:56 GMT"
+    },
+    {
+      "title": "Noreg blir truleg formannskapsland i OSSE",
+      "link": "https://www.nrk.no/nyheter/noreg-blir-truleg-formannskapsland-i-osse-1.18098457",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 26 Dec 2026 19:29:04 GMT"
+    },
     {
       "title": "Båt har kantra i Trøndelag",
       "link": "https://www.nrk.no/nyheter/bat-har-kantra-i-trondelag-1.18098456",
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/mange-utan-straum-i-ukraina-1.18098442",
       "category": "Krigen i Ukraina",
       "pubDate": "Sat, 26 Dec 2026 14:53:13 GMT"
-    },
-    {
-      "title": "15 omkom i helikopterstyrt i Sør-Sudan",
-      "link": "https://www.nrk.no/nyheter/15-omkom-i-helikopterstyrt-i-sor-sudan-1.18098431",
-      "category": "Sør-Sudan",
-      "pubDate": "Sat, 26 Dec 2026 13:48:03 GMT"
-    },
-    {
-      "title": "Flere drept i israelske angrep på Gazastripen",
-      "link": "https://www.nrk.no/nyheter/flere-drept-i-israelske-angrep-pa-gazastripen-1.18098387",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 26 Dec 2026 12:04:19 GMT"
     }
   ]
 }
