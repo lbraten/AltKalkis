@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-25T22:04:09.074Z",
+  "updatedAt": "2026-12-26T02:30:55.592Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "En person bekreftet omkommet etter boligbrann i Møre og Romsdal",
+      "link": "https://www.nrk.no/nyheter/en-person-bekreftet-omkommet-etter-boligbrann-i-more-og-romsdal--1.18098374",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 26 Dec 2026 02:11:11 GMT"
+    },
+    {
+      "title": "Politiet kjørte inn i fluktbil som satte andre trafikanter i fare",
+      "link": "https://www.nrk.no/nyheter/politiet-kjorte-inn-i-fluktbil-som-satte-andre-trafikanter-i-fare-1.18098372",
+      "category": "NRK Nyheter",
+      "pubDate": "Sat, 26 Dec 2026 00:05:14 GMT"
+    },
+    {
+      "title": "Meldinger om eksplosjoner i Kyiv",
+      "link": "https://www.nrk.no/nyheter/meldinger-om-eksplosjoner-i-kyiv--1.18098371",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Fri, 25 Dec 2026 22:22:36 GMT"
+    },
     {
       "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
       "link": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
@@ -19,24 +37,6 @@
       "link": "https://www.nrk.no/nyheter/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1.18098344",
       "category": "high",
       "pubDate": "Fri, 25 Dec 2026 17:54:09 GMT"
-    },
-    {
-      "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
-      "link": "https://www.nrk.no/nyheter/dataangrep-hos-helsenorge-leverandor-_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
-      "category": "Datasikkerhet",
-      "pubDate": "Fri, 25 Dec 2026 17:35:47 GMT"
-    },
-    {
-      "title": "Minst 19 omkom under matutdeling i Nigeria 1. juledag, ifølge politiet",
-      "link": "https://www.nrk.no/nyheter/minst-19-omkom-under-matutdeling-i-nigeria-1.-juledag_-ifolge-politiet-1.18098333",
-      "category": "Nigeria",
-      "pubDate": "Fri, 25 Dec 2026 16:26:56 GMT"
-    },
-    {
-      "title": "Historisk flomrekord i Paraguay",
-      "link": "https://www.nrk.no/nyheter/historisk-flomrekord-i-paraguay-1.18098338",
-      "category": "Klima og miljø",
-      "pubDate": "Fri, 25 Dec 2026 16:17:55 GMT"
     }
   ]
 }
