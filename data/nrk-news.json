@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-27T17:51:27.720Z",
+  "updatedAt": "2026-12-27T21:56:51.924Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Iran: USA har bedt om direkte samtaler",
+      "link": "https://www.nrk.no/nyheter/iran_-usa-har-bedt-om-direkte-samtaler-1.18098582",
+      "category": "Forholdet Iran – USA",
+      "pubDate": "Sun, 27 Dec 2026 20:31:29 GMT"
+    },
+    {
+      "title": "Saicic ligg best an i presidentvalet i Serbia",
+      "link": "https://www.nrk.no/nyheter/saicic-ligg-best-an-i-presidentvalet-i-serbia-1.18098571",
+      "category": "Serbia",
+      "pubDate": "Sun, 27 Dec 2026 20:12:04 GMT"
+    },
     {
       "title": "Elleve drept i angrep i Jemen",
       "link": "https://www.nrk.no/nyheter/elleve-drept-i-angrep-i-jemen-1.18098567",
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/fire-drept-i-russiske-angrep-mot-ukraina-1.18098510",
       "category": "Krigen i Ukraina",
       "pubDate": "Sun, 27 Dec 2026 12:11:13 GMT"
-    },
-    {
-      "title": "Tre personer drept i israelsk angrep mot Libanon",
-      "link": "https://www.nrk.no/nyheter/tre-personer-drept-i-israelsk-angrep-mot-libanon-1.18098509",
-      "category": "Libanon og Israel",
-      "pubDate": "Sun, 27 Dec 2026 08:42:55 GMT"
-    },
-    {
-      "title": "Antallet Ebola-tilfeller har nådd 14.000 i Kongo.",
-      "link": "https://www.nrk.no/nyheter/antallet-ebola-tilfeller-har-nadd-14.000-i-kongo.--1.18098498",
-      "category": "Ebola",
-      "pubDate": "Sun, 27 Dec 2026 08:29:32 GMT"
     }
   ]
 }
