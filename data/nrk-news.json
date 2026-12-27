@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-27T04:47:06.668Z",
+  "updatedAt": "2026-12-27T11:37:42.845Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Tre personer drept i israelsk angrep mot Libanon",
+      "link": "https://www.nrk.no/nyheter/tre-personer-drept-i-israelsk-angrep-mot-libanon-1.18098509",
+      "category": "Libanon og Israel",
+      "pubDate": "Sun, 27 Dec 2026 08:42:55 GMT"
+    },
+    {
+      "title": "Antallet Ebola-tilfeller har nådd 14.000 i Kongo.",
+      "link": "https://www.nrk.no/nyheter/antallet-ebola-tilfeller-har-nadd-14.000-i-kongo.--1.18098498",
+      "category": "Ebola",
+      "pubDate": "Sun, 27 Dec 2026 08:29:32 GMT"
+    },
+    {
+      "title": "Hetebølge i Brasils storbyer",
+      "link": "https://www.nrk.no/nyheter/hetebolge-i-brasils-storbyer-1.18098499",
+      "category": "Brasil",
+      "pubDate": "Sun, 27 Dec 2026 07:24:30 GMT"
+    },
+    {
+      "title": "Valglokalene åpne i Serbia",
+      "link": "https://www.nrk.no/nyheter/valglokalene-apne-i-serbia-1.18098497",
+      "category": "Serbia",
+      "pubDate": "Sun, 27 Dec 2026 06:58:58 GMT"
+    },
     {
       "title": "Flere lastebiler i brann i Førde sentrum",
       "link": "https://www.nrk.no/nyheter/flere-lastebiler-i-brann-i-forde-sentrum--1.18098494",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/minst-ni-kvinner-omkom-for-konsert-i-kamerun-1.18098493",
       "category": "Kamerun",
       "pubDate": "Sun, 27 Dec 2026 02:46:50 GMT"
-    },
-    {
-      "title": "Brann på oljetankskip i Persiabukta",
-      "link": "https://www.nrk.no/nyheter/brann-pa-oljetankskip-i-persiabukta-1.18098492",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 27 Dec 2026 02:25:20 GMT"
-    },
-    {
-      "title": "Bilfører fløyet til sykehus etter utforkjøring i Gildeskål",
-      "link": "https://www.nrk.no/nyheter/bilforer-floyet-til-sykehus-etter-utforkjoring-i-gildeskal-1.18098488",
-      "category": "NRK Nyheter",
-      "pubDate": "Sun, 27 Dec 2026 02:21:46 GMT"
-    },
-    {
-      "title": "13 omkommet i hetebølge i Bolivia",
-      "link": "https://www.nrk.no/nyheter/13-omkommet-i-hetebolge-i-bolivia-1.18098489",
-      "category": "Klima og miljø",
-      "pubDate": "Sun, 27 Dec 2026 01:07:30 GMT"
-    },
-    {
-      "title": "Ti personer involvert i trafikkulykke i Surnadal",
-      "link": "https://www.nrk.no/nyheter/ti-personer-involvert-i-trafikkulykke-i-surnadal-1.18098486",
-      "category": "NRK Nyheter",
-      "pubDate": "Sat, 26 Dec 2026 22:22:07 GMT"
     }
   ]
 }
