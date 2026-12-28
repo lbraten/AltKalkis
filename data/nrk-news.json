@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-28T09:39:19.376Z",
+  "updatedAt": "2026-12-28T20:38:55.850Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Cuba fordømmer USAs angrep",
-      "link": "https://www.nrk.no/nyheter/cuba-fordommer-usas-angrep-1.18098622",
+      "title": "Harry Potter sette ny strøymerekord for HBO",
+      "link": "https://www.nrk.no/nyheter/harry-potter-sette-ny-stroymerekord-for-hbo-1.18098757",
+      "category": "TV-serier",
+      "pubDate": "Mon, 28 Dec 2026 20:36:56 GMT"
+    },
+    {
+      "title": "AFP: Hastemøte i FNs sikkerheitsråd tysdag",
+      "link": "https://www.nrk.no/nyheter/afp_-hastemote-i-fns-sikkerheitsrad-tysdag-1.18098755",
       "category": "Cuba",
-      "pubDate": "Mon, 28 Dec 2026 09:21:13 GMT"
+      "pubDate": "Mon, 28 Dec 2026 20:15:11 GMT"
     },
     {
-      "title": "Trump: USA har angrepet Cuba",
-      "link": "https://www.nrk.no/nyheter/trump_-usa-har-angrepet-cuba--1.18098620",
-      "category": "USA",
-      "pubDate": "Mon, 28 Dec 2026 07:12:39 GMT"
+      "title": "Russland og Kina ber om hastemøte i FN",
+      "link": "https://www.nrk.no/nyheter/russland-og-kina-ber-om-hastemote-i-fn-1.18098753",
+      "category": "Cuba",
+      "pubDate": "Mon, 28 Dec 2026 19:29:24 GMT"
     },
     {
-      "title": "Elleve savnet etter at boligblokk raste i Tyskland",
-      "link": "https://www.nrk.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland-1.18098618",
-      "category": "Tyskland",
-      "pubDate": "Mon, 28 Dec 2026 06:30:04 GMT"
+      "title": "Demonstrasjonar fleire stader i verda etter angrepet på Cuba",
+      "link": "https://www.nrk.no/nyheter/demonstrasjonar-fleire-stader-i-verda-etter-angrepet-pa-cuba-1.18098751",
+      "category": "Cuba",
+      "pubDate": "Mon, 28 Dec 2026 19:08:05 GMT"
     },
     {
-      "title": "Bangladeshs tidligere statsminister Hasina ankommer grensen til India",
-      "link": "https://www.nrk.no/nyheter/bangladeshs-tidligere-statsminister-hasina-ankommer-grensen-til-india-1.18098616",
-      "category": "Bangladesh",
-      "pubDate": "Mon, 28 Dec 2026 05:53:51 GMT"
-    },
-    {
-      "title": "Seks skadd etter masseskyting ved sikh-tempel i USA",
-      "link": "https://www.nrk.no/nyheter/seks-skadd-etter-masseskyting-ved-sikh-tempel-i-usa-1.18098615",
-      "category": "USA",
-      "pubDate": "Mon, 28 Dec 2026 05:33:44 GMT"
-    },
-    {
-      "title": "Tre drept i angrep mot Zaporizjzja",
-      "link": "https://www.nrk.no/nyheter/tre-drept-i-angrep-mot-zaporizjzja-1.18098614",
+      "title": "Zelenskyj: Russland har planar om stort angrep",
+      "link": "https://www.nrk.no/nyheter/zelenskyj_-russland-har-planar-om-stort-angrep-1.18098750",
       "category": "Krigen i Ukraina",
-      "pubDate": "Mon, 28 Dec 2026 05:21:58 GMT"
+      "pubDate": "Mon, 28 Dec 2026 18:53:19 GMT"
+    },
+    {
+      "title": "UD åtvarar mot å reise til Cuba",
+      "link": "https://www.nrk.no/nyheter/ud-atvarar-mot-a-reise-til-cuba-1.18098745",
+      "category": "UDs reiseadvarsel",
+      "pubDate": "Mon, 28 Dec 2026 18:16:16 GMT"
     }
   ]
 }
