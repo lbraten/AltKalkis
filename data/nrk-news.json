@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-28T20:38:55.850Z",
+  "updatedAt": "2026-12-29T03:29:45.435Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "USA: Har ødelagt sjødrone i Hormuzstredet",
+      "link": "https://www.nrk.no/nyheter/usa_-har-odelagt-sjodrone-i-hormuzstredet-1.18098771",
+      "category": "Forholdet Iran – USA",
+      "pubDate": "Tue, 29 Dec 2026 01:50:16 GMT"
+    },
+    {
+      "title": "En mann død etter skyting ved tempel i USA",
+      "link": "https://www.nrk.no/nyheter/en-mann-dod-etter-skyting-ved-tempel-i-usa-1.18098770",
+      "category": "USA",
+      "pubDate": "Tue, 29 Dec 2026 00:57:30 GMT"
+    },
+    {
+      "title": "Kilder: Minst 18 drept i Nigeria",
+      "link": "https://www.nrk.no/nyheter/kilder_-minst-18-drept-i-nigeria-1.18098769",
+      "category": "Nigeria",
+      "pubDate": "Mon, 28 Dec 2026 23:48:08 GMT"
+    },
+    {
+      "title": "Demokratane i krisemøte etter angrepet på Cuba",
+      "link": "https://www.nrk.no/nyheter/demokratane-i-krisemote-etter-angrepet-pa-cuba-1.18098765",
+      "category": "USA",
+      "pubDate": "Mon, 28 Dec 2026 21:02:07 GMT"
+    },
+    {
+      "title": "Dagbladet: Drapsdømd 19-åring søker om overføring til Noreg",
+      "link": "https://www.nrk.no/nyheter/dagbladet_-drapsdomd-19-aring-soker-om-overforing-til-noreg-1.18098759",
+      "category": "NRK Nyheter",
+      "pubDate": "Mon, 28 Dec 2026 20:45:06 GMT"
+    },
     {
       "title": "Harry Potter sette ny strøymerekord for HBO",
       "link": "https://www.nrk.no/nyheter/harry-potter-sette-ny-stroymerekord-for-hbo-1.18098757",
       "category": "TV-serier",
       "pubDate": "Mon, 28 Dec 2026 20:36:56 GMT"
-    },
-    {
-      "title": "AFP: Hastemøte i FNs sikkerheitsråd tysdag",
-      "link": "https://www.nrk.no/nyheter/afp_-hastemote-i-fns-sikkerheitsrad-tysdag-1.18098755",
-      "category": "Cuba",
-      "pubDate": "Mon, 28 Dec 2026 20:15:11 GMT"
-    },
-    {
-      "title": "Russland og Kina ber om hastemøte i FN",
-      "link": "https://www.nrk.no/nyheter/russland-og-kina-ber-om-hastemote-i-fn-1.18098753",
-      "category": "Cuba",
-      "pubDate": "Mon, 28 Dec 2026 19:29:24 GMT"
-    },
-    {
-      "title": "Demonstrasjonar fleire stader i verda etter angrepet på Cuba",
-      "link": "https://www.nrk.no/nyheter/demonstrasjonar-fleire-stader-i-verda-etter-angrepet-pa-cuba-1.18098751",
-      "category": "Cuba",
-      "pubDate": "Mon, 28 Dec 2026 19:08:05 GMT"
-    },
-    {
-      "title": "Zelenskyj: Russland har planar om stort angrep",
-      "link": "https://www.nrk.no/nyheter/zelenskyj_-russland-har-planar-om-stort-angrep-1.18098750",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Mon, 28 Dec 2026 18:53:19 GMT"
-    },
-    {
-      "title": "UD åtvarar mot å reise til Cuba",
-      "link": "https://www.nrk.no/nyheter/ud-atvarar-mot-a-reise-til-cuba-1.18098745",
-      "category": "UDs reiseadvarsel",
-      "pubDate": "Mon, 28 Dec 2026 18:16:16 GMT"
     }
   ]
 }
