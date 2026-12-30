@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-30T16:25:09.583Z",
+  "updatedAt": "2026-12-30T22:19:28.616Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
+      "link": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
+      "category": "Tog og jernbane",
+      "pubDate": "Wed, 30 Dec 2026 21:15:33 GMT"
+    },
+    {
+      "title": "Våpenkvila mellom Russland og Ukraina har starta",
+      "link": "https://www.nrk.no/nyheter/vapenkvila-mellom-russland-og-ukraina-har-starta-1.18099094",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Wed, 30 Dec 2026 21:14:31 GMT"
+    },
+    {
+      "title": "Nesten hele Kyiv uten strøm",
+      "link": "https://www.nrk.no/nyheter/nesten-hele-kyiv-uten-strom-1.18099092",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Wed, 30 Dec 2026 19:49:48 GMT"
+    },
+    {
+      "title": "Bolsonaro får ikkje mildare straff",
+      "link": "https://www.nrk.no/nyheter/bolsonaro-far-ikkje-mildare-straff-1.18099064",
+      "category": "Brasil",
+      "pubDate": "Wed, 30 Dec 2026 19:00:03 GMT"
+    },
     {
       "title": "Trump og Putin snakka saman om Ukraina-krigen",
       "link": "https://www.nrk.no/nyheter/trump-og-putin-snakka-saman-om-ukraina-krigen-1.18099051",
@@ -13,30 +37,6 @@
       "link": "https://www.nrk.no/nyheter/tv-2_-en-person-pagrepet-etter-hermes-brekket-i-oslo-1.18099044",
       "category": "NRK Nyheter",
       "pubDate": "Wed, 30 Dec 2026 14:01:13 GMT"
-    },
-    {
-      "title": "Skiulykke på Strandafjellet",
-      "link": "https://www.nrk.no/nyheter/skiulykke-pa-strandafjellet-1.18099037",
-      "category": "NRK Nyheter",
-      "pubDate": "Wed, 30 Dec 2026 13:42:33 GMT"
-    },
-    {
-      "title": "Russiske medier: Krigsfangeutveksling med Ukraina er i gang",
-      "link": "https://www.nrk.no/nyheter/russiske-medier_-krigsfangeutveksling-med-ukraina-er-i-gang-1.18099016",
-      "category": "Krigen i Ukraina",
-      "pubDate": "Wed, 30 Dec 2026 13:14:11 GMT"
-    },
-    {
-      "title": "Storebrand hadde problemer med nett- og mobilbank",
-      "link": "https://www.nrk.no/nyheter/storebrand-hadde-problemer-med-nett--og-mobilbank-1.18099015",
-      "category": "Bank og finans",
-      "pubDate": "Wed, 30 Dec 2026 12:14:22 GMT"
-    },
-    {
-      "title": "Tre døde i konsertopptøyer i Nigeria",
-      "link": "https://www.nrk.no/nyheter/tre-dode-i-konsertopptoyer-i-nigeria-1.18099006",
-      "category": "Nigeria",
-      "pubDate": "Wed, 30 Dec 2026 12:13:03 GMT"
     }
   ]
 }
