@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-31T02:56:02.111Z",
+  "updatedAt": "2026-12-31T10:24:10.366Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
     {
-      "title": "Al Jazeera: TV-fotograf drept i Sudan",
-      "link": "https://www.nrk.no/nyheter/al-jazeera_-tv-fotograf-drept-i-sudan-1.18099100",
-      "category": "Sudan",
-      "pubDate": "Thu, 31 Dec 2026 01:45:15 GMT"
-    },
-    {
-      "title": "Trondheim: Bilbrann ved bilforretning",
-      "link": "https://www.nrk.no/nyheter/trondheim_-bilbrann-ved-bilforretning-1.18099099",
-      "category": "Nyhetssenter Trøndelag",
-      "pubDate": "Thu, 31 Dec 2026 00:23:22 GMT"
-    },
-    {
-      "title": "AFP: Eksplosjon i Riyadh",
-      "link": "https://www.nrk.no/nyheter/afp_-eksplosjon-i-riyadh-1.18099098",
-      "category": "Saudi-Arabia",
-      "pubDate": "Wed, 30 Dec 2026 23:56:25 GMT"
-    },
-    {
-      "title": "Dovrebanen åpen igjen",
-      "link": "https://www.nrk.no/nyheter/dovrebanen-apen-igjen-1.18099097",
-      "category": "Vær og trafikk i Norge",
-      "pubDate": "Wed, 30 Dec 2026 22:49:56 GMT"
-    },
-    {
-      "title": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
-      "link": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
-      "category": "Tog og jernbane",
-      "pubDate": "Wed, 30 Dec 2026 21:15:33 GMT"
-    },
-    {
-      "title": "Våpenkvila mellom Russland og Ukraina har starta",
-      "link": "https://www.nrk.no/nyheter/vapenkvila-mellom-russland-og-ukraina-har-starta-1.18099094",
+      "title": "Ukraina og Russland har utvekslet 1400 krigsfanger",
+      "link": "https://www.nrk.no/nyheter/ukraina-og-russland-har-utvekslet-1400-krigsfanger-1.18099131",
       "category": "Krigen i Ukraina",
-      "pubDate": "Wed, 30 Dec 2026 21:14:31 GMT"
+      "pubDate": "Thu, 31 Dec 2026 10:00:40 GMT"
+    },
+    {
+      "title": "90-åring kritisk skadd etter angrep på sykehjem i Bergen",
+      "link": "https://www.nrk.no/nyheter/90-aring-kritisk-skadd-etter-angrep-pa-sykehjem-i-bergen-1.18099116",
+      "category": "high",
+      "pubDate": "Thu, 31 Dec 2026 08:43:16 GMT"
+    },
+    {
+      "title": "Minst 60 skal være tatt av skred i Kashmir",
+      "link": "https://www.nrk.no/nyheter/minst-60-skal-vaere-tatt-av-skred-i-kashmir-1.18099115",
+      "category": "India",
+      "pubDate": "Thu, 31 Dec 2026 07:33:07 GMT"
+    },
+    {
+      "title": "Ukraina: Våpenhvilen holder",
+      "link": "https://www.nrk.no/nyheter/ukraina_-vapenhvilen-holder-1.18099112",
+      "category": "Krigen i Ukraina",
+      "pubDate": "Thu, 31 Dec 2026 06:33:32 GMT"
+    },
+    {
+      "title": "Over 20 døde i bussulykke i Tyrkia",
+      "link": "https://www.nrk.no/nyheter/over-20-dode-i-bussulykke-i-tyrkia-1.18099111",
+      "category": "Tyrkia",
+      "pubDate": "Thu, 31 Dec 2026 05:59:58 GMT"
+    },
+    {
+      "title": "Ber amerikanere vurdere å forlate Cuba",
+      "link": "https://www.nrk.no/nyheter/ber-amerikanere-vurdere-a-forlate-cuba-1.18099104",
+      "category": "Cuba",
+      "pubDate": "Thu, 31 Dec 2026 05:01:18 GMT"
     }
   ]
 }
