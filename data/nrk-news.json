@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T14:39:40.695Z",
+  "updatedAt": "2027-01-01T21:36:50.601Z",
   "source": "https://www.nrk.no/nyheter/siste.rss",
   "items": [
+    {
+      "title": "Dødstallet stiger etter snøskred i India",
+      "link": "https://www.nrk.no/nyheter/dodstallet-stiger-etter-snoskred-i-india-1.18099209",
+      "category": "India",
+      "pubDate": "Fri, 01 Jan 2027 19:20:36 GMT"
+    },
+    {
+      "title": "Cuba har trolig testet droner i over et år, ifølge amerikansk etterretning",
+      "link": "https://www.nrk.no/nyheter/cuba-har-trolig-testet-droner-i-over-et-ar_-ifolge-amerikansk-etterretning-1.18099208",
+      "category": "Cuba",
+      "pubDate": "Fri, 01 Jan 2027 15:55:21 GMT"
+    },
     {
       "title": "To drept av fyrverkeri i Tyskland",
       "link": "https://www.nrk.no/nyheter/to-drept-av-fyrverkeri-i-tyskland-1.18099202",
@@ -25,18 +37,6 @@
       "link": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
       "category": "Krigen i Ukraina",
       "pubDate": "Fri, 01 Jan 2027 07:55:44 GMT"
-    },
-    {
-      "title": "Flest omkomne fotgjengere på ti år",
-      "link": "https://www.nrk.no/nyheter/flest-omkomne-fotgjengere-pa-ti-ar-1.18099196",
-      "category": "Trafikkulykker",
-      "pubDate": "Fri, 01 Jan 2027 05:43:48 GMT"
-    },
-    {
-      "title": "California sier nei til massebenåding av dødsdømte",
-      "link": "https://www.nrk.no/nyheter/california-sier-nei-til-massebenading-av-dodsdomte-1.18099194",
-      "category": "USA",
-      "pubDate": "Fri, 01 Jan 2027 04:59:16 GMT"
     }
   ]
 }
